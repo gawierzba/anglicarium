@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "lessons": [
     {
       "id": "present-simple-01",
@@ -9547,6 +9547,1877 @@
           ]
         }
       ]
+    },
+    {
+      "id": "ls-instructions",
+      "module": "listening",
+      "title": "Instructions at the museum",
+      "subtitle": "Instrukcje",
+      "level": "A2 / A2+",
+      "requirementIds": [
+        "II.1"
+      ],
+      "grammarIds": [],
+      "status": "draft",
+      "intro": "Autorski trening umiejętności egzaminacyjnej. Poznaj strategię i przejdź do praktyki.",
+      "notes": [
+        [
+          "Strategia",
+          "Before listening, identify what the question asks about. Nagranie treningowe możesz odtworzyć dowolną liczbę razy. Transkrypcja jest dostępna po sprawdzeniu."
+        ]
+      ],
+      "examples": [],
+      "questions": [
+        {
+          "id": "ls-instructions-1",
+          "type": "choice",
+          "requirementIds": [
+            "II.1"
+          ],
+          "prompt": "Co trzeba zrobić przed wejściem?",
+          "options": [
+            "Zostawić duże torby w recepcji.",
+            "Kupić bilet w kawiarni.",
+            "Wyłączyć telefon."
+          ],
+          "correct": 0,
+          "explanation": "Leave large bags at the reception desk.",
+          "audio": "Before you enter the gallery, please leave large bags at the reception desk. You may take photographs, but please turn off the flash. The café is on the first floor and closes at four.",
+          "transcript": "Before you enter the gallery, please leave large bags at the reception desk. You may take photographs, but please turn off the flash. The café is on the first floor and closes at four.",
+          "answerLanguage": "mixed"
+        },
+        {
+          "id": "ls-instructions-2",
+          "type": "choice",
+          "requirementIds": [
+            "II.1"
+          ],
+          "prompt": "Co należy wyłączyć podczas robienia zdjęć?",
+          "options": [
+            "Telefon",
+            "Lampę błyskową",
+            "Światło w sali"
+          ],
+          "correct": 1,
+          "explanation": "Turn off the flash.",
+          "audio": "Before you enter the gallery, please leave large bags at the reception desk. You may take photographs, but please turn off the flash. The café is on the first floor and closes at four.",
+          "transcript": "Before you enter the gallery, please leave large bags at the reception desk. You may take photographs, but please turn off the flash. The café is on the first floor and closes at four.",
+          "answerLanguage": "mixed"
+        },
+        {
+          "id": "ls-instructions-3",
+          "type": "choice",
+          "requirementIds": [
+            "II.1"
+          ],
+          "prompt": "O której zamykają kawiarnię?",
+          "options": [
+            "At three",
+            "At five",
+            "At four"
+          ],
+          "correct": 2,
+          "explanation": "The café closes at four.",
+          "audio": "Before you enter the gallery, please leave large bags at the reception desk. You may take photographs, but please turn off the flash. The café is on the first floor and closes at four.",
+          "transcript": "Before you enter the gallery, please leave large bags at the reception desk. You may take photographs, but please turn off the flash. The café is on the first floor and closes at four.",
+          "answerLanguage": "mixed"
+        }
+      ]
+    },
+    {
+      "id": "ls-main",
+      "module": "listening",
+      "title": "A weekend outdoors",
+      "subtitle": "Główna myśl",
+      "level": "A2 / A2+",
+      "requirementIds": [
+        "II.2"
+      ],
+      "grammarIds": [],
+      "status": "draft",
+      "intro": "Autorski trening umiejętności egzaminacyjnej. Poznaj strategię i przejdź do praktyki.",
+      "notes": [
+        [
+          "Strategia",
+          "Szukaj tematu całej wypowiedzi, nie pojedynczego słowa. Nagranie treningowe możesz odtworzyć dowolną liczbę razy. Transkrypcja jest dostępna po sprawdzeniu."
+        ]
+      ],
+      "examples": [],
+      "questions": [
+        {
+          "id": "ls-main-1",
+          "type": "choice",
+          "requirementIds": [
+            "II.2"
+          ],
+          "prompt": "What is the speaker mainly talking about?",
+          "options": [
+            "A school project",
+            "A family day outdoors",
+            "A visit inside a castle"
+          ],
+          "correct": 1,
+          "explanation": "Most of the message describes an outdoor family trip.",
+          "audio": "Last Saturday my family planned to visit a castle, but it was closed. Instead, we walked around the lake, watched birds and had a picnic. We enjoyed the fresh air so much that we want to go there again next weekend.",
+          "transcript": "Last Saturday my family planned to visit a castle, but it was closed. Instead, we walked around the lake, watched birds and had a picnic. We enjoyed the fresh air so much that we want to go there again next weekend.",
+          "answerLanguage": "mixed"
+        },
+        {
+          "id": "ls-main-2",
+          "type": "choice",
+          "requirementIds": [
+            "II.2"
+          ],
+          "prompt": "Dlaczego nie zwiedzili zamku?",
+          "options": [
+            "Padał deszcz.",
+            "Nie mieli biletów.",
+            "Zamek był zamknięty."
+          ],
+          "correct": 2,
+          "explanation": "The castle was closed.",
+          "audio": "Last Saturday my family planned to visit a castle, but it was closed. Instead, we walked around the lake, watched birds and had a picnic. We enjoyed the fresh air so much that we want to go there again next weekend.",
+          "transcript": "Last Saturday my family planned to visit a castle, but it was closed. Instead, we walked around the lake, watched birds and had a picnic. We enjoyed the fresh air so much that we want to go there again next weekend.",
+          "answerLanguage": "mixed"
+        },
+        {
+          "id": "ls-main-3",
+          "type": "choice",
+          "requirementIds": [
+            "II.2"
+          ],
+          "prompt": "Co planują?",
+          "options": [
+            "Wrócić nad jezioro.",
+            "Wyjechać nad morze.",
+            "Odwiedzić muzeum."
+          ],
+          "correct": 0,
+          "explanation": "They want to go there again.",
+          "audio": "Last Saturday my family planned to visit a castle, but it was closed. Instead, we walked around the lake, watched birds and had a picnic. We enjoyed the fresh air so much that we want to go there again next weekend.",
+          "transcript": "Last Saturday my family planned to visit a castle, but it was closed. Instead, we walked around the lake, watched birds and had a picnic. We enjoyed the fresh air so much that we want to go there again next weekend.",
+          "answerLanguage": "mixed"
+        }
+      ]
+    },
+    {
+      "id": "ls-purpose",
+      "module": "listening",
+      "title": "A message from Mia",
+      "subtitle": "Intencja mówiącego",
+      "level": "A2 / A2+",
+      "requirementIds": [
+        "II.3"
+      ],
+      "grammarIds": [],
+      "status": "draft",
+      "intro": "Autorski trening umiejętności egzaminacyjnej. Poznaj strategię i przejdź do praktyki.",
+      "notes": [
+        [
+          "Strategia",
+          "Zwróć uwagę, po co ktoś mówi: zaprasza, przeprasza, prosi, ostrzega. Nagranie treningowe możesz odtworzyć dowolną liczbę razy. Transkrypcja jest dostępna po sprawdzeniu."
+        ]
+      ],
+      "examples": [],
+      "questions": [
+        {
+          "id": "ls-purpose-1",
+          "type": "choice",
+          "requirementIds": [
+            "II.3"
+          ],
+          "prompt": "Why is Mia calling?",
+          "options": [
+            "To invite Alex to her party",
+            "To apologise and suggest another meeting",
+            "To ask for a birthday present"
+          ],
+          "correct": 1,
+          "explanation": "She says sorry and proposes Sunday.",
+          "audio": "Hi Alex, it's Mia. I'm really sorry I can't come to your party on Friday. My grandparents are visiting us that evening. Could we meet on Sunday instead? I hope you have a lovely birthday!",
+          "transcript": "Hi Alex, it's Mia. I'm really sorry I can't come to your party on Friday. My grandparents are visiting us that evening. Could we meet on Sunday instead? I hope you have a lovely birthday!",
+          "answerLanguage": "mixed"
+        },
+        {
+          "id": "ls-purpose-2",
+          "type": "choice",
+          "requirementIds": [
+            "II.3"
+          ],
+          "prompt": "Kiedy odwiedzą ją dziadkowie?",
+          "options": [
+            "W niedzielę",
+            "W sobotę",
+            "W piątek"
+          ],
+          "correct": 2,
+          "explanation": "Friday evening.",
+          "audio": "Hi Alex, it's Mia. I'm really sorry I can't come to your party on Friday. My grandparents are visiting us that evening. Could we meet on Sunday instead? I hope you have a lovely birthday!",
+          "transcript": "Hi Alex, it's Mia. I'm really sorry I can't come to your party on Friday. My grandparents are visiting us that evening. Could we meet on Sunday instead? I hope you have a lovely birthday!",
+          "answerLanguage": "mixed"
+        },
+        {
+          "id": "ls-purpose-3",
+          "type": "choice",
+          "requirementIds": [
+            "II.3"
+          ],
+          "prompt": "Kiedy proponuje spotkanie?",
+          "options": [
+            "On Sunday",
+            "On Thursday",
+            "On Monday"
+          ],
+          "correct": 0,
+          "explanation": "Could we meet on Sunday instead?",
+          "audio": "Hi Alex, it's Mia. I'm really sorry I can't come to your party on Friday. My grandparents are visiting us that evening. Could we meet on Sunday instead? I hope you have a lovely birthday!",
+          "transcript": "Hi Alex, it's Mia. I'm really sorry I can't come to your party on Friday. My grandparents are visiting us that evening. Could we meet on Sunday instead? I hope you have a lovely birthday!",
+          "answerLanguage": "mixed"
+        }
+      ]
+    },
+    {
+      "id": "ls-context",
+      "module": "listening",
+      "title": "Where are we?",
+      "subtitle": "Kontekst wypowiedzi",
+      "level": "A2 / A2+",
+      "requirementIds": [
+        "II.4"
+      ],
+      "grammarIds": [],
+      "status": "draft",
+      "intro": "Autorski trening umiejętności egzaminacyjnej. Poznaj strategię i przejdź do praktyki.",
+      "notes": [
+        [
+          "Strategia",
+          "Miejsce i relację rozmówców można rozpoznać po wskazówkach, nawet gdy nie są nazwane. Nagranie treningowe możesz odtworzyć dowolną liczbę razy. Transkrypcja jest dostępna po sprawdzeniu."
+        ]
+      ],
+      "examples": [],
+      "questions": [
+        {
+          "id": "ls-context-1",
+          "type": "choice",
+          "requirementIds": [
+            "II.4"
+          ],
+          "prompt": "Where does the conversation take place?",
+          "options": [
+            "At a bookshop",
+            "At a cinema",
+            "At a library"
+          ],
+          "correct": 2,
+          "explanation": "Borrow books, library card and return them are clues.",
+          "audio": "Good morning. I'd like to borrow these two books, please. Of course. Have you got your library card? Yes, here it is. Thanks. Please bring the books back in three weeks.",
+          "transcript": "Good morning. I'd like to borrow these two books, please. Of course. Have you got your library card? Yes, here it is. Thanks. Please bring the books back in three weeks.",
+          "answerLanguage": "mixed"
+        },
+        {
+          "id": "ls-context-2",
+          "type": "choice",
+          "requirementIds": [
+            "II.4"
+          ],
+          "prompt": "Co czytelnik chce zrobić?",
+          "options": [
+            "Wypożyczyć dwie książki.",
+            "Oddać kartę.",
+            "Kupić książkę."
+          ],
+          "correct": 0,
+          "explanation": "I'd like to borrow these two books.",
+          "audio": "Good morning. I'd like to borrow these two books, please. Of course. Have you got your library card? Yes, here it is. Thanks. Please bring the books back in three weeks.",
+          "transcript": "Good morning. I'd like to borrow these two books, please. Of course. Have you got your library card? Yes, here it is. Thanks. Please bring the books back in three weeks.",
+          "answerLanguage": "mixed"
+        },
+        {
+          "id": "ls-context-3",
+          "type": "choice",
+          "requirementIds": [
+            "II.4"
+          ],
+          "prompt": "Kiedy trzeba oddać książki?",
+          "options": [
+            "In two days",
+            "In three weeks",
+            "In a month"
+          ],
+          "correct": 1,
+          "explanation": "Bring the books back in three weeks.",
+          "audio": "Good morning. I'd like to borrow these two books, please. Of course. Have you got your library card? Yes, here it is. Thanks. Please bring the books back in three weeks.",
+          "transcript": "Good morning. I'd like to borrow these two books, please. Of course. Have you got your library card? Yes, here it is. Thanks. Please bring the books back in three weeks.",
+          "answerLanguage": "mixed"
+        }
+      ]
+    },
+    {
+      "id": "ls-details",
+      "module": "listening",
+      "title": "A change of plan",
+      "subtitle": "Informacje szczegółowe",
+      "level": "A2 / A2+",
+      "requirementIds": [
+        "II.5"
+      ],
+      "grammarIds": [],
+      "status": "draft",
+      "intro": "Autorski trening umiejętności egzaminacyjnej. Poznaj strategię i przejdź do praktyki.",
+      "notes": [
+        [
+          "Strategia",
+          "Zapisuj liczby i zmiany planu. Odróżniaj informacje aktualne od wcześniejszych. Nagranie treningowe możesz odtworzyć dowolną liczbę razy. Transkrypcja jest dostępna po sprawdzeniu."
+        ]
+      ],
+      "examples": [],
+      "questions": [
+        {
+          "id": "ls-details-1",
+          "type": "choice",
+          "requirementIds": [
+            "II.5"
+          ],
+          "prompt": "O której teraz odjedzie pociąg?",
+          "options": [
+            "10:15",
+            "10:40",
+            "10:06"
+          ],
+          "correct": 1,
+          "explanation": "The new departure time is 10:40.",
+          "audio": "Attention, please. The train to Brighton which was due to leave at ten fifteen will now leave at ten forty. It will depart from platform six, not platform four. We apologise for the delay.",
+          "transcript": "Attention, please. The train to Brighton which was due to leave at ten fifteen will now leave at ten forty. It will depart from platform six, not platform four. We apologise for the delay.",
+          "answerLanguage": "mixed"
+        },
+        {
+          "id": "ls-details-2",
+          "type": "choice",
+          "requirementIds": [
+            "II.5"
+          ],
+          "prompt": "Z którego peronu odjedzie?",
+          "options": [
+            "4",
+            "10",
+            "6"
+          ],
+          "correct": 2,
+          "explanation": "Platform six, not platform four.",
+          "audio": "Attention, please. The train to Brighton which was due to leave at ten fifteen will now leave at ten forty. It will depart from platform six, not platform four. We apologise for the delay.",
+          "transcript": "Attention, please. The train to Brighton which was due to leave at ten fifteen will now leave at ten forty. It will depart from platform six, not platform four. We apologise for the delay.",
+          "answerLanguage": "mixed"
+        },
+        {
+          "id": "ls-details-3",
+          "type": "text",
+          "requirementIds": [
+            "II.5"
+          ],
+          "prompt": "Uzupełnij po polsku: Pociąg jedzie do ___.",
+          "answers": [
+            "Brighton"
+          ],
+          "explanation": "The destination is Brighton.",
+          "audio": "Attention, please. The train to Brighton which was due to leave at ten fifteen will now leave at ten forty. It will depart from platform six, not platform four. We apologise for the delay.",
+          "transcript": "Attention, please. The train to Brighton which was due to leave at ten fifteen will now leave at ten forty. It will depart from platform six, not platform four. We apologise for the delay."
+        }
+      ]
+    },
+    {
+      "id": "ls-register",
+      "module": "listening",
+      "title": "Formal or informal?",
+      "subtitle": "Rejestr językowy",
+      "level": "A2 / A2+",
+      "requirementIds": [
+        "II.6"
+      ],
+      "grammarIds": [],
+      "status": "draft",
+      "intro": "Autorski trening umiejętności egzaminacyjnej. Poznaj strategię i przejdź do praktyki.",
+      "notes": [
+        [
+          "Strategia",
+          "Uprzejme formy i oficjalne komunikaty różnią się od języka rozmowy z kolegą. Nagranie treningowe możesz odtworzyć dowolną liczbę razy. Transkrypcja jest dostępna po sprawdzeniu."
+        ]
+      ],
+      "examples": [],
+      "questions": [
+        {
+          "id": "ls-register-1",
+          "type": "choice",
+          "requirementIds": [
+            "II.6"
+          ],
+          "prompt": "Which style is used?",
+          "options": [
+            "Formal",
+            "Informal",
+            "A private joke"
+          ],
+          "correct": 0,
+          "explanation": "We regret to inform you and we apologise are formal phrases.",
+          "audio": "Dear passengers, we regret to inform you that today's ferry service has been cancelled due to strong winds. Please contact our ticket office for further information. We apologise for any inconvenience.",
+          "transcript": "Dear passengers, we regret to inform you that today's ferry service has been cancelled due to strong winds. Please contact our ticket office for further information. We apologise for any inconvenience.",
+          "answerLanguage": "mixed"
+        },
+        {
+          "id": "ls-register-2",
+          "type": "choice",
+          "requirementIds": [
+            "II.6"
+          ],
+          "prompt": "Dlaczego odwołano rejs?",
+          "options": [
+            "Z powodu mgły.",
+            "Z powodu silnego wiatru.",
+            "Z powodu awarii biletomatu."
+          ],
+          "correct": 1,
+          "explanation": "Due to strong winds.",
+          "audio": "Dear passengers, we regret to inform you that today's ferry service has been cancelled due to strong winds. Please contact our ticket office for further information. We apologise for any inconvenience.",
+          "transcript": "Dear passengers, we regret to inform you that today's ferry service has been cancelled due to strong winds. Please contact our ticket office for further information. We apologise for any inconvenience.",
+          "answerLanguage": "mixed"
+        },
+        {
+          "id": "ls-register-3",
+          "type": "choice",
+          "requirementIds": [
+            "II.6"
+          ],
+          "prompt": "Gdzie uzyskać dalsze informacje?",
+          "options": [
+            "W kawiarni.",
+            "Na promie.",
+            "W kasie biletowej."
+          ],
+          "correct": 2,
+          "explanation": "Contact our ticket office.",
+          "audio": "Dear passengers, we regret to inform you that today's ferry service has been cancelled due to strong winds. Please contact our ticket office for further information. We apologise for any inconvenience.",
+          "transcript": "Dear passengers, we regret to inform you that today's ferry service has been cancelled due to strong winds. Please contact our ticket office for further information. We apologise for any inconvenience.",
+          "answerLanguage": "mixed"
+        }
+      ]
+    },
+    {
+      "id": "rd-main",
+      "module": "reading",
+      "title": "A new school club",
+      "subtitle": "Główna myśl",
+      "level": "A2 / A2+",
+      "requirementIds": [
+        "III.1"
+      ],
+      "grammarIds": [],
+      "status": "draft",
+      "intro": "Autorski trening umiejętności egzaminacyjnej. Poznaj strategię i przejdź do praktyki.",
+      "notes": [
+        [
+          "Strategia",
+          "Najpierw przeczytaj cały tekst i wybierz nagłówek pasujący do większości informacji."
+        ]
+      ],
+      "examples": [],
+      "questions": [
+        {
+          "id": "rd-main-1",
+          "type": "choice",
+          "requirementIds": [
+            "III.1"
+          ],
+          "prompt": "What is the text mainly about?",
+          "options": [
+            "A new school activity",
+            "An animal hospital",
+            "A sports competition"
+          ],
+          "correct": 0,
+          "explanation": "The whole text introduces the gardening club.",
+          "passage": "Our school has started a gardening club. Every Thursday pupils meet behind the gym to grow vegetables and flowers. You don't need any experience, and the school provides all the tools. In spring, the club hopes to sell some plants and give the money to a local animal shelter."
+        },
+        {
+          "id": "rd-main-2",
+          "type": "choice",
+          "requirementIds": [
+            "III.1"
+          ],
+          "prompt": "Kiedy spotyka się klub?",
+          "options": [
+            "We wtorek",
+            "W czwartek",
+            "W sobotę"
+          ],
+          "correct": 1,
+          "explanation": "Every Thursday.",
+          "passage": "Our school has started a gardening club. Every Thursday pupils meet behind the gym to grow vegetables and flowers. You don't need any experience, and the school provides all the tools. In spring, the club hopes to sell some plants and give the money to a local animal shelter."
+        },
+        {
+          "id": "rd-main-3",
+          "type": "choice",
+          "requirementIds": [
+            "III.1"
+          ],
+          "prompt": "Komu uczniowie chcą przekazać pieniądze?",
+          "options": [
+            "Bibliotece",
+            "Szkole",
+            "Schronisku dla zwierząt"
+          ],
+          "correct": 2,
+          "explanation": "A local animal shelter.",
+          "passage": "Our school has started a gardening club. Every Thursday pupils meet behind the gym to grow vegetables and flowers. You don't need any experience, and the school provides all the tools. In spring, the club hopes to sell some plants and give the money to a local animal shelter."
+        }
+      ]
+    },
+    {
+      "id": "rd-purpose",
+      "module": "reading",
+      "title": "A notice at the pool",
+      "subtitle": "Cel autora",
+      "level": "A2 / A2+",
+      "requirementIds": [
+        "III.2"
+      ],
+      "grammarIds": [],
+      "status": "draft",
+      "intro": "Autorski trening umiejętności egzaminacyjnej. Poznaj strategię i przejdź do praktyki.",
+      "notes": [
+        [
+          "Strategia",
+          "Zastanów się, jakiej reakcji autor oczekuje od czytelnika."
+        ]
+      ],
+      "examples": [],
+      "questions": [
+        {
+          "id": "rd-purpose-1",
+          "type": "choice",
+          "requirementIds": [
+            "III.2"
+          ],
+          "prompt": "Why was this notice written?",
+          "options": [
+            "To sell new swimming equipment",
+            "To announce a change in opening and lesson times",
+            "To invite people to a competition"
+          ],
+          "correct": 1,
+          "explanation": "It informs readers about a closure and rescheduling.",
+          "passage": "SWIMMING POOL NOTICE\nThe pool will be closed on Monday 8 June for repairs. All swimming lessons will take place on Wednesday at the usual times. Please keep your Monday ticket; it will be valid on Wednesday. Thank you for your patience."
+        },
+        {
+          "id": "rd-purpose-2",
+          "type": "choice",
+          "requirementIds": [
+            "III.2"
+          ],
+          "prompt": "Co zrobić z poniedziałkowym biletem?",
+          "options": [
+            "Zwrócić go.",
+            "Kupić drugi.",
+            "Zachować go."
+          ],
+          "correct": 2,
+          "explanation": "Please keep your Monday ticket.",
+          "passage": "SWIMMING POOL NOTICE\nThe pool will be closed on Monday 8 June for repairs. All swimming lessons will take place on Wednesday at the usual times. Please keep your Monday ticket; it will be valid on Wednesday. Thank you for your patience."
+        },
+        {
+          "id": "rd-purpose-3",
+          "type": "choice",
+          "requirementIds": [
+            "III.2"
+          ],
+          "prompt": "Kiedy odbędą się lekcje?",
+          "options": [
+            "W środę",
+            "W piątek",
+            "W poniedziałek"
+          ],
+          "correct": 0,
+          "explanation": "Wednesday at the usual times.",
+          "passage": "SWIMMING POOL NOTICE\nThe pool will be closed on Monday 8 June for repairs. All swimming lessons will take place on Wednesday at the usual times. Please keep your Monday ticket; it will be valid on Wednesday. Thank you for your patience."
+        }
+      ]
+    },
+    {
+      "id": "rd-context",
+      "module": "reading",
+      "title": "A short message",
+      "subtitle": "Okoliczności komunikatu",
+      "level": "A2 / A2+",
+      "requirementIds": [
+        "III.3"
+      ],
+      "grammarIds": [],
+      "status": "draft",
+      "intro": "Autorski trening umiejętności egzaminacyjnej. Poznaj strategię i przejdź do praktyki.",
+      "notes": [
+        [
+          "Strategia",
+          "Nadawca, odbiorca i miejsce wynikają z informacji w tekście."
+        ]
+      ],
+      "examples": [],
+      "questions": [
+        {
+          "id": "rd-context-1",
+          "type": "choice",
+          "requirementIds": [
+            "III.3"
+          ],
+          "prompt": "Who is the message for?",
+          "options": [
+            "Sam's father",
+            "Sam's teacher",
+            "Leo's mother"
+          ],
+          "correct": 0,
+          "explanation": "The greeting is Hi Dad.",
+          "passage": "Hi Dad,\nThe basketball match has just finished. I'm waiting outside the sports centre with Leo. His mum can drive us home, so you don't need to collect me. I'll be back before seven.\nSam"
+        },
+        {
+          "id": "rd-context-2",
+          "type": "choice",
+          "requirementIds": [
+            "III.3"
+          ],
+          "prompt": "Gdzie czeka Sam?",
+          "options": [
+            "W szkole",
+            "Przed ośrodkiem sportowym",
+            "Na dworcu"
+          ],
+          "correct": 1,
+          "explanation": "Outside the sports centre.",
+          "passage": "Hi Dad,\nThe basketball match has just finished. I'm waiting outside the sports centre with Leo. His mum can drive us home, so you don't need to collect me. I'll be back before seven.\nSam"
+        },
+        {
+          "id": "rd-context-3",
+          "type": "choice",
+          "requirementIds": [
+            "III.3"
+          ],
+          "prompt": "Kto go podwiezie?",
+          "options": [
+            "Ojciec Sama",
+            "Trener",
+            "Mama Leo"
+          ],
+          "correct": 2,
+          "explanation": "His mum can drive us home.",
+          "passage": "Hi Dad,\nThe basketball match has just finished. I'm waiting outside the sports centre with Leo. His mum can drive us home, so you don't need to collect me. I'll be back before seven.\nSam"
+        }
+      ]
+    },
+    {
+      "id": "rd-details",
+      "module": "reading",
+      "title": "A day trip to York",
+      "subtitle": "Szczegóły",
+      "level": "A2 / A2+",
+      "requirementIds": [
+        "III.4"
+      ],
+      "grammarIds": [],
+      "status": "draft",
+      "intro": "Autorski trening umiejętności egzaminacyjnej. Poznaj strategię i przejdź do praktyki.",
+      "notes": [
+        [
+          "Strategia",
+          "Podkreśl ograniczenia: daty, ceny, wymagania i wyjątki."
+        ]
+      ],
+      "examples": [],
+      "questions": [
+        {
+          "id": "rd-details-1",
+          "type": "choice",
+          "requirementIds": [
+            "III.4"
+          ],
+          "prompt": "O której zbiórka?",
+          "options": [
+            "7:45",
+            "8:00",
+            "8:15"
+          ],
+          "correct": 0,
+          "explanation": "Meet at 7.45 a.m.",
+          "passage": "YORK DAY TRIP — Saturday 12 September\nMeet at the school gate at 7.45 a.m. The coach leaves at 8.00. The price is £18 and includes transport and museum entry. Bring your own lunch and a bottle of water. Pupils under 14 must come with an adult."
+        },
+        {
+          "id": "rd-details-2",
+          "type": "choice",
+          "requirementIds": [
+            "III.4"
+          ],
+          "prompt": "Co nie jest wliczone w cenę?",
+          "options": [
+            "Transport",
+            "Wstęp do muzeum",
+            "Lunch"
+          ],
+          "correct": 2,
+          "explanation": "Bring your own lunch.",
+          "passage": "YORK DAY TRIP — Saturday 12 September\nMeet at the school gate at 7.45 a.m. The coach leaves at 8.00. The price is £18 and includes transport and museum entry. Bring your own lunch and a bottle of water. Pupils under 14 must come with an adult."
+        },
+        {
+          "id": "rd-details-3",
+          "type": "choice",
+          "requirementIds": [
+            "III.4"
+          ],
+          "prompt": "Kto musi przyjść z osobą dorosłą?",
+          "options": [
+            "Każdy uczestnik",
+            "Osoby poniżej 14 lat",
+            "Osoby powyżej 14 lat"
+          ],
+          "correct": 1,
+          "explanation": "Pupils under 14.",
+          "passage": "YORK DAY TRIP — Saturday 12 September\nMeet at the school gate at 7.45 a.m. The coach leaves at 8.00. The price is £18 and includes transport and museum entry. Bring your own lunch and a bottle of water. Pupils under 14 must come with an adult."
+        },
+        {
+          "id": "rd-details-4",
+          "type": "text",
+          "requirementIds": [
+            "III.4"
+          ],
+          "prompt": "Uzupełnij po polsku: Cena wycieczki wynosi ___ funtów.",
+          "answers": [
+            "18",
+            "osiemnaście"
+          ],
+          "explanation": "The price is £18.",
+          "passage": "YORK DAY TRIP — Saturday 12 September\nMeet at the school gate at 7.45 a.m. The coach leaves at 8.00. The price is £18 and includes transport and museum entry. Bring your own lunch and a bottle of water. Pupils under 14 must come with an adult.",
+          "answerLanguage": "pl"
+        }
+      ]
+    },
+    {
+      "id": "rd-coherence",
+      "module": "reading",
+      "title": "A lost wallet",
+      "subtitle": "Spójność tekstu",
+      "level": "A2 / A2+",
+      "requirementIds": [
+        "III.5"
+      ],
+      "grammarIds": [],
+      "status": "draft",
+      "intro": "Autorski trening umiejętności egzaminacyjnej. Poznaj strategię i przejdź do praktyki.",
+      "notes": [
+        [
+          "Strategia",
+          "Sprawdź, do czego odnoszą się zaimki i wyrażenia czasowe, oraz czy zdanie pasuje przed i po luce."
+        ]
+      ],
+      "examples": [],
+      "questions": [
+        {
+          "id": "rd-coherence-1",
+          "type": "choice",
+          "requirementIds": [
+            "III.5"
+          ],
+          "prompt": "Wybierz zdanie pasujące do luki [1].",
+          "options": [
+            "I picked it up and opened it.",
+            "She invited us to dinner.",
+            "I had never been to Spain."
+          ],
+          "correct": 0,
+          "explanation": "It refers to the wallet and explains how the narrator saw its contents.",
+          "passage": "On my way home from school, I found a wallet near the bus stop. [1] Inside it there was a name card, so I took it to the police station. Two days later the owner called to thank me. [2] I was happy that I could help."
+        },
+        {
+          "id": "rd-coherence-2",
+          "type": "choice",
+          "requirementIds": [
+            "III.5"
+          ],
+          "prompt": "Wybierz zdanie pasujące do luki [2].",
+          "options": [
+            "The bus was painted blue.",
+            "He said he had got his wallet back.",
+            "My sister prefers swimming."
+          ],
+          "correct": 1,
+          "explanation": "He refers to the owner and continues the story.",
+          "passage": "On my way home from school, I found a wallet near the bus stop. [1] Inside it there was a name card, so I took it to the police station. Two days later the owner called to thank me. [2] I was happy that I could help."
+        }
+      ]
+    },
+    {
+      "id": "rd-register",
+      "module": "reading",
+      "title": "Two ways to write",
+      "subtitle": "Rejestr tekstu",
+      "level": "A2 / A2+",
+      "requirementIds": [
+        "III.6"
+      ],
+      "grammarIds": [],
+      "status": "draft",
+      "intro": "Autorski trening umiejętności egzaminacyjnej. Poznaj strategię i przejdź do praktyki.",
+      "notes": [
+        [
+          "Strategia",
+          "Dopasuj styl do odbiorcy i celu. Zwróć uwagę na powitania i zakończenia."
+        ]
+      ],
+      "examples": [],
+      "questions": [
+        {
+          "id": "rd-register-1",
+          "type": "choice",
+          "requirementIds": [
+            "III.6"
+          ],
+          "prompt": "Która wiadomość jest bardziej formalna?",
+          "options": [
+            "A",
+            "B",
+            "Obie tak samo"
+          ],
+          "correct": 0,
+          "explanation": "Dear Ms Brown, I am writing and Kind regards signal formal style.",
+          "passage": "MESSAGE A\nDear Ms Brown,\nI am writing to ask for information about the summer course. Could you please send me the dates?\nKind regards,\nOliver\n\nMESSAGE B\nHi Ben!\nDo you fancy going to the cinema tomorrow? Let me know!\nOllie"
+        },
+        {
+          "id": "rd-register-2",
+          "type": "choice",
+          "requirementIds": [
+            "III.6"
+          ],
+          "prompt": "Co autor chce uzyskać w wiadomości A?",
+          "options": [
+            "Bilet do kina",
+            "Daty kursu",
+            "Adres kolegi"
+          ],
+          "correct": 1,
+          "explanation": "Could you please send me the dates?",
+          "passage": "MESSAGE A\nDear Ms Brown,\nI am writing to ask for information about the summer course. Could you please send me the dates?\nKind regards,\nOliver\n\nMESSAGE B\nHi Ben!\nDo you fancy going to the cinema tomorrow? Let me know!\nOllie"
+        },
+        {
+          "id": "rd-register-3",
+          "type": "choice",
+          "requirementIds": [
+            "III.6"
+          ],
+          "prompt": "Do kogo jest skierowana wiadomość B?",
+          "options": [
+            "Do urzędu",
+            "Do nauczycielki",
+            "Do znajomego"
+          ],
+          "correct": 2,
+          "explanation": "Hi Ben and the invitation signal a friend.",
+          "passage": "MESSAGE A\nDear Ms Brown,\nI am writing to ask for information about the summer course. Could you please send me the dates?\nKind regards,\nOliver\n\nMESSAGE B\nHi Ben!\nDo you fancy going to the cinema tomorrow? Let me know!\nOllie"
+        }
+      ]
+    },
+    {
+      "id": "lf-1",
+      "module": "functions",
+      "title": "Meeting people",
+      "subtitle": "Reagowanie w codziennych sytuacjach",
+      "level": "A2 / A2+",
+      "requirementIds": [
+        "VI.1",
+        "VI.2",
+        "VI.3",
+        "VI.4"
+      ],
+      "grammarIds": [],
+      "status": "draft",
+      "intro": "Autorski trening umiejętności egzaminacyjnej. Poznaj strategię i przejdź do praktyki.",
+      "notes": [
+        [
+          "Strategia",
+          "Przeczytaj sytuację. Ustal intencję: prośba, rada, zaproszenie czy reakcja. Wybierz wypowiedź, która naturalnie pasuje do kontekstu."
+        ]
+      ],
+      "examples": [],
+      "questions": [
+        {
+          "id": "lf-1",
+          "type": "choice",
+          "requirementIds": [
+            "VI.1"
+          ],
+          "prompt": "Jak przedstawisz koleżankę?",
+          "options": [
+            "This is my friend, Amy.",
+            "She is fine, thanks.",
+            "See you later."
+          ],
+          "correct": 0,
+          "explanation": "This is ... przedstawia osobę."
+        },
+        {
+          "id": "lf-2",
+          "type": "choice",
+          "requirementIds": [
+            "VI.2"
+          ],
+          "prompt": "Nie dosłyszałeś pytania. Co powiesz?",
+          "options": [
+            "Never mind.",
+            "Could you say that again, please?",
+            "I'm afraid you're right."
+          ],
+          "correct": 1,
+          "explanation": "Prośba o powtórzenie."
+        },
+        {
+          "id": "lf-3",
+          "type": "choice",
+          "requirementIds": [
+            "VI.3"
+          ],
+          "prompt": "Chcesz dowiedzieć się, kiedy odjeżdża autobus.",
+          "options": [
+            "How often do you swim?",
+            "Where did you buy it?",
+            "What time does the bus leave?"
+          ],
+          "correct": 2,
+          "explanation": "What time ...? pyta o godzinę."
+        },
+        {
+          "id": "lf-4",
+          "type": "choice",
+          "requirementIds": [
+            "VI.4"
+          ],
+          "prompt": "Zgadzasz się z opinią kolegi.",
+          "options": [
+            "I think you're right.",
+            "That's a pity.",
+            "It doesn't matter."
+          ],
+          "correct": 0,
+          "explanation": "I think you're right wyraża zgodę."
+        }
+      ]
+    },
+    {
+      "id": "lf-2",
+      "module": "functions",
+      "title": "Making plans",
+      "subtitle": "Reagowanie w codziennych sytuacjach",
+      "level": "A2 / A2+",
+      "requirementIds": [
+        "VI.5",
+        "VI.6",
+        "VI.7",
+        "VI.8"
+      ],
+      "grammarIds": [],
+      "status": "draft",
+      "intro": "Autorski trening umiejętności egzaminacyjnej. Poznaj strategię i przejdź do praktyki.",
+      "notes": [
+        [
+          "Strategia",
+          "Przeczytaj sytuację. Ustal intencję: prośba, rada, zaproszenie czy reakcja. Wybierz wypowiedź, która naturalnie pasuje do kontekstu."
+        ]
+      ],
+      "examples": [],
+      "questions": [
+        {
+          "id": "lf-5",
+          "type": "choice",
+          "requirementIds": [
+            "VI.5"
+          ],
+          "prompt": "Wolisz herbatę od kawy.",
+          "options": [
+            "I'd rather stay home.",
+            "I prefer tea to coffee.",
+            "I need some help."
+          ],
+          "correct": 1,
+          "explanation": "prefer A to B."
+        },
+        {
+          "id": "lf-6",
+          "type": "choice",
+          "requirementIds": [
+            "VI.6"
+          ],
+          "prompt": "Koleżanka wygrała zawody.",
+          "options": [
+            "I'm sorry to hear that.",
+            "Good luck next time.",
+            "Well done! Congratulations!"
+          ],
+          "correct": 2,
+          "explanation": "Congratulations! to gratulacje."
+        },
+        {
+          "id": "lf-7",
+          "type": "choice",
+          "requirementIds": [
+            "VI.7"
+          ],
+          "prompt": "Zaproś kolegę na urodziny.",
+          "options": [
+            "Would you like to come to my birthday party?",
+            "What did you get for your birthday?",
+            "Thanks for your invitation."
+          ],
+          "correct": 0,
+          "explanation": "Would you like to ...? zaprasza."
+        },
+        {
+          "id": "lf-8",
+          "type": "choice",
+          "requirementIds": [
+            "VI.8"
+          ],
+          "prompt": "Zaproponuj wspólną wycieczkę rowerową.",
+          "options": [
+            "You must buy a bike.",
+            "Why don't we go cycling?",
+            "I went cycling yesterday."
+          ],
+          "correct": 1,
+          "explanation": "Why don't we ...? to propozycja."
+        }
+      ]
+    },
+    {
+      "id": "lf-3",
+      "module": "functions",
+      "title": "Advice and requests",
+      "subtitle": "Reagowanie w codziennych sytuacjach",
+      "level": "A2 / A2+",
+      "requirementIds": [
+        "VI.9",
+        "VI.10",
+        "VI.11",
+        "VI.12"
+      ],
+      "grammarIds": [],
+      "status": "draft",
+      "intro": "Autorski trening umiejętności egzaminacyjnej. Poznaj strategię i przejdź do praktyki.",
+      "notes": [
+        [
+          "Strategia",
+          "Przeczytaj sytuację. Ustal intencję: prośba, rada, zaproszenie czy reakcja. Wybierz wypowiedź, która naturalnie pasuje do kontekstu."
+        ]
+      ],
+      "examples": [],
+      "questions": [
+        {
+          "id": "lf-9",
+          "type": "choice",
+          "requirementIds": [
+            "VI.9"
+          ],
+          "prompt": "Koleżanka ma jutro sprawdzian i jest zmęczona.",
+          "options": [
+            "You can't go to school.",
+            "You shouldn't ask me.",
+            "You should get some sleep."
+          ],
+          "correct": 2,
+          "explanation": "Should służy do udzielania rady."
+        },
+        {
+          "id": "lf-10",
+          "type": "choice",
+          "requirementIds": [
+            "VI.10"
+          ],
+          "prompt": "Zapytaj, czy możesz otworzyć okno.",
+          "options": [
+            "May I open the window?",
+            "Do you open windows?",
+            "The window is open."
+          ],
+          "correct": 0,
+          "explanation": "May I ...? pyta o pozwolenie."
+        },
+        {
+          "id": "lf-11",
+          "type": "choice",
+          "requirementIds": [
+            "VI.11"
+          ],
+          "prompt": "Ostrzeż kolegę przed śliską podłogą.",
+          "options": [
+            "Make yourself at home.",
+            "Be careful! The floor is wet.",
+            "Help yourself."
+          ],
+          "correct": 1,
+          "explanation": "Be careful! to ostrzeżenie."
+        },
+        {
+          "id": "lf-12",
+          "type": "choice",
+          "requirementIds": [
+            "VI.12"
+          ],
+          "prompt": "Poproś o pożyczenie długopisu.",
+          "options": [
+            "I bought a pen yesterday.",
+            "Would you like a pencil?",
+            "Could you lend me a pen, please?"
+          ],
+          "correct": 2,
+          "explanation": "Could you ...? to uprzejma prośba."
+        }
+      ]
+    },
+    {
+      "id": "lf-4",
+      "module": "functions",
+      "title": "Feelings and courtesy",
+      "subtitle": "Reagowanie w codziennych sytuacjach",
+      "level": "A2 / A2+",
+      "requirementIds": [
+        "VI.13",
+        "VI.14"
+      ],
+      "grammarIds": [],
+      "status": "draft",
+      "intro": "Autorski trening umiejętności egzaminacyjnej. Poznaj strategię i przejdź do praktyki.",
+      "notes": [
+        [
+          "Strategia",
+          "Przeczytaj sytuację. Ustal intencję: prośba, rada, zaproszenie czy reakcja. Wybierz wypowiedź, która naturalnie pasuje do kontekstu."
+        ]
+      ],
+      "examples": [],
+      "questions": [
+        {
+          "id": "lf-13",
+          "type": "choice",
+          "requirementIds": [
+            "VI.13"
+          ],
+          "prompt": "Wyraź rozczarowanie odwołanym koncertem.",
+          "options": [
+            "What a shame!",
+            "That's brilliant!",
+            "You're welcome."
+          ],
+          "correct": 0,
+          "explanation": "What a shame! wyraża żal."
+        },
+        {
+          "id": "lf-14",
+          "type": "choice",
+          "requirementIds": [
+            "VI.14"
+          ],
+          "prompt": "Ktoś dziękuje ci za pomoc.",
+          "options": [
+            "Good luck!",
+            "You're welcome.",
+            "Excuse me."
+          ],
+          "correct": 1,
+          "explanation": "You're welcome to reakcja na podziękowanie."
+        }
+      ]
+    },
+    {
+      "id": "lf-open",
+      "module": "functions",
+      "title": "Complete the conversation",
+      "subtitle": "Uzupełnianie dialogów",
+      "level": "A2 / A2+",
+      "requirementIds": [
+        "VI.2",
+        "VI.7",
+        "VI.9",
+        "VI.12",
+        "VI.14"
+      ],
+      "grammarIds": [],
+      "status": "draft",
+      "intro": "Autorski trening umiejętności egzaminacyjnej. Poznaj strategię i przejdź do praktyki.",
+      "notes": [
+        [
+          "Strategia",
+          "Zachowaj sens i gramatykę. Wpisz tylko brakujący fragment, nie cały dialog."
+        ]
+      ],
+      "examples": [],
+      "questions": [
+        {
+          "id": "lf-open-1",
+          "type": "text",
+          "requirementIds": [
+            "VI.2"
+          ],
+          "prompt": "A: I live near the station.\nB: Sorry, could you ___ that again, please?",
+          "answers": [
+            "say",
+            "repeat"
+          ],
+          "explanation": "Could you say/repeat that again?"
+        },
+        {
+          "id": "lf-open-2",
+          "type": "text",
+          "requirementIds": [
+            "VI.7"
+          ],
+          "prompt": "A: Would you ___ to come to my party?\nB: Yes, I'd love to.",
+          "answers": [
+            "like"
+          ],
+          "explanation": "Would you like to ...?"
+        },
+        {
+          "id": "lf-open-3",
+          "type": "text",
+          "requirementIds": [
+            "VI.9"
+          ],
+          "prompt": "A: I've got a headache.\nB: You ___ see a doctor. (udziel rady)",
+          "answers": [
+            "should",
+            "ought to"
+          ],
+          "explanation": "Should / ought to express advice."
+        },
+        {
+          "id": "lf-open-4",
+          "type": "text",
+          "requirementIds": [
+            "VI.12"
+          ],
+          "prompt": "A: Could I ___ your phone, please? (pożyczyć na chwilę)\nB: Sure.",
+          "answers": [
+            "borrow",
+            "use"
+          ],
+          "explanation": "Borrow lub use pasuje do prośby o skorzystanie z telefonu."
+        },
+        {
+          "id": "lf-open-5",
+          "type": "text",
+          "requirementIds": [
+            "VI.14"
+          ],
+          "prompt": "A: Thanks for your help.\nB: You're ___.",
+          "answers": [
+            "welcome"
+          ],
+          "explanation": "You're welcome."
+        }
+      ]
+    },
+    {
+      "id": "med-map",
+      "module": "mediation",
+      "title": "A town map",
+      "subtitle": "Przetwarzanie informacji z ilustracji",
+      "level": "A2 / A2+",
+      "requirementIds": [
+        "VIII.1"
+      ],
+      "grammarIds": [],
+      "status": "draft",
+      "intro": "Autorski trening umiejętności egzaminacyjnej. Poznaj strategię i przejdź do praktyki.",
+      "notes": [
+        [
+          "Strategia",
+          "Zlokalizuj obiekty na mapie i zapisz ich angielskie nazwy lub relacje przestrzenne."
+        ]
+      ],
+      "examples": [],
+      "questions": [
+        {
+          "id": "med-map-1",
+          "type": "text",
+          "requirementIds": [
+            "VIII.1"
+          ],
+          "prompt": "Complete: The museum is north of the ___.",
+          "answers": [
+            "station"
+          ],
+          "explanation": "Muzeum jest bezpośrednio na północ od dworca.",
+          "image": "assets/town-map.svg",
+          "imageAlt": "Mapa: biblioteka w lewym górnym rogu, muzeum w prawym górnym, kawiarnia w lewym dolnym, dworzec w prawym dolnym. Północ u góry."
+        },
+        {
+          "id": "med-map-2",
+          "type": "text",
+          "requirementIds": [
+            "VIII.1"
+          ],
+          "prompt": "Complete: The café is south of the ___.",
+          "answers": [
+            "library"
+          ],
+          "explanation": "Kawiarnia znajduje się na południe od biblioteki.",
+          "image": "assets/town-map.svg",
+          "imageAlt": "Mapa: biblioteka w lewym górnym rogu, muzeum w prawym górnym, kawiarnia w lewym dolnym, dworzec w prawym dolnym. Północ u góry."
+        }
+      ]
+    },
+    {
+      "id": "med-information",
+      "module": "mediation",
+      "title": "Information transfer",
+      "subtitle": "Przekazywanie informacji między językami",
+      "level": "A2 / A2+",
+      "requirementIds": [
+        "VIII.2",
+        "VIII.3"
+      ],
+      "grammarIds": [],
+      "status": "draft",
+      "intro": "Autorski trening umiejętności egzaminacyjnej. Poznaj strategię i przejdź do praktyki.",
+      "notes": [
+        [
+          "Strategia",
+          "Nie tłumacz mechanicznie całego tekstu. Przekaż konkretną informację w języku wskazanym w poleceniu."
+        ]
+      ],
+      "examples": [],
+      "questions": [
+        {
+          "id": "med-info-1",
+          "type": "text",
+          "requirementIds": [
+            "VIII.2"
+          ],
+          "prompt": "Uzupełnij po polsku: Pokaz muzyczny jest ___ (koszt).",
+          "answers": [
+            "bezpłatny",
+            "darmowy",
+            "za darmo"
+          ],
+          "explanation": "Free oznacza bezpłatny.",
+          "table": [
+            [
+              "Activity",
+              "Start",
+              "Price"
+            ],
+            [
+              "Art workshop",
+              "10:30",
+              "£5"
+            ],
+            [
+              "Music show",
+              "12:00",
+              "Free"
+            ],
+            [
+              "Film",
+              "14:15",
+              "£4"
+            ]
+          ],
+          "answerLanguage": "pl"
+        },
+        {
+          "id": "med-info-2",
+          "type": "text",
+          "requirementIds": [
+            "VIII.2"
+          ],
+          "prompt": "Uzupełnij po polsku: Film rozpoczyna się o godzinie ___. (użyj cyfr)",
+          "answers": [
+            "14:15",
+            "14.15"
+          ],
+          "explanation": "Film begins at 14:15.",
+          "table": [
+            [
+              "Activity",
+              "Start",
+              "Price"
+            ],
+            [
+              "Art workshop",
+              "10:30",
+              "£5"
+            ],
+            [
+              "Music show",
+              "12:00",
+              "Free"
+            ],
+            [
+              "Film",
+              "14:15",
+              "£4"
+            ]
+          ],
+          "answerLanguage": "pl"
+        },
+        {
+          "id": "med-info-3",
+          "type": "text",
+          "requirementIds": [
+            "VIII.3"
+          ],
+          "prompt": "Napisz po angielsku: Warsztaty plastyczne kosztują pięć funtów.",
+          "answers": [
+            "The art workshop costs five pounds.",
+            "The art workshop costs £5.",
+            "The art workshop costs five pounds",
+            "The art workshop costs £5",
+            "Art workshops cost five pounds.",
+            "Art workshops cost £5."
+          ],
+          "explanation": "The art workshop costs £5."
+        },
+        {
+          "id": "med-info-4",
+          "type": "text",
+          "requirementIds": [
+            "VIII.3"
+          ],
+          "prompt": "Uzupełnij po angielsku: Biblioteka jest zamknięta w poniedziałki. The library is closed ___.",
+          "answers": [
+            "on Mondays",
+            "every Monday"
+          ],
+          "explanation": "On Mondays / every Monday oznacza w każdy poniedziałek."
+        }
+      ]
+    },
+    {
+      "id": "ue-1",
+      "module": "use",
+      "title": "Grammar in context",
+      "subtitle": "Środki językowe – kontekst i transformacje",
+      "level": "A2 / A2+",
+      "requirementIds": [
+        "I.3",
+        "I.5",
+        "VIII.3",
+        "XIV"
+      ],
+      "grammarIds": [
+        "G.verb.9",
+        "G.syntax.1",
+        "G.pronoun.2",
+        "G.adverb.2",
+        "G.syntax.7"
+      ],
+      "status": "draft",
+      "intro": "Autorski trening umiejętności egzaminacyjnej. Poznaj strategię i przejdź do praktyki.",
+      "notes": [
+        [
+          "Strategia",
+          "Zachowaj znaczenie zdania. Sprawdź czas, podmiot, liczbę słów i formę czasownika."
+        ]
+      ],
+      "examples": [],
+      "questions": [
+        {
+          "id": "ue1-1",
+          "type": "text",
+          "requirementIds": [
+            "I.5"
+          ],
+          "prompt": "Uzupełnij: My brother ___ (not play) computer games on weekdays.",
+          "answers": [
+            "doesn't play",
+            "does not play"
+          ],
+          "explanation": "Doesn't + forma podstawowa."
+        },
+        {
+          "id": "ue1-2",
+          "type": "text",
+          "requirementIds": [
+            "VIII.3"
+          ],
+          "prompt": "Przetłumacz fragment: (Czy kiedykolwiek byłeś) ___ to London?",
+          "answers": [
+            "Have you ever been"
+          ],
+          "explanation": "Present Perfect dla doświadczeń."
+        },
+        {
+          "id": "ue1-3",
+          "type": "text",
+          "requirementIds": [
+            "I.3"
+          ],
+          "prompt": "Uzupełnij bez zmiany znaczenia: This is my book. → This book is ___.",
+          "answers": [
+            "mine"
+          ],
+          "explanation": "Mine zastępuje my book."
+        },
+        {
+          "id": "ue1-4",
+          "type": "text",
+          "requirementIds": [
+            "I.5"
+          ],
+          "prompt": "Uzupełnij bez zmiany znaczenia: The bag is too heavy for me to carry. → The bag isn't light ___ for me to carry.",
+          "answers": [
+            "enough"
+          ],
+          "explanation": "Enough występuje po przymiotniku."
+        },
+        {
+          "id": "ue1-5",
+          "type": "text",
+          "requirementIds": [
+            "XIV"
+          ],
+          "prompt": "Wpisz brytyjską lub amerykańską pisownię słowa „kolor”.",
+          "answers": [
+            "colour",
+            "color"
+          ],
+          "explanation": "Obie pisownie są prawidłowe."
+        },
+        {
+          "id": "ue1-6",
+          "type": "text",
+          "requirementIds": [
+            "I.3"
+          ],
+          "prompt": "Uzupełnij: If I ___ (pass) the exam, I'll celebrate.",
+          "answers": [
+            "pass"
+          ],
+          "explanation": "Po if w pierwszym okresie warunkowym używamy Present Simple."
+        }
+      ]
+    },
+    {
+      "id": "ue-2",
+      "module": "use",
+      "title": "Vocabulary in context",
+      "subtitle": "Środki językowe – słownictwo",
+      "level": "A2 / A2+",
+      "requirementIds": [
+        "I.6",
+        "I.7",
+        "I.8",
+        "I.11",
+        "I.12"
+      ],
+      "grammarIds": [],
+      "status": "draft",
+      "intro": "Autorski trening umiejętności egzaminacyjnej. Poznaj strategię i przejdź do praktyki.",
+      "notes": [
+        [
+          "Strategia",
+          "Czytaj zdanie w całości. Wybierz słowo pasujące znaczeniowo i gramatycznie."
+        ]
+      ],
+      "examples": [],
+      "questions": [
+        {
+          "id": "ue2-1",
+          "type": "choice",
+          "requirementIds": [
+            "I.6"
+          ],
+          "prompt": "Could I have the ___, please? I'd like to pay.",
+          "options": [
+            "recipe",
+            "bill",
+            "menu"
+          ],
+          "correct": 1,
+          "explanation": "Bill oznacza rachunek w restauracji."
+        },
+        {
+          "id": "ue2-2",
+          "type": "choice",
+          "requirementIds": [
+            "I.7"
+          ],
+          "prompt": "Keep the ___ if you want to return the shoes.",
+          "options": [
+            "receipt",
+            "change",
+            "size"
+          ],
+          "correct": 0,
+          "explanation": "Receipt oznacza paragon."
+        },
+        {
+          "id": "ue2-3",
+          "type": "choice",
+          "requirementIds": [
+            "I.8"
+          ],
+          "prompt": "The train was ___, so we arrived an hour late.",
+          "options": [
+            "crowded",
+            "early",
+            "delayed"
+          ],
+          "correct": 2,
+          "explanation": "Delayed oznacza opóźniony."
+        },
+        {
+          "id": "ue2-4",
+          "type": "choice",
+          "requirementIds": [
+            "I.11"
+          ],
+          "prompt": "I've got a sore ___. It hurts when I swallow.",
+          "options": [
+            "ankle",
+            "throat",
+            "knee"
+          ],
+          "correct": 1,
+          "explanation": "Sore throat to ból gardła."
+        },
+        {
+          "id": "ue2-5",
+          "type": "choice",
+          "requirementIds": [
+            "I.12"
+          ],
+          "prompt": "I can't use my laptop because I left the ___ at home.",
+          "options": [
+            "charger",
+            "password",
+            "website"
+          ],
+          "correct": 0,
+          "explanation": "Charger to ładowarka."
+        }
+      ]
+    },
+    {
+      "id": "wr-home",
+      "module": "writing",
+      "title": "My new home",
+      "subtitle": "E-mail do kolegi",
+      "level": "A2 / A2+",
+      "requirementIds": [
+        "V.1",
+        "V.5",
+        "V.8",
+        "VII.2",
+        "VII.5",
+        "VII.7",
+        "VII.14"
+      ],
+      "grammarIds": [],
+      "status": "draft",
+      "intro": "Autorski trening umiejętności egzaminacyjnej. Poznaj strategię i przejdź do praktyki.",
+      "notes": [
+        [
+          "Strategia",
+          "Rozwiń wszystkie trzy punkty. Podaj konkretne szczegóły. Dbaj o spójność, zakres i poprawność języka."
+        ]
+      ],
+      "examples": [],
+      "questions": [],
+      "writing": {
+        "prompt": "Niedawno przeprowadziłeś się do nowego domu. Napisz e-mail do kolegi z Anglii.",
+        "bullets": [
+          "Opisz swój nowy pokój.",
+          "Wyjaśnij, dlaczego podoba Ci się nowa okolica.",
+          "Zaproś kolegę do siebie."
+        ],
+        "opening": "Hi Tom,",
+        "model": "I've just moved to a new house. My bedroom is upstairs and it has a big window overlooking the garden. There is also a desk where I can do my homework. I like our new neighbourhood because there is a park nearby and I can cycle there after school. Would you like to visit me next Saturday? We could play football in the park and have pizza in the evening. Let me know if you can come!\nSee you soon,\nAlex"
+      }
+    },
+    {
+      "id": "wr-trip",
+      "module": "writing",
+      "title": "A school trip",
+      "subtitle": "Wpis na blogu",
+      "level": "A2 / A2+",
+      "requirementIds": [
+        "V.2",
+        "V.3",
+        "V.6",
+        "V.7",
+        "VII.4",
+        "VII.13"
+      ],
+      "grammarIds": [],
+      "status": "draft",
+      "intro": "Autorski trening umiejętności egzaminacyjnej. Poznaj strategię i przejdź do praktyki.",
+      "notes": [
+        [
+          "Strategia",
+          "Rozwiń wszystkie trzy punkty. Podaj konkretne szczegóły. Dbaj o spójność, zakres i poprawność języka."
+        ]
+      ],
+      "examples": [],
+      "questions": [],
+      "writing": {
+        "prompt": "Wróciłeś z wycieczki szkolnej. Napisz wpis na blogu.",
+        "bullets": [
+          "Napisz, dokąd pojechałeś i co tam robiłeś.",
+          "Opisz niespodziewane wydarzenie.",
+          "Wyraź opinię o wycieczce i uzasadnij ją."
+        ],
+        "opening": "Hi everyone!",
+        "model": "Last Friday our class went to York. We visited a museum and walked around the old city walls with our teacher. Something unexpected happened at lunchtime: it started raining heavily, so we had to eat our sandwiches inside a café. Luckily, the owner was very friendly and let us sit together. I really enjoyed the trip because I learnt a lot about history and spent time with my friends. I'd love to go there again."
+      }
+    },
+    {
+      "id": "wr-club",
+      "module": "writing",
+      "title": "Starting a club",
+      "subtitle": "E-mail z propozycją",
+      "level": "A2 / A2+",
+      "requirementIds": [
+        "V.4",
+        "V.6",
+        "V.8",
+        "VII.3",
+        "VII.8",
+        "VII.10",
+        "VII.12"
+      ],
+      "grammarIds": [],
+      "status": "draft",
+      "intro": "Autorski trening umiejętności egzaminacyjnej. Poznaj strategię i przejdź do praktyki.",
+      "notes": [
+        [
+          "Strategia",
+          "Rozwiń wszystkie trzy punkty. Podaj konkretne szczegóły. Dbaj o spójność, zakres i poprawność języka."
+        ]
+      ],
+      "examples": [],
+      "questions": [],
+      "writing": {
+        "prompt": "Chcesz założyć szkolny klub językowy. Napisz e-mail do nauczyciela.",
+        "bullets": [
+          "Wyjaśnij, dlaczego chcesz założyć klub.",
+          "Zaproponuj miejsce i plan pierwszego spotkania.",
+          "Poproś o zgodę i pomoc."
+        ],
+        "opening": "Dear Ms Brown,",
+        "model": "I would like to start an English club at our school because many pupils want to practise speaking outside lessons. I suggest meeting in the library on Thursday after school. At our first meeting we could play word games and prepare short dialogues in pairs. Could we use the library for an hour each week? I would also be grateful if you could help us choose some suitable materials. Thank you for your time.\nKind regards,\nAlex"
+      }
+    },
+    {
+      "id": "wr-advice",
+      "module": "writing",
+      "title": "Helping a friend",
+      "subtitle": "E-mail z radą",
+      "level": "A2 / A2+",
+      "requirementIds": [
+        "V.5",
+        "V.6",
+        "V.7",
+        "VII.9",
+        "VII.11",
+        "VII.13",
+        "VII.14"
+      ],
+      "grammarIds": [],
+      "status": "draft",
+      "intro": "Autorski trening umiejętności egzaminacyjnej. Poznaj strategię i przejdź do praktyki.",
+      "notes": [
+        [
+          "Strategia",
+          "Rozwiń wszystkie trzy punkty. Podaj konkretne szczegóły. Dbaj o spójność, zakres i poprawność języka."
+        ]
+      ],
+      "examples": [],
+      "questions": [],
+      "writing": {
+        "prompt": "Kolega z Anglii stresuje się przed egzaminem. Napisz e-mail.",
+        "bullets": [
+          "Wyjaśnij, że rozumiesz jego sytuację.",
+          "Udziel dwóch konkretnych rad.",
+          "Zaproponuj wspólną naukę."
+        ],
+        "opening": "Hi Ben,",
+        "model": "I'm sorry to hear that you're worried about your exam. I felt the same before my maths test last month, so I understand how difficult it can be. You should make a short study plan and take regular breaks. Don't stay up too late because you need enough sleep. Why don't we revise together online on Wednesday? We could practise some questions and explain the difficult ones to each other. I'm sure you can do it!\nBest wishes,\nAlex"
+      }
+    },
+    {
+      "id": "wr-celebration",
+      "module": "writing",
+      "title": "Good news",
+      "subtitle": "E-mail z gratulacjami",
+      "level": "A2 / A2+",
+      "requirementIds": [
+        "V.2",
+        "V.4",
+        "V.7",
+        "VII.1",
+        "VII.6",
+        "VII.7",
+        "VII.13"
+      ],
+      "grammarIds": [],
+      "status": "draft",
+      "intro": "Autorski trening umiejętności egzaminacyjnej. Poznaj strategię i przejdź do praktyki.",
+      "notes": [
+        [
+          "Strategia",
+          "Rozwiń wszystkie trzy punkty. Podaj konkretne szczegóły. Dbaj o spójność, zakres i poprawność języka."
+        ]
+      ],
+      "examples": [],
+      "questions": [],
+      "writing": {
+        "prompt": "Twój znajomy zdobył nagrodę w konkursie. Napisz e-mail.",
+        "bullets": [
+          "Pogratuluj mu i napisz, jak się czujesz.",
+          "Przedstaw osobę, która pomogła Ci w podobnym konkursie.",
+          "Zaproponuj wspólne świętowanie."
+        ],
+        "opening": "Hi Sam,",
+        "model": "Congratulations on winning the competition! I'm really proud of you because I know how hard you worked. Last year I took part in a similar contest. My friend Lucy helped me prepare by listening to my presentation and giving me useful advice. She is very patient and always has great ideas. Let's celebrate your success this weekend. We could meet at the café near the park and invite a few friends. What do you think?\nSee you soon,\nAlex"
+      }
+    },
+    {
+      "id": "wr-exchange",
+      "module": "writing",
+      "title": "A student exchange",
+      "subtitle": "Wpis informacyjny",
+      "level": "A2 / A2+",
+      "requirementIds": [
+        "V.1",
+        "V.3",
+        "V.4",
+        "V.8",
+        "VII.2",
+        "VII.3",
+        "VII.5"
+      ],
+      "grammarIds": [],
+      "status": "draft",
+      "intro": "Autorski trening umiejętności egzaminacyjnej. Poznaj strategię i przejdź do praktyki.",
+      "notes": [
+        [
+          "Strategia",
+          "Rozwiń wszystkie trzy punkty. Podaj konkretne szczegóły. Dbaj o spójność, zakres i poprawność języka."
+        ]
+      ],
+      "examples": [],
+      "questions": [],
+      "writing": {
+        "prompt": "Twoja szkoła organizuje wymianę uczniowską. Napisz wpis na blogu.",
+        "bullets": [
+          "Opisz osobę, z którą będziesz mieszkać.",
+          "Napisz, co planujesz podczas wymiany.",
+          "Wyjaśnij, czego chciałbyś się nauczyć i dlaczego."
+        ],
+        "opening": "Hi everyone!",
+        "model": "Next month I'm taking part in a school exchange. I'll stay with a student called Jamie, who is fourteen and loves playing basketball. We have already exchanged a few messages and he seems very friendly. During the exchange, we are going to visit his school, explore the city and cook dinner together. I'd like to improve my English pronunciation because I sometimes find it difficult to speak clearly. I hope the trip will give me more confidence."
+      }
     }
   ]
 }

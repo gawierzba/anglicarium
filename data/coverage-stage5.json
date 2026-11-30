@@ -1,0 +1,384 @@
+[
+  {
+    "id": "II.1",
+    "lessonIds": [
+      "ls-instructions"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "II.2",
+    "lessonIds": [
+      "ls-main"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "II.3",
+    "lessonIds": [
+      "ls-purpose"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "II.4",
+    "lessonIds": [
+      "ls-context"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "II.5",
+    "lessonIds": [
+      "ls-details"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "II.6",
+    "lessonIds": [
+      "ls-register"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "III.1",
+    "lessonIds": [
+      "rd-main"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "III.2",
+    "lessonIds": [
+      "rd-purpose"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "III.3",
+    "lessonIds": [
+      "rd-context"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "III.4",
+    "lessonIds": [
+      "rd-details"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "III.5",
+    "lessonIds": [
+      "rd-coherence"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "III.6",
+    "lessonIds": [
+      "rd-register"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "V.1",
+    "lessonIds": [
+      "wr-home",
+      "wr-exchange"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "V.2",
+    "lessonIds": [
+      "wr-trip",
+      "wr-celebration"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "V.3",
+    "lessonIds": [
+      "wr-trip",
+      "wr-exchange"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "V.4",
+    "lessonIds": [
+      "wr-club",
+      "wr-celebration",
+      "wr-exchange"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "V.5",
+    "lessonIds": [
+      "wr-home",
+      "wr-advice"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "V.6",
+    "lessonIds": [
+      "wr-trip",
+      "wr-club",
+      "wr-advice"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "V.7",
+    "lessonIds": [
+      "wr-trip",
+      "wr-advice",
+      "wr-celebration"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "V.8",
+    "lessonIds": [
+      "wr-home",
+      "wr-club",
+      "wr-exchange"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "VI.1",
+    "lessonIds": [
+      "lf-1"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "VI.2",
+    "lessonIds": [
+      "lf-1",
+      "lf-open"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "VI.3",
+    "lessonIds": [
+      "lf-1"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "VI.4",
+    "lessonIds": [
+      "lf-1"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "VI.5",
+    "lessonIds": [
+      "lf-2"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "VI.6",
+    "lessonIds": [
+      "lf-2"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "VI.7",
+    "lessonIds": [
+      "lf-2",
+      "lf-open"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "VI.8",
+    "lessonIds": [
+      "lf-2"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "VI.9",
+    "lessonIds": [
+      "lf-3",
+      "lf-open"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "VI.10",
+    "lessonIds": [
+      "lf-3"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "VI.11",
+    "lessonIds": [
+      "lf-3"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "VI.12",
+    "lessonIds": [
+      "lf-3",
+      "lf-open"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "VI.13",
+    "lessonIds": [
+      "lf-4"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "VI.14",
+    "lessonIds": [
+      "lf-4",
+      "lf-open"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "VII.1",
+    "lessonIds": [
+      "wr-celebration"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "VII.2",
+    "lessonIds": [
+      "wr-home",
+      "wr-exchange"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "VII.3",
+    "lessonIds": [
+      "wr-club",
+      "wr-exchange"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "VII.4",
+    "lessonIds": [
+      "wr-trip"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "VII.5",
+    "lessonIds": [
+      "wr-home",
+      "wr-exchange"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "VII.6",
+    "lessonIds": [
+      "wr-celebration"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "VII.7",
+    "lessonIds": [
+      "wr-home",
+      "wr-celebration"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "VII.8",
+    "lessonIds": [
+      "wr-club"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "VII.9",
+    "lessonIds": [
+      "wr-advice"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "VII.10",
+    "lessonIds": [
+      "wr-club"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "VII.11",
+    "lessonIds": [
+      "wr-advice"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "VII.12",
+    "lessonIds": [
+      "wr-club"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "VII.13",
+    "lessonIds": [
+      "wr-trip",
+      "wr-advice",
+      "wr-celebration"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "VII.14",
+    "lessonIds": [
+      "wr-home",
+      "wr-advice"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "VIII.1",
+    "lessonIds": [
+      "med-map"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "VIII.2",
+    "lessonIds": [
+      "med-information"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "VIII.3",
+    "lessonIds": [
+      "med-information",
+      "ue-1"
+    ],
+    "status": "draft"
+  }
+]
