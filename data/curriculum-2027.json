@@ -1,0 +1,989 @@
+{
+  "version": "0.1.0",
+  "verifiedOn": "2026-11-30",
+  "targetExam": 2027,
+  "scope": "II.1",
+  "level": {
+    "production": "A2",
+    "reception": "A2+"
+  },
+  "sources": {
+    "curriculum": "https://eli.gov.pl/api/acts/DU/2024/996/text.html",
+    "guide": "https://bip.cke.gov.pl/attachments/download/9818",
+    "current": "https://egzaminy.gov.pl/cke/egzamin-osmoklasisty/podstawa-programowa",
+    "schedule": "https://bip.cke.gov.pl/artykul/295/1998/2026-2027"
+  },
+  "requirements": [
+    {
+      "id": "I.1",
+      "module": "Vocabulary",
+      "priority": "core",
+      "label": "Dane osobowe, etapy życia, wygląd, charakter, rzeczy osobiste, emocje, zdolności i zainteresowania",
+      "status": "planned"
+    },
+    {
+      "id": "I.2",
+      "module": "Vocabulary",
+      "priority": "core",
+      "label": "Dom, otoczenie, wnętrza, wyposażenie, obowiązki",
+      "status": "planned"
+    },
+    {
+      "id": "I.3",
+      "module": "Vocabulary",
+      "priority": "core",
+      "label": "Szkoła, przedmioty, nauka, przybory, oceny, życie szkolne i zajęcia dodatkowe",
+      "status": "planned"
+    },
+    {
+      "id": "I.4",
+      "module": "Vocabulary",
+      "priority": "core",
+      "label": "Zawody, zadania pracowników, miejsca pracy",
+      "status": "planned"
+    },
+    {
+      "id": "I.5",
+      "module": "Vocabulary",
+      "priority": "core",
+      "label": "Relacje, rodzina, rutyna, czas, wypoczynek, uroczystości, problemy",
+      "status": "planned"
+    },
+    {
+      "id": "I.6",
+      "module": "Vocabulary",
+      "priority": "core",
+      "label": "Żywność, posiłki, przygotowanie potraw, gastronomia",
+      "status": "planned"
+    },
+    {
+      "id": "I.7",
+      "module": "Vocabulary",
+      "priority": "core",
+      "label": "Sklepy, produkty, ich właściwości, transakcje, zwroty, promocje, usługi",
+      "status": "planned"
+    },
+    {
+      "id": "I.8",
+      "module": "Vocabulary",
+      "priority": "core",
+      "label": "Transport, nawigacja, noclegi, wycieczki, zabytki",
+      "status": "planned"
+    },
+    {
+      "id": "I.9",
+      "module": "Vocabulary",
+      "priority": "core",
+      "label": "Twórczość, dzieła, wydarzenia kulturalne, obyczaje, media",
+      "status": "planned"
+    },
+    {
+      "id": "I.10",
+      "module": "Vocabulary",
+      "priority": "core",
+      "label": "Dyscypliny, wyposażenie, obiekty, wydarzenia i aktywność",
+      "status": "planned"
+    },
+    {
+      "id": "I.11",
+      "module": "Vocabulary",
+      "priority": "core",
+      "label": "Zdrowe nawyki, samopoczucie, choroby, symptomy, leczenie",
+      "status": "planned"
+    },
+    {
+      "id": "I.12",
+      "module": "Vocabulary",
+      "priority": "core",
+      "label": "Wynalazki, urządzenia, technologie cyfrowe i komunikacja",
+      "status": "planned"
+    },
+    {
+      "id": "I.13",
+      "module": "Vocabulary",
+      "priority": "core",
+      "label": "Pogoda, sezony, flora, fauna, krajobraz, ekologia",
+      "status": "planned"
+    },
+    {
+      "id": "II.1",
+      "module": "Listening",
+      "priority": "core",
+      "label": "Rozumienie instrukcji",
+      "status": "planned"
+    },
+    {
+      "id": "II.2",
+      "module": "Listening",
+      "priority": "core",
+      "label": "Główna myśl nagrania lub jego fragmentu",
+      "status": "planned"
+    },
+    {
+      "id": "II.3",
+      "module": "Listening",
+      "priority": "core",
+      "label": "Cel mówiącego",
+      "status": "planned"
+    },
+    {
+      "id": "II.4",
+      "module": "Listening",
+      "priority": "core",
+      "label": "Okoliczności rozmowy",
+      "status": "planned"
+    },
+    {
+      "id": "II.5",
+      "module": "Listening",
+      "priority": "core",
+      "label": "Wyszukiwanie szczegółów",
+      "status": "planned"
+    },
+    {
+      "id": "II.6",
+      "module": "Listening",
+      "priority": "core",
+      "label": "Rejestr formalny i nieformalny",
+      "status": "planned"
+    },
+    {
+      "id": "III.1",
+      "module": "Reading",
+      "priority": "core",
+      "label": "Główna myśl tekstu lub akapitu",
+      "status": "planned"
+    },
+    {
+      "id": "III.2",
+      "module": "Reading",
+      "priority": "core",
+      "label": "Cel autora",
+      "status": "planned"
+    },
+    {
+      "id": "III.3",
+      "module": "Reading",
+      "priority": "core",
+      "label": "Okoliczności komunikatu",
+      "status": "planned"
+    },
+    {
+      "id": "III.4",
+      "module": "Reading",
+      "priority": "core",
+      "label": "Wyszukiwanie szczegółów",
+      "status": "planned"
+    },
+    {
+      "id": "III.5",
+      "module": "Reading",
+      "priority": "core",
+      "label": "Powiązania między fragmentami",
+      "status": "planned"
+    },
+    {
+      "id": "III.6",
+      "module": "Reading",
+      "priority": "core",
+      "label": "Rejestr tekstu",
+      "status": "planned"
+    },
+    {
+      "id": "IV.1",
+      "module": "Speaking",
+      "priority": "support",
+      "label": "Opis",
+      "status": "planned"
+    },
+    {
+      "id": "IV.2",
+      "module": "Speaking",
+      "priority": "support",
+      "label": "Relacjonowanie wydarzeń i doświadczeń",
+      "status": "planned"
+    },
+    {
+      "id": "IV.3",
+      "module": "Speaking",
+      "priority": "support",
+      "label": "Przedstawianie faktów",
+      "status": "planned"
+    },
+    {
+      "id": "IV.4",
+      "module": "Speaking",
+      "priority": "support",
+      "label": "Przyszłe zamierzenia i nadzieje",
+      "status": "planned"
+    },
+    {
+      "id": "IV.5",
+      "module": "Speaking",
+      "priority": "support",
+      "label": "Preferencje",
+      "status": "planned"
+    },
+    {
+      "id": "IV.6",
+      "module": "Speaking",
+      "priority": "support",
+      "label": "Opinie i argumenty",
+      "status": "planned"
+    },
+    {
+      "id": "IV.7",
+      "module": "Speaking",
+      "priority": "support",
+      "label": "Emocje",
+      "status": "planned"
+    },
+    {
+      "id": "IV.8",
+      "module": "Speaking",
+      "priority": "support",
+      "label": "Dobór rejestru",
+      "status": "planned"
+    },
+    {
+      "id": "V.1",
+      "module": "Writing",
+      "priority": "core",
+      "label": "Opis",
+      "status": "planned"
+    },
+    {
+      "id": "V.2",
+      "module": "Writing",
+      "priority": "core",
+      "label": "Relacjonowanie wydarzeń i doświadczeń",
+      "status": "planned"
+    },
+    {
+      "id": "V.3",
+      "module": "Writing",
+      "priority": "core",
+      "label": "Przedstawianie faktów",
+      "status": "planned"
+    },
+    {
+      "id": "V.4",
+      "module": "Writing",
+      "priority": "core",
+      "label": "Przyszłe zamierzenia i nadzieje",
+      "status": "planned"
+    },
+    {
+      "id": "V.5",
+      "module": "Writing",
+      "priority": "core",
+      "label": "Preferencje",
+      "status": "planned"
+    },
+    {
+      "id": "V.6",
+      "module": "Writing",
+      "priority": "core",
+      "label": "Opinie i argumenty",
+      "status": "planned"
+    },
+    {
+      "id": "V.7",
+      "module": "Writing",
+      "priority": "core",
+      "label": "Emocje",
+      "status": "planned"
+    },
+    {
+      "id": "V.8",
+      "module": "Writing",
+      "priority": "core",
+      "label": "Dobór rejestru",
+      "status": "planned"
+    },
+    {
+      "id": "VI.1",
+      "module": "Language Functions",
+      "priority": "core",
+      "label": "Przedstawianie osób",
+      "status": "planned"
+    },
+    {
+      "id": "VI.2",
+      "module": "Language Functions",
+      "priority": "core",
+      "label": "Rozpoczynanie, podtrzymywanie i kończenie rozmowy, prośba o wyjaśnienie i powtórzenie",
+      "status": "planned"
+    },
+    {
+      "id": "VI.3",
+      "module": "Language Functions",
+      "priority": "core",
+      "label": "Wymiana informacji",
+      "status": "planned"
+    },
+    {
+      "id": "VI.4",
+      "module": "Language Functions",
+      "priority": "core",
+      "label": "Opinie i zgoda lub sprzeciw",
+      "status": "planned"
+    },
+    {
+      "id": "VI.5",
+      "module": "Language Functions",
+      "priority": "core",
+      "label": "Preferencje i pragnienia",
+      "status": "planned"
+    },
+    {
+      "id": "VI.6",
+      "module": "Language Functions",
+      "priority": "core",
+      "label": "Życzenia i gratulacje",
+      "status": "planned"
+    },
+    {
+      "id": "VI.7",
+      "module": "Language Functions",
+      "priority": "core",
+      "label": "Zaproszenia",
+      "status": "planned"
+    },
+    {
+      "id": "VI.8",
+      "module": "Language Functions",
+      "priority": "core",
+      "label": "Propozycje, zachęty i negocjowanie",
+      "status": "planned"
+    },
+    {
+      "id": "VI.9",
+      "module": "Language Functions",
+      "priority": "core",
+      "label": "Rady",
+      "status": "planned"
+    },
+    {
+      "id": "VI.10",
+      "module": "Language Functions",
+      "priority": "core",
+      "label": "Pozwolenie",
+      "status": "planned"
+    },
+    {
+      "id": "VI.11",
+      "module": "Language Functions",
+      "priority": "core",
+      "label": "Ostrzeżenia, nakazy, zakazy i instrukcje",
+      "status": "planned"
+    },
+    {
+      "id": "VI.12",
+      "module": "Language Functions",
+      "priority": "core",
+      "label": "Prośby i odpowiedzi na nie",
+      "status": "planned"
+    },
+    {
+      "id": "VI.13",
+      "module": "Language Functions",
+      "priority": "core",
+      "label": "Emocje",
+      "status": "planned"
+    },
+    {
+      "id": "VI.14",
+      "module": "Language Functions",
+      "priority": "core",
+      "label": "Grzeczność",
+      "status": "planned"
+    },
+    {
+      "id": "VII.1",
+      "module": "Writing",
+      "priority": "core",
+      "label": "Przedstawianie osób",
+      "status": "planned"
+    },
+    {
+      "id": "VII.2",
+      "module": "Writing",
+      "priority": "core",
+      "label": "Kontakt i rozmowa pisemna",
+      "status": "planned"
+    },
+    {
+      "id": "VII.3",
+      "module": "Writing",
+      "priority": "core",
+      "label": "Wymiana informacji, formularze i ankiety",
+      "status": "planned"
+    },
+    {
+      "id": "VII.4",
+      "module": "Writing",
+      "priority": "core",
+      "label": "Opinie i zgoda lub sprzeciw",
+      "status": "planned"
+    },
+    {
+      "id": "VII.5",
+      "module": "Writing",
+      "priority": "core",
+      "label": "Preferencje i pragnienia",
+      "status": "planned"
+    },
+    {
+      "id": "VII.6",
+      "module": "Writing",
+      "priority": "core",
+      "label": "Życzenia i gratulacje",
+      "status": "planned"
+    },
+    {
+      "id": "VII.7",
+      "module": "Writing",
+      "priority": "core",
+      "label": "Zaproszenia",
+      "status": "planned"
+    },
+    {
+      "id": "VII.8",
+      "module": "Writing",
+      "priority": "core",
+      "label": "Propozycje, zachęty i negocjowanie",
+      "status": "planned"
+    },
+    {
+      "id": "VII.9",
+      "module": "Writing",
+      "priority": "core",
+      "label": "Rady",
+      "status": "planned"
+    },
+    {
+      "id": "VII.10",
+      "module": "Writing",
+      "priority": "core",
+      "label": "Pozwolenie",
+      "status": "planned"
+    },
+    {
+      "id": "VII.11",
+      "module": "Writing",
+      "priority": "core",
+      "label": "Ostrzeżenia, nakazy, zakazy i instrukcje",
+      "status": "planned"
+    },
+    {
+      "id": "VII.12",
+      "module": "Writing",
+      "priority": "core",
+      "label": "Prośby i odpowiedzi na nie",
+      "status": "planned"
+    },
+    {
+      "id": "VII.13",
+      "module": "Writing",
+      "priority": "core",
+      "label": "Emocje",
+      "status": "planned"
+    },
+    {
+      "id": "VII.14",
+      "module": "Writing",
+      "priority": "core",
+      "label": "Grzeczność",
+      "status": "planned"
+    },
+    {
+      "id": "VIII.1",
+      "module": "Mediation",
+      "priority": "core",
+      "label": "Opis informacji z obrazu, mapy, wykresu lub filmu po angielsku",
+      "status": "planned"
+    },
+    {
+      "id": "VIII.2",
+      "module": "Mediation",
+      "priority": "core",
+      "label": "Przekaz informacji angielskiej po polsku lub angielsku",
+      "status": "planned"
+    },
+    {
+      "id": "VIII.3",
+      "module": "Mediation",
+      "priority": "core",
+      "label": "Przekaz informacji polskiej po angielsku",
+      "status": "planned"
+    },
+    {
+      "id": "IX.1",
+      "module": "Culture",
+      "priority": "support",
+      "label": "Wiedza o krajach anglojęzycznych i Polsce",
+      "status": "planned"
+    },
+    {
+      "id": "IX.2",
+      "module": "Culture",
+      "priority": "support",
+      "label": "Porównanie kultur i wrażliwość międzykulturowa",
+      "status": "planned"
+    },
+    {
+      "id": "X",
+      "module": "Study skills",
+      "priority": "support",
+      "label": "Samoocena i samodzielna nauka",
+      "status": "planned"
+    },
+    {
+      "id": "XI",
+      "module": "Collaboration",
+      "priority": "support",
+      "label": "Współpraca z innymi",
+      "status": "planned"
+    },
+    {
+      "id": "XII",
+      "module": "Study skills",
+      "priority": "support",
+      "label": "Korzystanie ze źródeł anglojęzycznych",
+      "status": "planned"
+    },
+    {
+      "id": "XIII",
+      "module": "Study skills",
+      "priority": "support",
+      "label": "Strategie rozumienia i radzenia sobie z brakami językowymi",
+      "status": "planned"
+    },
+    {
+      "id": "XIV",
+      "module": "Use of English",
+      "priority": "core",
+      "label": "Świadomość różnic i podobieństw języków",
+      "status": "planned"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "G.verb.1",
+      "page": 17,
+      "label": "Bezokolicznik i formy osobowe",
+      "status": "planned"
+    },
+    {
+      "id": "G.verb.2",
+      "page": 17,
+      "label": "Czasowniki pomocnicze",
+      "status": "planned"
+    },
+    {
+      "id": "G.verb.3",
+      "page": 17,
+      "label": "Modalne: can, could, may, must, should, will",
+      "status": "planned"
+    },
+    {
+      "id": "G.verb.4",
+      "page": 17,
+      "label": "Rozkazy i zakazy",
+      "status": "planned"
+    },
+    {
+      "id": "G.verb.5",
+      "page": 17,
+      "label": "Formy regularne i nieregularne",
+      "status": "planned"
+    },
+    {
+      "id": "G.verb.6",
+      "page": 17,
+      "label": "Imiesłowy czynne i bierne",
+      "status": "planned"
+    },
+    {
+      "id": "G.verb.7",
+      "page": 17,
+      "label": "Czasowniki stanowe i dynamiczne",
+      "status": "planned"
+    },
+    {
+      "id": "G.verb.8",
+      "page": 17,
+      "label": "Phrasal verbs",
+      "status": "planned"
+    },
+    {
+      "id": "G.verb.9",
+      "page": 17,
+      "label": "Sześć czasów: Present Simple, Present Continuous, Present Perfect, Past Simple, Past Continuous, Future Simple",
+      "status": "planned"
+    },
+    {
+      "id": "G.verb.10",
+      "page": 17,
+      "label": "be going to",
+      "status": "planned"
+    },
+    {
+      "id": "G.verb.11",
+      "page": 17,
+      "label": "have to",
+      "status": "planned"
+    },
+    {
+      "id": "G.verb.12",
+      "page": 17,
+      "label": "would like to",
+      "status": "planned"
+    },
+    {
+      "id": "G.noun.1",
+      "page": 17,
+      "label": "Policzalność",
+      "status": "planned"
+    },
+    {
+      "id": "G.noun.2",
+      "page": 17,
+      "label": "Regularna i nieregularna liczba mnoga",
+      "status": "planned"
+    },
+    {
+      "id": "G.noun.3",
+      "page": 17,
+      "label": "Posiadanie: apostrof i of",
+      "status": "planned"
+    },
+    {
+      "id": "G.noun.4",
+      "page": 17,
+      "label": "Rzeczowniki złożone",
+      "status": "planned"
+    },
+    {
+      "id": "G.article.1",
+      "page": 17,
+      "label": "a/an",
+      "status": "planned"
+    },
+    {
+      "id": "G.article.2",
+      "page": 17,
+      "label": "the",
+      "status": "planned"
+    },
+    {
+      "id": "G.article.3",
+      "page": 17,
+      "label": "Brak przedimka",
+      "status": "planned"
+    },
+    {
+      "id": "G.adjective.1",
+      "page": 18,
+      "label": "Porównania i stopniowanie regularne/nieregularne",
+      "status": "planned"
+    },
+    {
+      "id": "G.adjective.2",
+      "page": 18,
+      "label": "so/such/how/what",
+      "status": "planned"
+    },
+    {
+      "id": "G.adjective.3",
+      "page": 18,
+      "label": "Określniki dzierżawcze",
+      "status": "planned"
+    },
+    {
+      "id": "G.adverb.1",
+      "page": 18,
+      "label": "Stopniowanie regularne/nieregularne",
+      "status": "planned"
+    },
+    {
+      "id": "G.adverb.2",
+      "page": 18,
+      "label": "too/enough",
+      "status": "planned"
+    },
+    {
+      "id": "G.adverb.3",
+      "page": 18,
+      "label": "Pozycja w zdaniu",
+      "status": "planned"
+    },
+    {
+      "id": "G.pronoun.1",
+      "page": 18,
+      "label": "Osobowe podmiotowe i dopełnieniowe",
+      "status": "planned"
+    },
+    {
+      "id": "G.pronoun.2",
+      "page": 18,
+      "label": "Dzierżawcze",
+      "status": "planned"
+    },
+    {
+      "id": "G.pronoun.3",
+      "page": 18,
+      "label": "Zwrotne",
+      "status": "planned"
+    },
+    {
+      "id": "G.pronoun.4",
+      "page": 18,
+      "label": "Wskazujące",
+      "status": "planned"
+    },
+    {
+      "id": "G.pronoun.5",
+      "page": 18,
+      "label": "Pytające",
+      "status": "planned"
+    },
+    {
+      "id": "G.pronoun.6",
+      "page": 18,
+      "label": "Względne",
+      "status": "planned"
+    },
+    {
+      "id": "G.pronoun.7",
+      "page": 18,
+      "label": "Nieokreślone i ilościowe",
+      "status": "planned"
+    },
+    {
+      "id": "G.pronoun.8",
+      "page": 18,
+      "label": "Bezosobowe you",
+      "status": "planned"
+    },
+    {
+      "id": "G.pronoun.9",
+      "page": 18,
+      "label": "one/ones",
+      "status": "planned"
+    },
+    {
+      "id": "G.numeral.1",
+      "page": 18,
+      "label": "Główne",
+      "status": "planned"
+    },
+    {
+      "id": "G.numeral.2",
+      "page": 18,
+      "label": "Porządkowe",
+      "status": "planned"
+    },
+    {
+      "id": "G.preposition.1",
+      "page": 18,
+      "label": "Miejsce, kierunek, odległość",
+      "status": "planned"
+    },
+    {
+      "id": "G.preposition.2",
+      "page": 18,
+      "label": "Czas",
+      "status": "planned"
+    },
+    {
+      "id": "G.preposition.3",
+      "page": 18,
+      "label": "Sposób",
+      "status": "planned"
+    },
+    {
+      "id": "G.preposition.4",
+      "page": 18,
+      "label": "Po czasownikach i przymiotnikach",
+      "status": "planned"
+    },
+    {
+      "id": "G.conjunction.1",
+      "page": 18,
+      "label": "Spójniki",
+      "status": "planned"
+    },
+    {
+      "id": "G.syntax.1",
+      "page": 18,
+      "label": "Twierdzenia, przeczenia, pytania w sześciu czasach",
+      "status": "planned"
+    },
+    {
+      "id": "G.syntax.2",
+      "page": 18,
+      "label": "Podmiot it",
+      "status": "planned"
+    },
+    {
+      "id": "G.syntax.3",
+      "page": 18,
+      "label": "Podmiot there",
+      "status": "planned"
+    },
+    {
+      "id": "G.syntax.4",
+      "page": 18,
+      "label": "Dwa dopełnienia",
+      "status": "planned"
+    },
+    {
+      "id": "G.syntax.5",
+      "page": 18,
+      "label": "Bierna: Present Simple, Past Simple, Future Simple",
+      "status": "planned"
+    },
+    {
+      "id": "G.syntax.6",
+      "page": 19,
+      "label": "Współrzędność",
+      "status": "planned"
+    },
+    {
+      "id": "G.syntax.7",
+      "page": 19,
+      "label": "Podrzędność: względne, celu, czasu, miejsca, przyczyny, skutku, warunki 0 i 1",
+      "status": "planned"
+    },
+    {
+      "id": "G.syntax.8",
+      "page": 19,
+      "label": "Bezokolicznik i gerundium",
+      "status": "planned"
+    }
+  ],
+  "exam": {
+    "minutes": 110,
+    "totalItems": [
+      45,
+      55
+    ],
+    "bundles": [
+      12,
+      15
+    ],
+    "sections": [
+      {
+        "id": "listening",
+        "items": [
+          12,
+          14
+        ],
+        "share": [
+          20,
+          25
+        ],
+        "refs": [
+          "I.1–I.13",
+          "II.1–II.6"
+        ],
+        "audioMinutes": [
+          20,
+          30
+        ],
+        "plays": 2
+      },
+      {
+        "id": "functions",
+        "items": [
+          10,
+          12
+        ],
+        "share": [
+          15,
+          20
+        ],
+        "refs": [
+          "I.1–I.13",
+          "VI.1–VI.14",
+          "XIV"
+        ]
+      },
+      {
+        "id": "reading",
+        "items": [
+          12,
+          16
+        ],
+        "share": [
+          25,
+          30
+        ],
+        "refs": [
+          "I.1–I.13",
+          "III.1–III.6",
+          "VIII.1–VIII.2"
+        ],
+        "maxSourceWords": 850
+      },
+      {
+        "id": "use-of-english",
+        "items": [
+          9,
+          12
+        ],
+        "share": [
+          15,
+          20
+        ],
+        "refs": [
+          "I.1–I.13",
+          "VIII.1",
+          "VIII.3",
+          "XIV"
+        ],
+        "grammar": true
+      },
+      {
+        "id": "writing",
+        "items": [
+          1,
+          1
+        ],
+        "share": [
+          20,
+          20
+        ],
+        "refs": [
+          "I.1–I.13",
+          "V.1–V.8",
+          "VII.1–VII.14",
+          "VIII.3",
+          "XIV"
+        ],
+        "words": [
+          50,
+          120
+        ],
+        "formats": [
+          "email",
+          "blog"
+        ],
+        "bulletPoints": 3,
+        "rubric": {
+          "content": 4,
+          "coherence": 2,
+          "range": 2,
+          "accuracy": 2
+        }
+      }
+    ]
+  },
+  "notes": [
+    "Status planned oznacza brak gotowej lekcji. Kody G są wewnętrznymi identyfikatorami, nie numerami CKE.",
+    "Zakres II.1 jest mapą roboczą w autorskim skrócie; treści rozstrzyga oficjalne źródło.",
+    "Liczby i udziały z informatora są zakresami, nie niezależnymi limitami do sumowania. Każdy arkusz musi spełniać także warunki całości."
+  ]
+}
