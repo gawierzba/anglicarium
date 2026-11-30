@@ -14,7 +14,7 @@
       "items": [
         {
           "type": "choice",
-          "prompt": "1. Where is the speaker?",
+          "prompt": "Where is the speaker?",
           "options": [
             "At a railway station.",
             "At a cinema.",
@@ -27,7 +27,7 @@
         },
         {
           "type": "choice",
-          "prompt": "2. Why is Jack calling?",
+          "prompt": "Why is Jack calling?",
           "options": [
             "To invite Ella to a concert.",
             "To ask Ella to return something.",
@@ -40,7 +40,7 @@
         },
         {
           "type": "choice",
-          "prompt": "3. What will the weather be like in the afternoon?",
+          "prompt": "What will the weather be like in the afternoon?",
           "options": [
             "Sunny",
             "Windy",
@@ -205,7 +205,9 @@
             "4:30 pm",
             "4.30 pm",
             "4:30 p.m.",
-            "4.30 p.m."
+            "4.30 p.m.",
+            "4:30",
+            "4.30"
           ],
           "explanation": "The coach is expected back at half past four.",
           "lang": "en-GB",
@@ -335,7 +337,7 @@
       "items": [
         {
           "type": "text",
-          "prompt": "A: Could I ___ your dictionary, please? (pożyczyć)\nB: Of course. Here you are.",
+          "prompt": "A: Could I ___ your dictionary, please? (pożyczyć od Ciebie)\nB: Of course. Here you are.",
           "answers": [
             "borrow"
           ],
@@ -535,7 +537,6 @@
           "prompt": "Wydarzenie odbędzie się w ___ (dzień tygodnia).",
           "answers": [
             "sobotę",
-            "sobota",
             "sobote"
           ],
           "explanation": "Saturday means sobota.",
@@ -609,7 +610,7 @@
           "options": [
             "after",
             "for",
-            "at"
+            "up"
           ],
           "correct": 1,
           "explanation": "Look for = szukać.",
@@ -699,12 +700,11 @@
         },
         {
           "type": "text",
-          "prompt": "Uzupełnij: The new sports centre ___ (zostanie otwarte) next month.",
+          "prompt": "Uzupełnij stroną bierną: The new sports centre ___ (zostanie otwarte) next month.",
           "answers": [
-            "will be opened",
-            "will be open"
+            "will be opened"
           ],
-          "explanation": "Future passive will be opened; will be open also conveys the state.",
+          "explanation": "Future passive: will be opened.",
           "lang": "en-GB",
           "id": "A01-13-2",
           "number": "13.2"
