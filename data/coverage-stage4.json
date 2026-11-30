@@ -1,0 +1,459 @@
+{
+  "grammar": [
+    {
+      "id": "G.verb.1",
+      "lessonIds": [
+        "g-be",
+        "g-patterns"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "G.verb.2",
+      "lessonIds": [
+        "g-be",
+        "g-present"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "G.verb.3",
+      "lessonIds": [
+        "g-modal"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "G.verb.4",
+      "lessonIds": [
+        "g-imperative"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "G.verb.5",
+      "lessonIds": [
+        "g-past",
+        "g-perfect",
+        "g-irregular"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "G.verb.6",
+      "lessonIds": [
+        "g-patterns",
+        "g-irregular"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "G.verb.7",
+      "lessonIds": [
+        "g-contrast"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "G.verb.8",
+      "lessonIds": [
+        "g-phrasal"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "G.verb.9",
+      "lessonIds": [
+        "g-present",
+        "g-continuous",
+        "g-contrast",
+        "g-past",
+        "g-past-cont",
+        "g-perfect",
+        "g-future"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "G.verb.10",
+      "lessonIds": [
+        "g-going"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "G.verb.11",
+      "lessonIds": [
+        "g-modal"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "G.verb.12",
+      "lessonIds": [
+        "g-patterns"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "G.noun.1",
+      "lessonIds": [
+        "g-nouns"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "G.noun.2",
+      "lessonIds": [
+        "g-plural"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "G.noun.3",
+      "lessonIds": [
+        "g-plural"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "G.noun.4",
+      "lessonIds": [
+        "g-plural"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "G.article.1",
+      "lessonIds": [
+        "g-articles"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "G.article.2",
+      "lessonIds": [
+        "g-articles"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "G.article.3",
+      "lessonIds": [
+        "g-articles"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "G.adjective.1",
+      "lessonIds": [
+        "g-comparison"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "G.adjective.2",
+      "lessonIds": [
+        "g-degree"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "G.adjective.3",
+      "lessonIds": [
+        "g-pronouns"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "G.adverb.1",
+      "lessonIds": [
+        "g-comparison"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "G.adverb.2",
+      "lessonIds": [
+        "g-degree"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "G.adverb.3",
+      "lessonIds": [
+        "g-degree"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "G.pronoun.1",
+      "lessonIds": [
+        "g-pronouns"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "G.pronoun.2",
+      "lessonIds": [
+        "g-pronouns"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "G.pronoun.3",
+      "lessonIds": [
+        "g-pronouns"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "G.pronoun.4",
+      "lessonIds": [
+        "g-other-pronouns"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "G.pronoun.5",
+      "lessonIds": [
+        "g-other-pronouns"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "G.pronoun.6",
+      "lessonIds": [
+        "g-relative"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "G.pronoun.7",
+      "lessonIds": [
+        "g-nouns",
+        "g-indefinite"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "G.pronoun.8",
+      "lessonIds": [
+        "g-other-pronouns"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "G.pronoun.9",
+      "lessonIds": [
+        "g-other-pronouns"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "G.numeral.1",
+      "lessonIds": [
+        "g-numbers"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "G.numeral.2",
+      "lessonIds": [
+        "g-numbers"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "G.preposition.1",
+      "lessonIds": [
+        "g-place"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "G.preposition.2",
+      "lessonIds": [
+        "g-time"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "G.preposition.3",
+      "lessonIds": [
+        "g-time"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "G.preposition.4",
+      "lessonIds": [
+        "g-dependent"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "G.conjunction.1",
+      "lessonIds": [
+        "g-clauses"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "G.syntax.1",
+      "lessonIds": [
+        "g-present",
+        "g-continuous",
+        "g-past",
+        "g-past-cont",
+        "g-perfect",
+        "g-future"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "G.syntax.2",
+      "lessonIds": [
+        "g-it-there"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "G.syntax.3",
+      "lessonIds": [
+        "g-it-there"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "G.syntax.4",
+      "lessonIds": [
+        "g-objects"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "G.syntax.5",
+      "lessonIds": [
+        "g-passive"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "G.syntax.6",
+      "lessonIds": [
+        "g-clauses"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "G.syntax.7",
+      "lessonIds": [
+        "g-relative",
+        "g-clauses",
+        "g-conditionals"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "G.syntax.8",
+      "lessonIds": [
+        "g-patterns"
+      ],
+      "status": "draft"
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "I.1",
+      "lessonIds": [
+        "v-topic-1"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "I.2",
+      "lessonIds": [
+        "v-topic-2"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "I.3",
+      "lessonIds": [
+        "v-topic-3"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "I.4",
+      "lessonIds": [
+        "v-topic-4"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "I.5",
+      "lessonIds": [
+        "v-topic-5"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "I.6",
+      "lessonIds": [
+        "v-topic-6"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "I.7",
+      "lessonIds": [
+        "v-topic-7"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "I.8",
+      "lessonIds": [
+        "v-topic-8"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "I.9",
+      "lessonIds": [
+        "v-topic-9"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "I.10",
+      "lessonIds": [
+        "v-topic-10"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "I.11",
+      "lessonIds": [
+        "v-topic-11"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "I.12",
+      "lessonIds": [
+        "v-topic-12"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "I.13",
+      "lessonIds": [
+        "v-topic-13"
+      ],
+      "status": "draft"
+    }
+  ]
+}
