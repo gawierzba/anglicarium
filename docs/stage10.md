@@ -1,0 +1,3 @@
+# Etap X — Grammar Atlas
+
+6 osi czasu, 10 porównań, 12 schematów składniowych, 106 czasowników nieregularnych, indeks 49 pozycji matrycy. Osi czasu użyto jako schematów typowych zastosowań, nie definicji wszystkich znaczeń. SVG autorskie, wbudowane w HTML. Tabela i trening mają osobny plik danych; trening 10 pytań nie zapisuje wyników do banku lekcji, dzięki czemu nie zmieniono dotychczasowych postępów. Wymowa syntetyczna I formy, read w kontekście. Formy z ukośnikiem przyjmowane jako osobne odpowiedzi; wybór czasowników autorski, nie zamknięty wykaz CKE. 13 kontroli strukturalnych przed zapisem. Nie wykonano testów przeglądarkowych ani niezależnej weryfikacji wszystkich form słownikowych. Materiały pozostają robocze.
