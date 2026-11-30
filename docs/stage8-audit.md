@@ -40,3 +40,6 @@ Uzupełniono zaimki nieokreślone, modalne, there will be, zdania miejsca/skutku
 - Browser, mobile, printing, screen reader and listening tests
 - Complete detailed II.1 mapping and official rubric checks
 - Additional independent mock exams
+
+## Poprawka 8.1
+Wykryto błędne ścieżki modułów w worksheets.html i revision.html (brak rozszerzenia .js). Poprawiono, dodano wersjonowanie adresów, obsługę błędu ładowania modułu, 15-sekundowy limit pobierania danych oraz blokadę generowania do czasu wczytania. Zweryfikowano istnienie wszystkich pięciu skryptów wejściowych. Nie wykonano testu przeglądarkowego.
