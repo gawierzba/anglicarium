@@ -1,0 +1,319 @@
+{
+  "version": 1,
+  "lessons": [
+    {
+      "id": "present-simple-01",
+      "module": "grammar",
+      "title": "Present Simple — everyday life",
+      "subtitle": "Rutyny, fakty, pytania i przeczenia",
+      "level": "A1–A2",
+      "requirementIds": [
+        "I.5"
+      ],
+      "grammarIds": [
+        "G.verb.9",
+        "G.syntax.1",
+        "G.verb.2"
+      ],
+      "status": "pilot",
+      "intro": "Present Simple opisuje zwyczaje, powtarzające się czynności i fakty. W tym rozdziale ćwiczysz zdania z czasownikami innymi niż be.",
+      "notes": [
+        [
+          "Twierdzenia",
+          "I/you/we/they + czasownik. He/she/it + czasownik z -s lub -es. Po spółgłosce + y zmień y na -ies (study → studies)."
+        ],
+        [
+          "Przeczenia",
+          "I/you/we/they + don't + czasownik. He/she/it + doesn't + czasownik w formie podstawowej."
+        ],
+        [
+          "Pytania",
+          "Do/Does + podmiot + czasownik w formie podstawowej? Krótkie odpowiedzi: Yes, I do. / No, she doesn't."
+        ]
+      ],
+      "examples": [
+        [
+          "I walk to school every day.",
+          "Codziennie chodzę do szkoły pieszo."
+        ],
+        [
+          "She studies English on Mondays.",
+          "Ona uczy się angielskiego w poniedziałki."
+        ],
+        [
+          "He doesn't play tennis.",
+          "On nie gra w tenisa."
+        ],
+        [
+          "Does your brother like music?",
+          "Czy twój brat lubi muzykę?"
+        ]
+      ],
+      "questions": [
+        {
+          "id": "ps01",
+          "type": "choice",
+          "prompt": "Wybierz właściwą formę.",
+          "text": "My sister ___ English every day.",
+          "options": [
+            "study",
+            "studies",
+            "studying"
+          ],
+          "correct": 1,
+          "explanation": "Po my sister (she) używamy studies: spółgłoska + y zmienia się na -ies."
+        },
+        {
+          "id": "ps02",
+          "type": "text",
+          "prompt": "Uzupełnij lukę właściwą formą czasownika (go).",
+          "text": "Tom ___ to school by bus.",
+          "answers": [
+            "goes"
+          ],
+          "explanation": "Tom = he. Czasownik go przyjmuje końcówkę -es."
+        },
+        {
+          "id": "ps03",
+          "type": "text",
+          "prompt": "Uzupełnij lukę (not like).",
+          "text": "She ___ coffee.",
+          "answers": [
+            "doesn't like",
+            "does not like"
+          ],
+          "explanation": "Po doesn't lub does not używamy podstawowej formy like."
+        },
+        {
+          "id": "ps04",
+          "type": "order",
+          "prompt": "Ułóż pytanie. Klikaj słowa we właściwej kolejności.",
+          "tokens": [
+            "you",
+            "English?",
+            "Do",
+            "speak"
+          ],
+          "correctOrder": [
+            2,
+            0,
+            3,
+            1
+          ],
+          "explanation": "Do + you + speak + English?"
+        },
+        {
+          "id": "ps05",
+          "type": "text",
+          "prompt": "Przetłumacz fragment w nawiasie.",
+          "text": "(Czy on gra) ___ football on Saturdays?",
+          "answers": [
+            "Does he play"
+          ],
+          "explanation": "Pytanie o he: Does he play, bez końcówki -s przy play."
+        },
+        {
+          "id": "ps06",
+          "type": "dictation",
+          "prompt": "Odsłuchaj i zapisz całe zdanie.",
+          "audio": "We have lunch at school every day.",
+          "answers": [
+            "We have lunch at school every day."
+          ],
+          "explanation": "We have lunch at school every day. — Codziennie jemy lunch w szkole."
+        },
+        {
+          "id": "ps07",
+          "type": "choice",
+          "prompt": "Wybierz poprawną krótką odpowiedź.",
+          "text": "Does Anna live in London?",
+          "options": [
+            "Yes, she does.",
+            "Yes, she do.",
+            "Yes, she lives."
+          ],
+          "correct": 0,
+          "explanation": "W krótkiej odpowiedzi na pytanie z Does używamy does."
+        }
+      ]
+    },
+    {
+      "id": "travel-01",
+      "module": "vocabulary",
+      "title": "At the station",
+      "subtitle": "Pierwsze słowa związane z podróżą",
+      "level": "A2",
+      "requirementIds": [
+        "I.8"
+      ],
+      "grammarIds": [],
+      "status": "pilot",
+      "intro": "Na dworcu potrzebujesz rozumieć rozkład, kupić bilet i zapytać o peron. Ucz się całych zwrotów, nie tylko pojedynczych słów.",
+      "notes": [
+        [
+          "British English",
+          "Single ticket oznacza bilet w jedną stronę, return ticket — bilet w obie strony. W amerykańskim angielskim często usłyszysz one-way ticket i round-trip ticket."
+        ]
+      ],
+      "examples": [
+        [
+          "platform",
+          "peron"
+        ],
+        [
+          "return ticket",
+          "bilet w obie strony"
+        ],
+        [
+          "departure",
+          "odjazd"
+        ],
+        [
+          "The train is delayed.",
+          "Pociąg jest opóźniony."
+        ],
+        [
+          "Which platform does the train leave from?",
+          "Z którego peronu odjeżdża pociąg?"
+        ]
+      ],
+      "questions": [
+        {
+          "id": "tr01",
+          "type": "choice",
+          "prompt": "Co oznacza departure?",
+          "options": [
+            "przyjazd",
+            "odjazd",
+            "przesiadka"
+          ],
+          "correct": 1,
+          "explanation": "Departure to odjazd lub odlot; arrival to przyjazd lub przylot."
+        },
+        {
+          "id": "tr02",
+          "type": "text",
+          "prompt": "Przetłumacz: bilet w obie strony.",
+          "answers": [
+            "return ticket",
+            "round-trip ticket",
+            "round trip ticket"
+          ],
+          "explanation": "Return ticket (BrE) i round-trip ticket (AmE) są poprawne w tym kontekście."
+        },
+        {
+          "id": "tr03",
+          "type": "choice",
+          "prompt": "Wybierz właściwe słowo.",
+          "text": "The train leaves from ___ 4.",
+          "options": [
+            "platform",
+            "ticket",
+            "journey"
+          ],
+          "correct": 0,
+          "explanation": "Platform oznacza peron."
+        },
+        {
+          "id": "tr04",
+          "type": "dictation",
+          "prompt": "Odsłuchaj komunikat i zapisz go.",
+          "audio": "The train is delayed.",
+          "answers": [
+            "The train is delayed."
+          ],
+          "explanation": "The train is delayed. — Pociąg jest opóźniony."
+        }
+      ]
+    },
+    {
+      "id": "cafe-01",
+      "module": "functions",
+      "title": "At the café",
+      "subtitle": "Zamawianie, prośby i reagowanie",
+      "level": "A2",
+      "requirementIds": [
+        "I.6",
+        "VI.3",
+        "VI.12",
+        "VI.14"
+      ],
+      "grammarIds": [
+        "G.verb.12"
+      ],
+      "status": "pilot",
+      "intro": "Ćwicz uprzejme zamawianie w kawiarni. Kolejne pytania tworzą krótką scenkę. Wybierz odpowiedź pasującą do sytuacji.",
+      "notes": [
+        [
+          "Uprzejma prośba",
+          "I'd like ... / Could I have ...? — Poproszę ... / Czy mogę prosić o ...?"
+        ],
+        [
+          "Rachunek",
+          "Could I have the bill, please? (BrE). W USA często używa się the check."
+        ]
+      ],
+      "examples": [
+        [
+          "I'd like a cup of tea, please.",
+          "Poproszę filiżankę herbaty."
+        ],
+        [
+          "Anything else?",
+          "Czy coś jeszcze?"
+        ],
+        [
+          "Could I have the bill, please?",
+          "Czy mogę prosić o rachunek?"
+        ]
+      ],
+      "questions": [
+        {
+          "id": "ca01",
+          "type": "dialogue",
+          "prompt": "Kelner pyta o napój. Odpowiedz.",
+          "text": "Good afternoon! What would you like to drink?",
+          "audio": "Good afternoon! What would you like to drink?",
+          "options": [
+            "I'd like a cup of tea, please.",
+            "It's on the table.",
+            "I drink it yesterday."
+          ],
+          "correct": 0,
+          "reply": "Certainly. Would you like anything to eat?",
+          "explanation": "I'd like ... to uprzejmy sposób zamawiania."
+        },
+        {
+          "id": "ca02",
+          "type": "dialogue",
+          "prompt": "Chcesz zamówić kanapkę.",
+          "text": "Would you like anything to eat?",
+          "audio": "Would you like anything to eat?",
+          "options": [
+            "No, I am a sandwich.",
+            "Yes, a cheese sandwich, please.",
+            "Yes, I ate last week."
+          ],
+          "correct": 1,
+          "reply": "Of course. Here you are.",
+          "explanation": "Odpowiedź powinna odnosić się do jedzenia i zawierać uprzejmą prośbę."
+        },
+        {
+          "id": "ca03",
+          "type": "dialogue",
+          "prompt": "Skończyłeś posiłek i chcesz zapłacić.",
+          "text": "Can I get you anything else?",
+          "audio": "Can I get you anything else?",
+          "options": [
+            "Could I have the bill, please?",
+            "I can't see the station.",
+            "How old are you?"
+          ],
+          "correct": 0,
+          "reply": "Certainly. That's £6.50.",
+          "explanation": "Could I have the bill, please? to typowa prośba o rachunek w Wielkiej Brytanii."
+        }
+      ]
+    }
+  ]
+}

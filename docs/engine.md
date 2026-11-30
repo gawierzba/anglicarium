@@ -1,0 +1,6 @@
+# Silnik edukacyjny — etap III
+Pilotaż: 3 lekcje, 14 zadań, typy choice, text, order, dictation, dialogue. Treść JSON, czysta logika w engine-core.js, interfejs w learn.js. Identyfikatory lekcji wskazują wymagania matrycy; nie oznaczają kompletnego pokrycia. Zadania dziedziczą mapowanie lekcji; dokładne przypisania per zadanie przed bankiem egzaminacyjnym.
+Ocena: dopasowanie jawnych odpowiedzi, niewrażliwe na wielkość liter, typ apostrofu i nadmiar spacji; w dyktandzie ignorowany końcowy znak .!?; inne znaki i błędy pozostają. Kolejność słów oceniana według indeksów. Brak AI i oceny długich tekstów. 
+Powtórki: błąd +10 min, kolejna poprawna odpowiedź po 1/3/7/14/30 dniach (licznik kolejnych poprawnych prób, nie walidacja trwałego opanowania). Wyniki lokalne, eksport JSON i reset; brak synchronizacji, importu i kont. Powtórki tylko z wcześniej rozwiązanych zadań.
+Dźwięk: Web Speech API, en-GB/en-US według dostępnych głosów, bez nagrywania głosu ucznia. Dyktanda treningowe, nie oficjalne nagrania egzaminacyjne. Dialog pilotażowy liniowy z reakcją na poprawną odpowiedź.
+Testy: 12 sprawdzeń funkcji oceny i planowania wykonanych przed zapisem, kontrola unikalności ID i powiązań z matrycą. Nie wykonano testów w rzeczywistej przeglądarce ani odsłuchu na urządzeniu użytkownika.
