@@ -109,7 +109,7 @@
         }
       ],
       "audio": [
-        "Speaker one. I went to a local food festival with my cousin. I was looking at the cakes when I noticed Mr Adams, who used to live next door. We hadn't seen each other for two years, so it was lovely to catch up.",
+        "Speaker one. I went to a local food festival with my cousin. I was looking at the cakes when I noticed Mr Adams, who lived next door two years ago. We haven't seen each other since then, so it was lovely to catch up.",
         "Speaker two. My bicycle broke on the way to school. At first I was worried, but a friend showed me how to fix the chain. Now I can do it myself, which will certainly be useful in the future.",
         "Speaker three. We walked along the river on Sunday. The views were great, but the path was very muddy. Next weekend I'd rather walk through the forest because the paths there are much better."
       ]
@@ -162,7 +162,7 @@
         }
       ],
       "audio": [
-        "Interviewer: Ruby, how did you get interested in our school radio club? Ruby: I used to write short stories at home, and my English teacher suggested that I could read one on the radio. Interviewer: Was it difficult? Ruby: I was quite nervous when I spoke into the microphone for the first time. Choosing music was much easier. Now I really enjoy it. Interviewer: What's your next project? Ruby: I'm going to report on our school sports day next week. I'd like to interview a teacher later this term, too."
+        "Interviewer: Ruby, how did you get interested in our school radio club? Ruby: I wrote short stories at home, and my English teacher suggested that I could read one on the radio. Interviewer: Was it difficult? Ruby: I was quite nervous when I spoke into the microphone for the first time. Choosing music was much easier. Now I really enjoy it. Interviewer: What's your next project? Ruby: I'm going to report on our school sports day next week. I'd like to interview a teacher later this term, too."
       ]
     },
     {
@@ -185,7 +185,7 @@
         },
         {
           "type": "text",
-          "prompt": "Bring: a packed lunch and a ___ .",
+          "prompt": "Bring: a packed lunch and a ___.",
           "answers": [
             "waterproof jacket",
             "rain jacket",
@@ -198,16 +198,14 @@
         },
         {
           "type": "text",
-          "prompt": "Return time: ___ . (podaj godzinę cyframi)",
+          "prompt": "Return time: ___ . (podaj godzinę w formacie 24-godzinnym lub z p.m.)",
           "answers": [
             "16:30",
             "16.30",
             "4:30 pm",
             "4.30 pm",
             "4:30 p.m.",
-            "4.30 p.m.",
-            "4:30",
-            "4.30"
+            "4.30 p.m."
           ],
           "explanation": "The coach is expected back at half past four.",
           "lang": "en-GB",
@@ -305,7 +303,7 @@
           "prompt": "A: How about making a pizza together?",
           "options": [
             "It costs five pounds.",
-            "I prefer it with cheese yesterday.",
+            "I made one yesterday.",
             "That sounds like a good idea."
           ],
           "correct": 2,
@@ -537,7 +535,8 @@
           "prompt": "Wydarzenie odbędzie się w ___ (dzień tygodnia).",
           "answers": [
             "sobotę",
-            "sobote"
+            "sobote",
+            "sobota"
           ],
           "explanation": "Saturday means sobota.",
           "lang": "pl",
@@ -643,12 +642,12 @@
           "type": "choice",
           "prompt": "I can't find my keys. Could you help me ___ them?",
           "options": [
-            "search",
+            "look after",
             "look for",
-            "look after"
+            "look at"
           ],
           "correct": 1,
-          "explanation": "Look for = try to find.",
+          "explanation": "Look for = szukać; look after = opiekować się; look at = patrzeć na.",
           "id": "A01-12-1",
           "number": "12.1"
         },
@@ -669,7 +668,7 @@
           "type": "choice",
           "prompt": "I haven't finished my homework ___.",
           "options": [
-            "already",
+            "tomorrow",
             "yesterday",
             "yet"
           ],

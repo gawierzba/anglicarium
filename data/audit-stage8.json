@@ -1,0 +1,141 @@
+{
+  "date": "2026-11-30",
+  "status": "partial-audit",
+  "tests": [
+    {
+      "name": "unique lessons",
+      "pass": true
+    },
+    {
+      "name": "unique training items",
+      "pass": true
+    },
+    {
+      "name": "unique exam items",
+      "pass": true
+    },
+    {
+      "name": "training key shapes",
+      "pass": true
+    },
+    {
+      "name": "exam key shapes",
+      "pass": true
+    },
+    {
+      "name": "all refs exist",
+      "pass": true
+    },
+    {
+      "name": "all grammar mapped",
+      "pass": true
+    },
+    {
+      "name": "all topics mapped",
+      "pass": true
+    },
+    {
+      "name": "14 groups",
+      "pass": true
+    },
+    {
+      "name": "45 short items",
+      "pass": true
+    },
+    {
+      "name": "all exam parts",
+      "pass": true
+    },
+    {
+      "name": "open bundle each",
+      "pass": true
+    },
+    {
+      "name": "110 min",
+      "pass": true
+    },
+    {
+      "name": "reading length",
+      "pass": true
+    },
+    {
+      "name": "writing models length",
+      "pass": true
+    },
+    {
+      "name": "writing zero",
+      "pass": true
+    },
+    {
+      "name": "writing one",
+      "pass": true
+    },
+    {
+      "name": "writing short",
+      "pass": true
+    },
+    {
+      "name": "writing empty",
+      "pass": true
+    },
+    {
+      "name": "word count",
+      "pass": true
+    }
+  ],
+  "counts": {
+    "lessons": 75,
+    "trainingQuestions": 582,
+    "vocabEntries": 331,
+    "examQuestions": 46,
+    "grammarMapped": 49,
+    "vocabularyTopics": 13
+  },
+  "changes": [
+    "g-indefinite",
+    "g-modal",
+    "g-it-there",
+    "g-clauses",
+    "g-passive",
+    "g-degree",
+    "g-present",
+    "g-perfect-1",
+    "g-future-1",
+    "g-contrast-2",
+    "g-relative-2",
+    "g-be-3",
+    "g-comparison-4",
+    "g-place-4",
+    "g-articles-4",
+    "ps05",
+    "ls-details-3",
+    "med-info-3",
+    "lf-open-1",
+    "v1-25",
+    "v1-26",
+    "v8-22",
+    "v11-15",
+    "v9-6",
+    "v6-2",
+    "v1-2",
+    "v1-23",
+    "v10-21",
+    "v2-17",
+    "v3-17",
+    "v4-14",
+    "v5-13",
+    "v7-8",
+    "v8-3",
+    "v9-18",
+    "v11-2",
+    "v12-14"
+  ],
+  "remaining": [
+    "Full manual proofreading of all items and variants",
+    "Expand vocabulary and exam-context bank, including more listening and writing formats",
+    "Native speaker audio 20–30 min including instructions and pauses",
+    "Browser, mobile, printing, screen reader and listening tests",
+    "Complete detailed II.1 mapping and official rubric checks",
+    "Additional independent mock exams"
+  ]
+}

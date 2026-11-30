@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 4,
   "lessons": [
     {
       "id": "present-simple-01",
@@ -373,7 +373,7 @@
           "id": "g-be-3",
           "type": "text",
           "prompt": "Uzupełnij lukę (wpisz brakujący fragment).",
-          "text": "My brother ___ got a dog.",
+          "text": "My brother ___ got a dog. (have)",
           "answers": [
             "has"
           ],
@@ -403,12 +403,20 @@
         [
           "Rutyny i fakty",
           "Dla zwyczajów i faktów. Po he/she/it dodaj -s/-es. Pytania: do/does, przeczenia: don't/doesn't + forma podstawowa."
+        ],
+        [
+          "Uzupełnienie po audycie",
+          "Present Simple opisuje również rozkłady i harmonogramy."
         ]
       ],
       "examples": [
         [
           "Does he walk to school?",
           "Czy on chodzi do szkoły pieszo?"
+        ],
+        [
+          "The bus leaves at six tomorrow.",
+          "Autobus odjeżdża jutro o szóstej."
         ]
       ],
       "questions": [
@@ -471,6 +479,19 @@
             "G.verb.9",
             "G.syntax.1",
             "G.verb.2"
+          ]
+        },
+        {
+          "id": "g-present-audit-1",
+          "type": "text",
+          "prompt": "Wpisz brakujący fragment.",
+          "text": "The train ___ (leave) at seven tomorrow, according to the timetable. (Present Simple)",
+          "answers": [
+            "leaves"
+          ],
+          "explanation": "Rozkład: Present Simple.",
+          "grammarIds": [
+            "G.verb.9"
           ]
         }
       ]
@@ -612,7 +633,7 @@
           "id": "g-contrast-2",
           "type": "text",
           "prompt": "Uzupełnij lukę (wpisz brakujący fragment).",
-          "text": "Look! The children ___ (play).",
+          "text": "Look! The children ___ (play) outside right now.",
           "answers": [
             "are playing"
           ],
@@ -829,7 +850,7 @@
           "id": "g-perfect-1",
           "type": "text",
           "prompt": "Uzupełnij lukę (wpisz brakujący fragment).",
-          "text": "She ___ (finish) her homework already.",
+          "text": "She ___ (finish) her homework already. (Present Perfect)",
           "answers": [
             "has finished"
           ],
@@ -932,7 +953,7 @@
           "id": "g-future-1",
           "type": "text",
           "prompt": "Uzupełnij lukę (wpisz brakujący fragment).",
-          "text": "I think it ___ (rain) tomorrow.",
+          "text": "I think it ___ (rain) tomorrow. (Future Simple)",
           "answers": [
             "will rain"
           ],
@@ -1056,6 +1077,10 @@
         [
           "Możliwość, obowiązek, rada",
           "can/could: umiejętność lub prośba, may: możliwość lub pozwolenie, must: konieczność, mustn't: zakaz, should: rada. Po modalnym forma podstawowa. Have to: obowiązek, don't have to: brak konieczności."
+        ],
+        [
+          "Uzupełnienie po audycie",
+          "Could także opisuje zdolność w przeszłości, may możliwość, must silne przypuszczenie. Have to odmienia się: has to, had to, will have to. Pytanie z do/does/did."
         ]
       ],
       "examples": [
@@ -1066,6 +1091,14 @@
         [
           "You don't have to come.",
           "Nie musisz przychodzić."
+        ],
+        [
+          "It must be Ben at the door.",
+          "To musi być Ben przy drzwiach."
+        ],
+        [
+          "We had to leave early.",
+          "Musieliśmy wyjść wcześnie."
         ]
       ],
       "questions": [
@@ -1122,6 +1155,62 @@
             "do not have to"
           ],
           "explanation": "can/could: umiejętność lub prośba, may: możliwość lub pozwolenie, must: konieczność, mustn't: zakaz, should: rada. Po modalnym forma podstawowa. Have to: obowiązek, don't have to: brak konieczności.",
+          "grammarIds": [
+            "G.verb.3",
+            "G.verb.11"
+          ]
+        },
+        {
+          "id": "g-modal-audit-1",
+          "type": "text",
+          "prompt": "Wpisz brakujący fragment.",
+          "text": "When I was five, I ___ swim. (umiałem)",
+          "answers": [
+            "could"
+          ],
+          "explanation": "Could opisuje dawną umiejętność.",
+          "grammarIds": [
+            "G.verb.3",
+            "G.verb.11"
+          ]
+        },
+        {
+          "id": "g-modal-audit-2",
+          "type": "text",
+          "prompt": "Wpisz brakujący fragment.",
+          "text": "It ___ rain later. (możliwe, użyj may)",
+          "answers": [
+            "may"
+          ],
+          "explanation": "May wyraża możliwość.",
+          "grammarIds": [
+            "G.verb.3",
+            "G.verb.11"
+          ]
+        },
+        {
+          "id": "g-modal-audit-3",
+          "type": "text",
+          "prompt": "Wpisz brakujący fragment.",
+          "text": "He ___ (have to) work today.",
+          "answers": [
+            "has to"
+          ],
+          "explanation": "He has to.",
+          "grammarIds": [
+            "G.verb.3",
+            "G.verb.11"
+          ]
+        },
+        {
+          "id": "g-modal-audit-4",
+          "type": "text",
+          "prompt": "Wpisz brakujący fragment.",
+          "text": "Yesterday we ___ (have to) wait for an hour.",
+          "answers": [
+            "had to"
+          ],
+          "explanation": "Had to w przeszłości.",
           "grammarIds": [
             "G.verb.3",
             "G.verb.11"
@@ -1731,7 +1820,10 @@
           "prompt": "Uzupełnij lukę (wpisz brakujący fragment).",
           "text": "We had ___ breakfast at seven. (wpisz brak, jeśli bez przedimka)",
           "answers": [
-            "brak"
+            "brak",
+            "-",
+            "–",
+            "—"
           ],
           "explanation": "a/an przed pojedynczym policzalnym nieokreślonym, zależnie od dźwięku: an hour, a university. The dla rzeczy określonej lub jedynej. Bez przedimka przy ogólnych liczbach mnogich, niepoliczalnych, większości nazw krajów.",
           "grammarIds": [
@@ -1844,6 +1936,10 @@
         [
           "Natężenie i wystarczalność",
           "so + przymiotnik/przysłówek, such a/an + przymiotnik + rzeczownik. What a nice day! How nice! Too + przymiotnik, przymiotnik + enough, enough + rzeczownik. Przysłówek częstotliwości przed głównym czasownikiem, po be."
+        ],
+        [
+          "Uzupełnienie po audycie",
+          "How + przymiotnik tworzy wykrzyknienie. Przysłówki sposobu zwykle po czasowniku lub dopełnieniu."
         ]
       ],
       "examples": [
@@ -1854,6 +1950,10 @@
         [
           "She is always friendly.",
           "Ona jest zawsze miła."
+        ],
+        [
+          "How lovely!",
+          "Jak pięknie!"
         ]
       ],
       "questions": [
@@ -1914,6 +2014,34 @@
           "grammarIds": [
             "G.adjective.2",
             "G.adverb.2",
+            "G.adverb.3"
+          ]
+        },
+        {
+          "id": "g-degree-audit-1",
+          "type": "text",
+          "prompt": "Wpisz brakujący fragment.",
+          "text": "___ nice! (Jak miło!)",
+          "answers": [
+            "How"
+          ],
+          "explanation": "How + przymiotnik.",
+          "grammarIds": [
+            "G.adjective.2",
+            "G.adverb.3"
+          ]
+        },
+        {
+          "id": "g-degree-audit-2",
+          "type": "text",
+          "prompt": "Wpisz brakujący fragment.",
+          "text": "Please speak ___. (powoli)",
+          "answers": [
+            "slowly"
+          ],
+          "explanation": "Przysłówek sposobu po czasowniku.",
+          "grammarIds": [
+            "G.adjective.2",
             "G.adverb.3"
           ]
         }
@@ -2127,12 +2255,24 @@
         [
           "Ktoś, coś, nikt",
           "somebody/someone, something, somewhere, anybody/anyone, anything, anywhere, nobody/no one, nothing, nowhere, everybody/everyone, everything, everywhere. Czasownik zwykle w liczbie pojedynczej. Bez podwójnego przeczenia."
+        ],
+        [
+          "Uzupełnienie po audycie",
+          "No + rzeczownik oznacza brak; few/little (mało, niewystarczająco) różni się od a few/a little (trochę). Another + pojedynczy rzeczownik, other + liczba mnoga lub niepoliczalny."
         ]
       ],
       "examples": [
         [
           "Nobody knows the answer.",
           "Nikt nie zna odpowiedzi."
+        ],
+        [
+          "I have a little time.",
+          "Mam trochę czasu."
+        ],
+        [
+          "Can I have another cup?",
+          "Czy mogę dostać jeszcze jedną filiżankę?"
         ]
       ],
       "questions": [
@@ -2173,6 +2313,71 @@
             "nothing"
           ],
           "explanation": "somebody/someone, something, somewhere, anybody/anyone, anything, anywhere, nobody/no one, nothing, nowhere, everybody/everyone, everything, everywhere. Czasownik zwykle w liczbie pojedynczej. Bez podwójnego przeczenia.",
+          "grammarIds": [
+            "G.pronoun.7"
+          ]
+        },
+        {
+          "id": "g-indefinite-audit-1",
+          "type": "text",
+          "prompt": "Wpisz brakujący fragment.",
+          "text": "There is ___ milk left. The bottle is empty. (brak)",
+          "answers": [
+            "no"
+          ],
+          "explanation": "No milk = brak mleka.",
+          "grammarIds": [
+            "G.pronoun.7"
+          ]
+        },
+        {
+          "id": "g-indefinite-audit-2",
+          "type": "text",
+          "prompt": "Wpisz brakujący fragment.",
+          "text": "I have very ___ friends here. (bardzo mało)",
+          "answers": [
+            "few"
+          ],
+          "explanation": "Few z policzalnymi.",
+          "grammarIds": [
+            "G.pronoun.7"
+          ]
+        },
+        {
+          "id": "g-indefinite-audit-3",
+          "type": "text",
+          "prompt": "Wpisz brakujący fragment.",
+          "text": "Can I have ___ sandwich? (jeszcze jedną)",
+          "answers": [
+            "another"
+          ],
+          "explanation": "Another + liczba pojedyncza.",
+          "grammarIds": [
+            "G.pronoun.7"
+          ]
+        },
+        {
+          "id": "g-indefinite-audit-4",
+          "type": "text",
+          "prompt": "Wpisz brakujący fragment.",
+          "text": "Where are the ___ books? (pozostałe)",
+          "answers": [
+            "other"
+          ],
+          "explanation": "Other + liczba mnoga.",
+          "grammarIds": [
+            "G.pronoun.7"
+          ]
+        },
+        {
+          "id": "g-indefinite-audit-5",
+          "type": "text",
+          "prompt": "Wpisz brakujący fragment.",
+          "text": "We have a ___ time before the bus leaves. (trochę)",
+          "answers": [
+            "little"
+          ],
+          "explanation": "A little + niepoliczalny.",
           "grammarIds": [
             "G.pronoun.7"
           ]
@@ -2224,7 +2429,7 @@
           "id": "g-relative-2",
           "type": "text",
           "prompt": "Uzupełnij lukę (wpisz brakujący fragment).",
-          "text": "This is the book ___ I bought.",
+          "text": "This is the book ___ I bought. (wpisz zaimek względny)",
           "answers": [
             "which",
             "that"
@@ -2421,7 +2626,7 @@
           "id": "g-place-4",
           "type": "text",
           "prompt": "Uzupełnij lukę (wpisz brakujący fragment).",
-          "text": "The shop is ___ the bank and the café.",
+          "text": "The shop is ___ the bank and the café. (pomiędzy)",
           "answers": [
             "between"
           ],
@@ -2626,6 +2831,10 @@
         [
           "Podmiot formalny",
           "It is dla pogody, czasu, odległości i ocen. There is/are informuje o istnieniu, was/were w przeszłości. Pytanie: Is there...? Are there...?"
+        ],
+        [
+          "Uzupełnienie po audycie",
+          "There will be mówi o istnieniu w przyszłości; it może określać odległość i czas."
         ]
       ],
       "examples": [
@@ -2636,6 +2845,10 @@
         [
           "There are two shops nearby.",
           "W pobliżu są dwa sklepy."
+        ],
+        [
+          "There will be a concert tomorrow.",
+          "Jutro odbędzie się koncert."
         ]
       ],
       "questions": [
@@ -2693,6 +2906,34 @@
           "grammarIds": [
             "G.syntax.2",
             "G.syntax.3"
+          ]
+        },
+        {
+          "id": "g-it-there-audit-1",
+          "type": "text",
+          "prompt": "Wpisz brakujący fragment.",
+          "text": "There ___ (be) a meeting tomorrow. (Future Simple)",
+          "answers": [
+            "will be"
+          ],
+          "explanation": "There will be.",
+          "grammarIds": [
+            "G.syntax.3",
+            "G.syntax.2"
+          ]
+        },
+        {
+          "id": "g-it-there-audit-2",
+          "type": "text",
+          "prompt": "Wpisz brakujący fragment.",
+          "text": "___ is five kilometres from here to the lake.",
+          "answers": [
+            "It"
+          ],
+          "explanation": "It jako podmiot formalny.",
+          "grammarIds": [
+            "G.syntax.3",
+            "G.syntax.2"
           ]
         }
       ]
@@ -2779,6 +3020,10 @@
         [
           "Strona bierna",
           "be + III forma: am/is/are made, was/were made, will be made. Wykonawca po by, jeśli istotny. Pytania i przeczenia tworzy operator be/will."
+        ],
+        [
+          "Uzupełnienie po audycie",
+          "W pytaniu przestaw operator przed podmiot; w przeczeniu dodaj not."
         ]
       ],
       "examples": [
@@ -2789,6 +3034,10 @@
         [
           "The bridge was built in 1990.",
           "Most zbudowano w 1990 r."
+        ],
+        [
+          "Was the bridge built in 2010?",
+          "Czy most zbudowano w 2010 roku?"
         ]
       ],
       "questions": [
@@ -2830,6 +3079,33 @@
           "grammarIds": [
             "G.syntax.5"
           ]
+        },
+        {
+          "id": "g-passive-audit-1",
+          "type": "text",
+          "prompt": "Wpisz brakujący fragment.",
+          "text": "___ (the room / clean) yesterday? (strona bierna, pytanie)",
+          "answers": [
+            "Was the room cleaned"
+          ],
+          "explanation": "Was + podmiot + III forma.",
+          "grammarIds": [
+            "G.syntax.5"
+          ]
+        },
+        {
+          "id": "g-passive-audit-2",
+          "type": "text",
+          "prompt": "Wpisz brakujący fragment.",
+          "text": "The results ___ (not publish) tomorrow. (strona bierna)",
+          "answers": [
+            "won't be published",
+            "will not be published"
+          ],
+          "explanation": "Future passive negative.",
+          "grammarIds": [
+            "G.syntax.5"
+          ]
         }
       ]
     },
@@ -2851,12 +3127,20 @@
         [
           "Zdania złożone",
           "and, but, or, so, because, when/before/after, where, so that lub to + czasownik (cel), so ... that (skutek). Po when odnoszącym się do przyszłości zwykle Present Simple."
+        ],
+        [
+          "Uzupełnienie po audycie",
+          "Zdanie miejsca można wprowadzić przez where; cel przez to lub so that, skutek przez so ... that."
         ]
       ],
       "examples": [
         [
           "I'll call you when I arrive.",
           "Zadzwonię, kiedy dotrę."
+        ],
+        [
+          "Sit where you can see the screen.",
+          "Usiądź tam, gdzie widzisz ekran."
         ]
       ],
       "questions": [
@@ -2917,6 +3201,32 @@
           "grammarIds": [
             "G.conjunction.1",
             "G.syntax.6",
+            "G.syntax.7"
+          ]
+        },
+        {
+          "id": "g-clauses-audit-1",
+          "type": "text",
+          "prompt": "Wpisz brakujący fragment.",
+          "text": "Leave the keys ___ I can find them. (tam, gdzie)",
+          "answers": [
+            "where"
+          ],
+          "explanation": "Where wprowadza zdanie miejsca.",
+          "grammarIds": [
+            "G.syntax.7"
+          ]
+        },
+        {
+          "id": "g-clauses-audit-2",
+          "type": "text",
+          "prompt": "Wpisz brakujący fragment.",
+          "text": "It was so cold ___ the lake froze.",
+          "answers": [
+            "that"
+          ],
+          "explanation": "So ... that wprowadza skutek.",
+          "grammarIds": [
             "G.syntax.7"
           ]
         }
@@ -3135,13 +3445,13 @@
         },
         {
           "id": "v1-25",
-          "word": "keen on",
-          "pl": "pasjonować się (wyrażenie keen on)"
+          "word": "be keen on",
+          "pl": "bardzo lubić / interesować się"
         },
         {
           "id": "v1-26",
-          "word": "good at",
-          "pl": "dobry w czymś"
+          "word": "be good at",
+          "pl": "być dobrym w czymś"
         }
       ],
       "examples": [
@@ -3182,7 +3492,9 @@
           "prompt": "Podaj angielski odpowiednik z tej lekcji (jedno z poznanych haseł).",
           "text": "nazwisko",
           "answers": [
-            "surname"
+            "surname",
+            "last name",
+            "family name"
           ],
           "explanation": "surname — nazwisko",
           "requirementIds": [
@@ -3456,7 +3768,8 @@
           "text": "buty sportowe",
           "answers": [
             "trainers",
-            "sneakers"
+            "sneakers",
+            "training shoes"
           ],
           "explanation": "trainers / sneakers — buty sportowe",
           "requirementIds": [
@@ -3480,11 +3793,11 @@
           "id": "v1-25",
           "type": "text",
           "prompt": "Podaj angielski odpowiednik z tej lekcji (jedno z poznanych haseł).",
-          "text": "pasjonować się (wyrażenie keen on)",
+          "text": "bardzo lubić / interesować się",
           "answers": [
-            "keen on"
+            "be keen on"
           ],
-          "explanation": "keen on — pasjonować się (wyrażenie keen on)",
+          "explanation": "be keen on — bardzo lubić / interesować się",
           "requirementIds": [
             "I.1"
           ]
@@ -3493,11 +3806,37 @@
           "id": "v1-26",
           "type": "text",
           "prompt": "Podaj angielski odpowiednik z tej lekcji (jedno z poznanych haseł).",
-          "text": "dobry w czymś",
+          "text": "być dobrym w czymś",
           "answers": [
-            "good at"
+            "be good at"
           ],
-          "explanation": "good at — dobry w czymś",
+          "explanation": "be good at — być dobrym w czymś",
+          "requirementIds": [
+            "I.1"
+          ]
+        },
+        {
+          "id": "v-context-1-1",
+          "type": "text",
+          "prompt": "Uzupełnij zdanie w kontekście.",
+          "text": "My sister never lies. She is very ___.",
+          "answers": [
+            "honest"
+          ],
+          "explanation": "honest = uczciwa",
+          "requirementIds": [
+            "I.1"
+          ]
+        },
+        {
+          "id": "v-context-1-2",
+          "type": "text",
+          "prompt": "Uzupełnij zdanie w kontekście.",
+          "text": "He doesn't like speaking in front of the class. He is ___. (nieśmiały)",
+          "answers": [
+            "shy"
+          ],
+          "explanation": "shy = nieśmiały",
           "requirementIds": [
             "I.1"
           ]
@@ -3888,7 +4227,8 @@
           "prompt": "Podaj angielski odpowiednik z tej lekcji (jedno z poznanych haseł).",
           "text": "lodówka",
           "answers": [
-            "fridge"
+            "fridge",
+            "refrigerator"
           ],
           "explanation": "fridge — lodówka",
           "requirementIds": [
@@ -3997,6 +4337,33 @@
             "rent"
           ],
           "explanation": "rent — wynajmować",
+          "requirementIds": [
+            "I.2"
+          ]
+        },
+        {
+          "id": "v-context-2-1",
+          "type": "text",
+          "prompt": "Uzupełnij zdanie w kontekście.",
+          "text": "Put the milk in the ___ so it stays cold.",
+          "answers": [
+            "fridge",
+            "refrigerator"
+          ],
+          "explanation": "fridge = lodówka",
+          "requirementIds": [
+            "I.2"
+          ]
+        },
+        {
+          "id": "v-context-2-2",
+          "type": "text",
+          "prompt": "Uzupełnij zdanie w kontekście.",
+          "text": "I need to ___ the bed before school. (pościelić)",
+          "answers": [
+            "make"
+          ],
+          "explanation": "make the bed = ścielić łóżko",
           "requirementIds": [
             "I.2"
           ]
@@ -4388,7 +4755,8 @@
           "prompt": "Podaj angielski odpowiednik z tej lekcji (jedno z poznanych haseł).",
           "text": "powtarzać materiał",
           "answers": [
-            "revise"
+            "revise",
+            "review"
           ],
           "explanation": "revise — powtarzać materiał",
           "requirementIds": [
@@ -4496,6 +4864,34 @@
             "principal"
           ],
           "explanation": "head teacher / principal — dyrektor szkoły",
+          "requirementIds": [
+            "I.3"
+          ]
+        },
+        {
+          "id": "v-context-3-1",
+          "type": "text",
+          "prompt": "Uzupełnij zdanie w kontekście.",
+          "text": "I have to ___ for my history test. (powtórzyć materiał)",
+          "answers": [
+            "revise",
+            "review",
+            "study"
+          ],
+          "explanation": "revise/review = powtarzać materiał",
+          "requirementIds": [
+            "I.3"
+          ]
+        },
+        {
+          "id": "v-context-3-2",
+          "type": "text",
+          "prompt": "Uzupełnij zdanie w kontekście.",
+          "text": "We use a ___ to look up words.",
+          "answers": [
+            "dictionary"
+          ],
+          "explanation": "dictionary = słownik",
           "requirementIds": [
             "I.3"
           ]
@@ -4843,7 +5239,8 @@
           "text": "sprzedawca w sklepie",
           "answers": [
             "shop assistant",
-            "sales clerk"
+            "sales clerk",
+            "sales assistant"
           ],
           "explanation": "shop assistant / sales clerk — sprzedawca w sklepie",
           "requirementIds": [
@@ -4989,6 +5386,32 @@
             "repair"
           ],
           "explanation": "repair — naprawiać",
+          "requirementIds": [
+            "I.4"
+          ]
+        },
+        {
+          "id": "v-context-4-1",
+          "type": "text",
+          "prompt": "Uzupełnij zdanie w kontekście.",
+          "text": "A ___ repairs cars. (mechanik)",
+          "answers": [
+            "mechanic"
+          ],
+          "explanation": "mechanic = mechanik",
+          "requirementIds": [
+            "I.4"
+          ]
+        },
+        {
+          "id": "v-context-4-2",
+          "type": "text",
+          "prompt": "Uzupełnij zdanie w kontekście.",
+          "text": "My aunt works in a hospital. She is a ___. (pielęgniarka)",
+          "answers": [
+            "nurse"
+          ],
+          "explanation": "nurse = pielęgniarka",
           "requirementIds": [
             "I.4"
           ]
@@ -5325,7 +5748,9 @@
           "prompt": "Podaj angielski odpowiednik z tej lekcji (jedno z poznanych haseł).",
           "text": "czas wolny",
           "answers": [
-            "free time"
+            "free time",
+            "spare time",
+            "leisure time"
           ],
           "explanation": "free time — czas wolny",
           "requirementIds": [
@@ -5487,6 +5912,34 @@
           "requirementIds": [
             "I.5"
           ]
+        },
+        {
+          "id": "v-context-5-1",
+          "type": "text",
+          "prompt": "Uzupełnij zdanie w kontekście.",
+          "text": "I usually ___ up at seven.",
+          "answers": [
+            "get",
+            "wake"
+          ],
+          "explanation": "get up = wstawać; wake up = budzić się",
+          "requirementIds": [
+            "I.5"
+          ]
+        },
+        {
+          "id": "v-context-5-2",
+          "type": "text",
+          "prompt": "Uzupełnij zdanie w kontekście.",
+          "text": "We always ___ in touch by email.",
+          "answers": [
+            "keep",
+            "stay"
+          ],
+          "explanation": "keep/stay in touch = utrzymywać kontakt",
+          "requirementIds": [
+            "I.5"
+          ]
         }
       ]
     },
@@ -5517,7 +5970,7 @@
         {
           "id": "v6-2",
           "word": "lunch",
-          "pl": "lunch"
+          "pl": "posiłek w środku dnia"
         },
         {
           "id": "v6-3",
@@ -5690,11 +6143,11 @@
           "id": "v6-2",
           "type": "text",
           "prompt": "Podaj angielski odpowiednik z tej lekcji (jedno z poznanych haseł).",
-          "text": "lunch",
+          "text": "posiłek w środku dnia",
           "answers": [
             "lunch"
           ],
-          "explanation": "lunch — lunch",
+          "explanation": "lunch — posiłek w środku dnia",
           "requirementIds": [
             "I.6"
           ]
@@ -6040,6 +6493,32 @@
           "requirementIds": [
             "I.6"
           ]
+        },
+        {
+          "id": "v-context-6-1",
+          "type": "text",
+          "prompt": "Uzupełnij zdanie w kontekście.",
+          "text": "You need flour and eggs to ___ a cake. (upiec)",
+          "answers": [
+            "bake"
+          ],
+          "explanation": "bake = piec",
+          "requirementIds": [
+            "I.6"
+          ]
+        },
+        {
+          "id": "v-context-6-2",
+          "type": "text",
+          "prompt": "Uzupełnij zdanie w kontekście.",
+          "text": "I'm ___. Can I have some water?",
+          "answers": [
+            "thirsty"
+          ],
+          "explanation": "thirsty = spragniony",
+          "requirementIds": [
+            "I.6"
+          ]
         }
       ]
     },
@@ -6308,7 +6787,8 @@
           "prompt": "Podaj angielski odpowiednik z tej lekcji (jedno z poznanych haseł).",
           "text": "paragon",
           "answers": [
-            "receipt"
+            "receipt",
+            "sales receipt"
           ],
           "explanation": "receipt — paragon",
           "requirementIds": [
@@ -6535,6 +7015,32 @@
           "requirementIds": [
             "I.7"
           ]
+        },
+        {
+          "id": "v-context-7-1",
+          "type": "text",
+          "prompt": "Uzupełnij zdanie w kontekście.",
+          "text": "Can I ___ on this jacket? (przymierzyć)",
+          "answers": [
+            "try"
+          ],
+          "explanation": "try on = przymierzać",
+          "requirementIds": [
+            "I.7"
+          ]
+        },
+        {
+          "id": "v-context-7-2",
+          "type": "text",
+          "prompt": "Uzupełnij zdanie w kontekście.",
+          "text": "Keep the ___ in case you need to return it.",
+          "answers": [
+            "receipt"
+          ],
+          "explanation": "receipt = paragon",
+          "requirementIds": [
+            "I.7"
+          ]
         }
       ]
     },
@@ -6741,7 +7247,8 @@
           "text": "wakacje",
           "answers": [
             "holiday",
-            "vacation"
+            "vacation",
+            "holidays"
           ],
           "explanation": "holiday / vacation — wakacje",
           "requirementIds": [
@@ -7038,6 +7545,33 @@
           "requirementIds": [
             "I.8"
           ]
+        },
+        {
+          "id": "v-context-8-1",
+          "type": "text",
+          "prompt": "Uzupełnij zdanie w kontekście.",
+          "text": "Our train is delayed. Check the ___ time. (odjazdu)",
+          "answers": [
+            "departure"
+          ],
+          "explanation": "departure = odjazd",
+          "requirementIds": [
+            "I.8"
+          ]
+        },
+        {
+          "id": "v-context-8-2",
+          "type": "text",
+          "prompt": "Uzupełnij zdanie w kontekście.",
+          "text": "We need to ___ a room at the hotel.",
+          "answers": [
+            "book",
+            "reserve"
+          ],
+          "explanation": "book/reserve = zarezerwować",
+          "requirementIds": [
+            "I.8"
+          ]
         }
       ]
     },
@@ -7088,7 +7622,7 @@
         {
           "id": "v9-6",
           "word": "character",
-          "pl": "postać literacka"
+          "pl": "postać w utworze"
         },
         {
           "id": "v9-7",
@@ -7276,11 +7810,11 @@
           "id": "v9-6",
           "type": "text",
           "prompt": "Podaj angielski odpowiednik z tej lekcji (jedno z poznanych haseł).",
-          "text": "postać literacka",
+          "text": "postać w utworze",
           "answers": [
             "character"
           ],
-          "explanation": "character — postać literacka",
+          "explanation": "character — postać w utworze",
           "requirementIds": [
             "I.9"
           ]
@@ -7530,6 +8064,32 @@
             "review"
           ],
           "explanation": "review — recenzja",
+          "requirementIds": [
+            "I.9"
+          ]
+        },
+        {
+          "id": "v-context-9-1",
+          "type": "text",
+          "prompt": "Uzupełnij zdanie w kontekście.",
+          "text": "The ___ clapped at the end of the play.",
+          "answers": [
+            "audience"
+          ],
+          "explanation": "audience = publiczność",
+          "requirementIds": [
+            "I.9"
+          ]
+        },
+        {
+          "id": "v-context-9-2",
+          "type": "text",
+          "prompt": "Uzupełnij zdanie w kontekście.",
+          "text": "We went to an art ___ to see paintings. (galerii)",
+          "answers": [
+            "gallery"
+          ],
+          "explanation": "art gallery = galeria sztuki",
           "requirementIds": [
             "I.9"
           ]
@@ -7970,7 +8530,8 @@
           "text": "buty sportowe",
           "answers": [
             "trainers",
-            "sneakers"
+            "sneakers",
+            "training shoes"
           ],
           "explanation": "trainers / sneakers — buty sportowe",
           "requirementIds": [
@@ -8025,6 +8586,33 @@
             "keep fit"
           ],
           "explanation": "keep fit — dbać o kondycję",
+          "requirementIds": [
+            "I.10"
+          ]
+        },
+        {
+          "id": "v-context-10-1",
+          "type": "text",
+          "prompt": "Uzupełnij zdanie w kontekście.",
+          "text": "You must wear a ___ when cycling. (kask)",
+          "answers": [
+            "helmet"
+          ],
+          "explanation": "helmet = kask",
+          "requirementIds": [
+            "I.10"
+          ]
+        },
+        {
+          "id": "v-context-10-2",
+          "type": "text",
+          "prompt": "Uzupełnij zdanie w kontekście.",
+          "text": "Our team won the ___. (mecz)",
+          "answers": [
+            "match",
+            "game"
+          ],
+          "explanation": "match/game = mecz",
           "requirementIds": [
             "I.10"
           ]
@@ -8124,7 +8712,7 @@
         {
           "id": "v11-15",
           "word": "chemist's",
-          "pl": "apteka",
+          "pl": "apteka (sklep)",
           "alt": "pharmacy"
         },
         {
@@ -8212,7 +8800,8 @@
           "text": "chory",
           "answers": [
             "sick",
-            "ill"
+            "ill",
+            "unwell"
           ],
           "explanation": "sick / ill — chory",
           "requirementIds": [
@@ -8379,12 +8968,12 @@
           "id": "v11-15",
           "type": "text",
           "prompt": "Podaj angielski odpowiednik z tej lekcji (jedno z poznanych haseł).",
-          "text": "apteka",
+          "text": "apteka (sklep)",
           "answers": [
             "chemist's",
             "pharmacy"
           ],
-          "explanation": "chemist's / pharmacy — apteka",
+          "explanation": "chemist's / pharmacy — apteka (sklep)",
           "requirementIds": [
             "I.11"
           ]
@@ -8502,6 +9091,32 @@
             "take care of"
           ],
           "explanation": "take care of — opiekować się",
+          "requirementIds": [
+            "I.11"
+          ]
+        },
+        {
+          "id": "v-context-11-1",
+          "type": "text",
+          "prompt": "Uzupełnij zdanie w kontekście.",
+          "text": "I have a sore ___ and it hurts to swallow.",
+          "answers": [
+            "throat"
+          ],
+          "explanation": "sore throat = ból gardła",
+          "requirementIds": [
+            "I.11"
+          ]
+        },
+        {
+          "id": "v-context-11-2",
+          "type": "text",
+          "prompt": "Uzupełnij zdanie w kontekście.",
+          "text": "The dentist gave me an ___ for Friday. (termin wizyty)",
+          "answers": [
+            "appointment"
+          ],
+          "explanation": "appointment = umówiona wizyta",
           "requirementIds": [
             "I.11"
           ]
@@ -8849,7 +9464,9 @@
           "text": "telefon komórkowy",
           "answers": [
             "mobile phone",
-            "cell phone"
+            "cell phone",
+            "mobile",
+            "cellphone"
           ],
           "explanation": "mobile phone / cell phone — telefon komórkowy",
           "requirementIds": [
@@ -8995,6 +9612,32 @@
             "robot"
           ],
           "explanation": "robot — robot",
+          "requirementIds": [
+            "I.12"
+          ]
+        },
+        {
+          "id": "v-context-12-1",
+          "type": "text",
+          "prompt": "Uzupełnij zdanie w kontekście.",
+          "text": "My phone battery is low. Where is the ___?",
+          "answers": [
+            "charger"
+          ],
+          "explanation": "charger = ładowarka",
+          "requirementIds": [
+            "I.12"
+          ]
+        },
+        {
+          "id": "v-context-12-2",
+          "type": "text",
+          "prompt": "Uzupełnij zdanie w kontekście.",
+          "text": "Never share your ___ with strangers. (hasło)",
+          "answers": [
+            "password"
+          ],
+          "explanation": "password = hasło",
           "requirementIds": [
             "I.12"
           ]
@@ -9545,6 +10188,32 @@
           "requirementIds": [
             "I.13"
           ]
+        },
+        {
+          "id": "v-context-13-1",
+          "type": "text",
+          "prompt": "Uzupełnij zdanie w kontekście.",
+          "text": "We should ___ paper and glass. (poddawać recyklingowi)",
+          "answers": [
+            "recycle"
+          ],
+          "explanation": "recycle = poddawać recyklingowi",
+          "requirementIds": [
+            "I.13"
+          ]
+        },
+        {
+          "id": "v-context-13-2",
+          "type": "text",
+          "prompt": "Uzupełnij zdanie w kontekście.",
+          "text": "The weather ___ says it will rain tomorrow.",
+          "answers": [
+            "forecast"
+          ],
+          "explanation": "forecast = prognoza",
+          "requirementIds": [
+            "I.13"
+          ]
         }
       ]
     },
@@ -9914,13 +10583,14 @@
           "requirementIds": [
             "II.5"
           ],
-          "prompt": "Uzupełnij po polsku: Pociąg jedzie do ___.",
+          "prompt": "Uzupełnij nazwę miasta: Pociąg jedzie do ___.",
           "answers": [
             "Brighton"
           ],
           "explanation": "The destination is Brighton.",
           "audio": "Attention, please. The train to Brighton which was due to leave at ten fifteen will now leave at ten forty. It will depart from platform six, not platform four. We apologise for the delay.",
-          "transcript": "Attention, please. The train to Brighton which was due to leave at ten fifteen will now leave at ten forty. It will depart from platform six, not platform four. We apologise for the delay."
+          "transcript": "Attention, please. The train to Brighton which was due to leave at ten fifteen will now leave at ten forty. It will depart from platform six, not platform four. We apologise for the delay.",
+          "answerLanguage": "pl"
         }
       ]
     },
@@ -10973,7 +11643,13 @@
             "The art workshop costs five pounds",
             "The art workshop costs £5",
             "Art workshops cost five pounds.",
-            "Art workshops cost £5."
+            "Art workshops cost £5.",
+            "Art workshops cost five pounds",
+            "Art workshops cost £5",
+            "The art workshop is five pounds.",
+            "The art workshop is £5.",
+            "The art workshop is five pounds",
+            "The art workshop is £5"
           ],
           "explanation": "The art workshop costs £5."
         },

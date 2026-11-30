@@ -5,3 +5,5 @@
 - Typografia: systemowe kroje Baskerville (jeśli dostępny), Georgia oraz Segoe UI/Arial. Nie dystrybuujemy plików fontów. Docelowy krój webowy zostanie dodany dopiero po weryfikacji licencji.
 
 Nie ma zewnętrznych zasobów graficznych ani zewnętrznego śledzenia na stronie głównej.
+
+- assets/town-map.svg — autorska schematyczna mapa fikcyjnego miasta, użyta w zadaniach; bez zewnętrznych zasobów.
