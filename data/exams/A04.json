@@ -1,0 +1,736 @@
+{
+  "id": "A04",
+  "version": 1,
+  "title": "The Examination Hall — Healthy habits",
+  "minutes": 110,
+  "status": "draft",
+  "groups": [
+    {
+      "id": "A04-1",
+      "num": 1,
+      "section": "listening",
+      "title": "Short messages",
+      "instruction": "Wysłuchaj trzech wypowiedzi. Wybierz A, B lub C.",
+      "audio": [
+        "Text one. Please put your mobile phones away before the performance starts. You can buy drinks in the hall during the break.",
+        "Text two. Hi Ella. I can't go running today because I've hurt my ankle. Would you like to come round and watch a film instead?",
+        "Text three. Today's cooking class will begin at six, half an hour later than planned. The teacher is bringing all the ingredients."
+      ],
+      "items": [
+        {
+          "id": "A04-1-1",
+          "number": "1.1",
+          "prompt": "Where is the first speaker?",
+          "type": "choice",
+          "options": [
+            "At a theatre.",
+            "At a supermarket.",
+            "At a clinic."
+          ],
+          "correct": 0,
+          "explanation": "A performance and a break suggest a theatre."
+        },
+        {
+          "id": "A04-1-2",
+          "number": "1.2",
+          "prompt": "Why is the caller changing the plan?",
+          "type": "choice",
+          "options": [
+            "The weather is bad.",
+            "The caller has an injury.",
+            "Ella is busy."
+          ],
+          "correct": 1,
+          "explanation": "The caller has hurt an ankle."
+        },
+        {
+          "id": "A04-1-3",
+          "number": "1.3",
+          "prompt": "When will the cooking class begin?",
+          "type": "choice",
+          "options": [
+            "5:30.",
+            "6:30.",
+            "6:00."
+          ],
+          "correct": 2,
+          "explanation": "The speaker says six."
+        }
+      ]
+    },
+    {
+      "id": "A04-2",
+      "num": 2,
+      "section": "listening",
+      "title": "Matching speakers",
+      "instruction": "Dopasuj wypowiedzi do zdań A–D. Jedno zdanie jest dodatkowe.",
+      "audio": [
+        "Speaker one. I wanted to get fitter, so I started walking to school. At first it took forty minutes, but now I can do it in half an hour.",
+        "Speaker two. My sister gave me a cookbook. I made soup using vegetables from the garden, and everyone wanted a second bowl.",
+        "Speaker three. I joined a swimming club, but the lessons were too late in the evening. Next term I'll try a club nearer home."
+      ],
+      "items": [
+        {
+          "id": "A04-2-1",
+          "number": "2.1",
+          "prompt": "Speaker 1",
+          "type": "choice",
+          "options": [
+            "I plan to change clubs.",
+            "I improved my time.",
+            "I cooked a popular meal.",
+            "I bought new sports equipment."
+          ],
+          "correct": 1,
+          "explanation": "Walking now takes less time."
+        },
+        {
+          "id": "A04-2-2",
+          "number": "2.2",
+          "prompt": "Speaker 2",
+          "type": "choice",
+          "options": [
+            "I plan to change clubs.",
+            "I improved my time.",
+            "I cooked a popular meal.",
+            "I bought new sports equipment."
+          ],
+          "correct": 2,
+          "explanation": "Everyone wanted more soup."
+        },
+        {
+          "id": "A04-2-3",
+          "number": "2.3",
+          "prompt": "Speaker 3",
+          "type": "choice",
+          "options": [
+            "I plan to change clubs.",
+            "I improved my time.",
+            "I cooked a popular meal.",
+            "I bought new sports equipment."
+          ],
+          "correct": 0,
+          "explanation": "The speaker will try another club."
+        }
+      ]
+    },
+    {
+      "id": "A04-3",
+      "num": 3,
+      "section": "listening",
+      "title": "A conversation",
+      "instruction": "Wysłuchaj rozmowy i wybierz właściwą odpowiedź.",
+      "audio": [
+        "Interviewer: Jamie, why did you start volunteering at the animal shelter? Jamie: My neighbour told me they needed help. I love dogs, so I decided to give it a try. Interviewer: What do you do there? Jamie: I fill the water bowls and clean the rooms. I can't walk the bigger dogs yet. Interviewer: What are your plans for next month? Jamie: We're organising a collection of blankets at school. The shelter already has enough food."
+      ],
+      "items": [
+        {
+          "id": "A04-3-1",
+          "number": "3.1",
+          "prompt": "Who told Jamie about the shelter?",
+          "type": "choice",
+          "options": [
+            "A neighbour.",
+            "A teacher.",
+            "A cousin."
+          ],
+          "correct": 0,
+          "explanation": "A neighbour told Jamie."
+        },
+        {
+          "id": "A04-3-2",
+          "number": "3.2",
+          "prompt": "What does Jamie do at the shelter?",
+          "type": "choice",
+          "options": [
+            "Walks all the big dogs.",
+            "Buys food.",
+            "Cleans rooms."
+          ],
+          "correct": 2,
+          "explanation": "Jamie cleans the rooms."
+        },
+        {
+          "id": "A04-3-3",
+          "number": "3.3",
+          "prompt": "What will the school collect?",
+          "type": "choice",
+          "options": [
+            "Dog food.",
+            "Blankets.",
+            "Money for bicycles."
+          ],
+          "correct": 1,
+          "explanation": "The collection is for blankets."
+        }
+      ]
+    },
+    {
+      "id": "A04-4",
+      "num": 4,
+      "section": "listening",
+      "title": "Complete the notes",
+      "instruction": "Wysłuchaj komunikatu. Uzupełnij notatkę po angielsku.",
+      "audio": [
+        "The school sports day will take place next Thursday. Please meet your team in the school hall at quarter to nine. Remember to bring your trainers and a bottle of water. Lunch will be provided. If it rains, we will move the activities to the sports centre."
+      ],
+      "items": [
+        {
+          "id": "A04-4-1",
+          "number": "4.1",
+          "prompt": "Day: ___.",
+          "type": "text",
+          "answers": [
+            "Thursday"
+          ],
+          "lang": "en-GB",
+          "explanation": "Next Thursday."
+        },
+        {
+          "id": "A04-4-2",
+          "number": "4.2",
+          "prompt": "Meeting place: school ___.",
+          "type": "text",
+          "answers": [
+            "hall"
+          ],
+          "lang": "en-GB",
+          "explanation": "Meet in the school hall."
+        },
+        {
+          "id": "A04-4-3",
+          "number": "4.3",
+          "prompt": "Bring trainers and a bottle of ___.",
+          "type": "text",
+          "answers": [
+            "water"
+          ],
+          "lang": "en-GB",
+          "explanation": "Bring a bottle of water."
+        }
+      ]
+    },
+    {
+      "id": "A04-5",
+      "num": 5,
+      "section": "functions",
+      "title": "Everyday reactions",
+      "instruction": "Wybierz reakcję odpowiednią do sytuacji.",
+      "items": [
+        {
+          "id": "A04-5-1",
+          "number": "5.1",
+          "prompt": "Zaproponuj koledze wspólny spacer.",
+          "type": "choice",
+          "options": [
+            "Let's go for a walk.",
+            "I walked yesterday.",
+            "Where are my shoes?"
+          ],
+          "correct": 0,
+          "explanation": "Let's introduces a suggestion."
+        },
+        {
+          "id": "A04-5-2",
+          "number": "5.2",
+          "prompt": "Poproś o radę w sprawie prezentu.",
+          "type": "choice",
+          "options": [
+            "Here is your present.",
+            "What should I buy her?",
+            "I bought it yesterday."
+          ],
+          "correct": 1,
+          "explanation": "Should asks for advice."
+        },
+        {
+          "id": "A04-5-3",
+          "number": "5.3",
+          "prompt": "Życz koledze powodzenia przed zawodami.",
+          "type": "choice",
+          "options": [
+            "I'm sorry.",
+            "You're welcome.",
+            "Good luck!"
+          ],
+          "correct": 2,
+          "explanation": "Good luck expresses a wish for success."
+        }
+      ]
+    },
+    {
+      "id": "A04-6",
+      "num": 6,
+      "section": "functions",
+      "title": "Choose the response",
+      "instruction": "Wybierz właściwą odpowiedź w dialogu.",
+      "items": [
+        {
+          "id": "A04-6-1",
+          "number": "6.1",
+          "prompt": "A: Would you like another sandwich?",
+          "type": "choice",
+          "options": [
+            "Yes, please.",
+            "Yes, I do.",
+            "Yes, I was."
+          ],
+          "correct": 0,
+          "explanation": "Yes, please accepts an offer."
+        },
+        {
+          "id": "A04-6-2",
+          "number": "6.2",
+          "prompt": "A: I feel much better today.",
+          "type": "choice",
+          "options": [
+            "It's next to the park.",
+            "I'm glad to hear that.",
+            "No, thanks."
+          ],
+          "correct": 1,
+          "explanation": "The response expresses pleasure."
+        },
+        {
+          "id": "A04-6-3",
+          "number": "6.3",
+          "prompt": "A: Can you help me carry this box?",
+          "type": "choice",
+          "options": [
+            "Of course.",
+            "It's raining.",
+            "I carried one yesterday."
+          ],
+          "correct": 0,
+          "explanation": "Of course agrees to help."
+        },
+        {
+          "id": "A04-6-4",
+          "number": "6.4",
+          "prompt": "A: How was your trip?",
+          "type": "choice",
+          "options": [
+            "Tomorrow morning.",
+            "At the station.",
+            "It was fantastic!"
+          ],
+          "correct": 2,
+          "explanation": "The response gives an opinion about the trip."
+        }
+      ]
+    },
+    {
+      "id": "A04-7",
+      "num": 7,
+      "section": "functions",
+      "title": "Complete the dialogue",
+      "instruction": "Uzupełnij dialog po angielsku. Wpisz tylko brakujący fragment.",
+      "items": [
+        {
+          "id": "A04-7-1",
+          "number": "7.1",
+          "prompt": "A: ___ often do you go swimming? B: Twice a week.",
+          "type": "text",
+          "answers": [
+            "How"
+          ],
+          "lang": "en-GB",
+          "explanation": "How often asks frequency."
+        },
+        {
+          "id": "A04-7-2",
+          "number": "7.2",
+          "prompt": "A: I'm thirsty. Could I have a ___ of water, please? (szklankę) B: Here you are.",
+          "type": "text",
+          "answers": [
+            "glass"
+          ],
+          "lang": "en-GB",
+          "explanation": "A glass of water."
+        },
+        {
+          "id": "A04-7-3",
+          "number": "7.3",
+          "prompt": "A: I'm sorry I forgot your birthday. B: Never ___.",
+          "type": "text",
+          "answers": [
+            "mind"
+          ],
+          "lang": "en-GB",
+          "explanation": "Never mind responds to an apology."
+        }
+      ]
+    },
+    {
+      "id": "A04-8",
+      "num": 8,
+      "section": "reading",
+      "title": "Short texts",
+      "instruction": "Przeczytaj teksty i wybierz właściwą odpowiedź.",
+      "passage": "A — GYM NOTICE. The gym will open at 10 a.m. on Monday instead of 8 a.m. because new equipment is being delivered.\n\nB — Hi Sam, I made too much pasta for lunch. There's some in the fridge. Please heat it up when you get home.\n\nC — WALKING GROUP. Meet at the park gate every Sunday morning. Our walks are suitable for people who are new to exercise. Free to join.\n\nD — I was nervous about cooking dinner for my family. I followed a recipe and asked Dad for help. Everyone enjoyed the meal, so I want to cook again.\n\nE — SWIMMING POOL. Please have a shower before entering the pool. Leave outdoor shoes in the changing room.",
+      "items": [
+        {
+          "id": "A04-8-1",
+          "number": "8.1",
+          "prompt": "Text A: Why will the gym open later?",
+          "type": "choice",
+          "options": [
+            "A competition is taking place.",
+            "Equipment is arriving.",
+            "The staff are on holiday."
+          ],
+          "correct": 1,
+          "explanation": "New equipment is being delivered."
+        },
+        {
+          "id": "A04-8-2",
+          "number": "8.2",
+          "prompt": "Text B: What should Sam do?",
+          "type": "choice",
+          "options": [
+            "Buy pasta.",
+            "Put food in the fridge.",
+            "Heat up the pasta."
+          ],
+          "correct": 2,
+          "explanation": "The message asks Sam to heat it up."
+        },
+        {
+          "id": "A04-8-3",
+          "number": "8.3",
+          "prompt": "Text C: Who is the group suitable for?",
+          "type": "choice",
+          "options": [
+            "People beginning to exercise.",
+            "Professional runners only.",
+            "People with bicycles only."
+          ],
+          "correct": 0,
+          "explanation": "The walks welcome beginners."
+        },
+        {
+          "id": "A04-8-4",
+          "number": "8.4",
+          "prompt": "Text D: What does the writer describe?",
+          "type": "choice",
+          "options": [
+            "A meal at a restaurant.",
+            "A successful cooking experience.",
+            "A school competition."
+          ],
+          "correct": 1,
+          "explanation": "The family enjoyed the meal."
+        },
+        {
+          "id": "A04-8-5",
+          "number": "8.5",
+          "prompt": "Text E: What should swimmers do first?",
+          "type": "choice",
+          "options": [
+            "Put on outdoor shoes.",
+            "Buy a towel.",
+            "Have a shower."
+          ],
+          "correct": 2,
+          "explanation": "The notice says shower before entering."
+        }
+      ]
+    },
+    {
+      "id": "A04-9",
+      "num": 9,
+      "section": "reading",
+      "title": "Match the information",
+      "instruction": "Dopasuj osoby do ogłoszeń A–D. Ogłoszenia mogą być użyte więcej niż raz.",
+      "passage": "A — Healthy Lunch Club. Tuesday lunchtime. Learn to make quick salads. Ingredients included.\n\nB — Saturday Cycling. Meet at 9 a.m. Bring a bike and helmet. Route along the river.\n\nC — Dance for Beginners. Friday after school. Learn simple steps in the school hall.\n\nD — Relax and Draw. Wednesday after school. Quiet drawing session. Paper and pencils provided.",
+      "items": [
+        {
+          "id": "A04-9-1",
+          "number": "9.1",
+          "prompt": "Ben wants to exercise outside with his bike.",
+          "type": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": 1,
+          "explanation": "B is a cycling group."
+        },
+        {
+          "id": "A04-9-2",
+          "number": "9.2",
+          "prompt": "Eva wants to learn to prepare a meal at lunchtime.",
+          "type": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": 0,
+          "explanation": "A teaches lunch preparation."
+        },
+        {
+          "id": "A04-9-3",
+          "number": "9.3",
+          "prompt": "Maya wants a calm activity without buying art materials.",
+          "type": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": 3,
+          "explanation": "D provides paper and pencils."
+        },
+        {
+          "id": "A04-9-4",
+          "number": "9.4",
+          "prompt": "Leo wants to learn a new dance.",
+          "type": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": 2,
+          "explanation": "C teaches dance steps."
+        },
+        {
+          "id": "A04-9-5",
+          "number": "9.5",
+          "prompt": "Nina is free on Wednesday afternoon and enjoys drawing.",
+          "type": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": 3,
+          "explanation": "D meets on Wednesday after school."
+        }
+      ]
+    },
+    {
+      "id": "A04-10",
+      "num": 10,
+      "section": "reading",
+      "title": "Read and complete",
+      "instruction": "Przeczytaj tekst i uzupełnij notatkę po polsku.",
+      "passage": "HEALTHY BREAK WEEK. From Monday to Friday, our school is offering free fruit at the morning break. Pupils can collect one piece of fruit each day from the table near the library. On Wednesday, a local chef will give a cooking demonstration in the hall at 2 p.m. No booking is needed. On Friday, there will be a competition for the best healthy lunch idea. Send your entry to Mrs Hill by Thursday. The winner will receive a cookbook.",
+      "items": [
+        {
+          "id": "A04-10-1",
+          "number": "10.1",
+          "prompt": "Owoce można odbierać przy ___.",
+          "type": "text",
+          "answers": [
+            "bibliotece"
+          ],
+          "lang": "pl",
+          "explanation": "The table is near the library."
+        },
+        {
+          "id": "A04-10-2",
+          "number": "10.2",
+          "prompt": "Pokaz gotowania odbędzie się w ___. (dzień tygodnia)",
+          "type": "text",
+          "answers": [
+            "środę",
+            "srode"
+          ],
+          "lang": "pl",
+          "explanation": "Wednesday."
+        },
+        {
+          "id": "A04-10-3",
+          "number": "10.3",
+          "prompt": "Pomysł konkursowy trzeba wysłać do ___. (dzień tygodnia)",
+          "type": "text",
+          "answers": [
+            "czwartku",
+            "czwartek"
+          ],
+          "lang": "pl",
+          "explanation": "By Thursday."
+        },
+        {
+          "id": "A04-10-4",
+          "number": "10.4",
+          "prompt": "Nagrodą będzie ___.",
+          "type": "text",
+          "answers": [
+            "książka kucharska",
+            "ksiazka kucharska",
+            "książka z przepisami"
+          ],
+          "lang": "pl",
+          "explanation": "A cookbook."
+        }
+      ]
+    },
+    {
+      "id": "A04-11",
+      "num": 11,
+      "section": "use",
+      "title": "Language in context",
+      "instruction": "Wybierz właściwe uzupełnienie zdań.",
+      "items": [
+        {
+          "id": "A04-11-1",
+          "number": "11.1",
+          "prompt": "There ___ some milk in the fridge.",
+          "type": "choice",
+          "options": [
+            "is",
+            "are",
+            "be"
+          ],
+          "correct": 0,
+          "explanation": "Milk is uncountable."
+        },
+        {
+          "id": "A04-11-2",
+          "number": "11.2",
+          "prompt": "She ___ to the gym at the moment.",
+          "type": "choice",
+          "options": [
+            "goes",
+            "is going",
+            "went"
+          ],
+          "correct": 1,
+          "explanation": "Present Continuous describes an action now."
+        },
+        {
+          "id": "A04-11-3",
+          "number": "11.3",
+          "prompt": "You ___ wear a helmet when cycling. It's a safety rule.",
+          "type": "choice",
+          "options": [
+            "might",
+            "would",
+            "must"
+          ],
+          "correct": 2,
+          "explanation": "Must expresses obligation."
+        }
+      ]
+    },
+    {
+      "id": "A04-12",
+      "num": 12,
+      "section": "use",
+      "title": "Vocabulary in context",
+      "instruction": "Wybierz właściwy wyraz lub zwrot.",
+      "items": [
+        {
+          "id": "A04-12-1",
+          "number": "12.1",
+          "prompt": "We need to ___ the vegetables before cooking them.",
+          "type": "choice",
+          "options": [
+            "wash",
+            "wear",
+            "lend"
+          ],
+          "correct": 0,
+          "explanation": "Wash vegetables before cooking."
+        },
+        {
+          "id": "A04-12-2",
+          "number": "12.2",
+          "prompt": "I have a doctor's ___ at three.",
+          "type": "choice",
+          "options": [
+            "receipt",
+            "appointment",
+            "journey"
+          ],
+          "correct": 1,
+          "explanation": "Appointment is a scheduled visit."
+        },
+        {
+          "id": "A04-12-3",
+          "number": "12.3",
+          "prompt": "He was ___ after running five kilometres.",
+          "type": "choice",
+          "options": [
+            "empty",
+            "delicious",
+            "exhausted"
+          ],
+          "correct": 2,
+          "explanation": "Exhausted means very tired."
+        }
+      ]
+    },
+    {
+      "id": "A04-13",
+      "num": 13,
+      "section": "use",
+      "title": "Open language tasks",
+      "instruction": "Uzupełnij luki. Wpisz maksymalnie cztery wyrazy.",
+      "items": [
+        {
+          "id": "A04-13-1",
+          "number": "13.1",
+          "prompt": "Uzupełnij: My brother ___ (not / like) carrots. (Present Simple)",
+          "type": "text",
+          "answers": [
+            "doesn't like",
+            "does not like"
+          ],
+          "lang": "en-GB",
+          "explanation": "Does not + base form."
+        },
+        {
+          "id": "A04-13-2",
+          "number": "13.2",
+          "prompt": "Przetłumacz: This bag is ___ (za ciężka) for me.",
+          "type": "text",
+          "answers": [
+            "too heavy"
+          ],
+          "lang": "en-GB",
+          "explanation": "Too + adjective."
+        },
+        {
+          "id": "A04-13-3",
+          "number": "13.3",
+          "prompt": "Uzupełnij: If I feel better, I ___ (go) to school tomorrow. (Future Simple)",
+          "type": "text",
+          "answers": [
+            "will go",
+            "'ll go"
+          ],
+          "lang": "en-GB",
+          "explanation": "First conditional result uses will."
+        }
+      ]
+    },
+    {
+      "id": "A04-14",
+      "num": 14,
+      "section": "writing",
+      "title": "Writing",
+      "instruction": "Napisz wypowiedź po angielsku, rozwijając trzy podpunkty. Długość: 50–120 wyrazów.",
+      "items": [],
+      "writing": {
+        "prompt": "W Twojej szkole zorganizowano tydzień zdrowych nawyków. Napisz wpis na blogu.",
+        "bullets": [
+          "Napisz, dlaczego zorganizowano to wydarzenie.",
+          "Opisz aktywność, w której uczestniczyłeś.",
+          "Przedstaw jeden zdrowy nawyk, który zamierzasz wprowadzić, i uzasadnij swój wybór."
+        ],
+        "opening": "Hi everyone,",
+        "model": "Last week our school organised a healthy habits week because many pupils wanted to learn how to look after themselves. I joined a cooking workshop on Wednesday. We made a salad with tomatoes, peppers and cheese. It was easy and tasted delicious. From now on, I am going to walk to school three times a week instead of taking the bus. I want to spend more time outdoors and get some exercise before lessons. I hope my friends will join me.\nAlex"
+      }
+    }
+  ]
+}

@@ -1,0 +1,739 @@
+{
+  "id": "A05",
+  "version": 1,
+  "title": "The Examination Hall — Tomorrow's world",
+  "minutes": 110,
+  "status": "draft",
+  "groups": [
+    {
+      "id": "A05-1",
+      "num": 1,
+      "section": "listening",
+      "title": "Short messages",
+      "instruction": "Wysłuchaj trzech wypowiedzi. Wybierz A, B lub C.",
+      "audio": [
+        "Text one. The next workshop starts in ten minutes. Please collect your safety glasses at the door before you enter the laboratory.",
+        "Text two. Hi Alex. Thanks for sending the presentation. I can't open the file on my tablet. Could you send it as a PDF?",
+        "Text three. The town library is offering free computer lessons on Friday mornings. To join, call reception before Wednesday."
+      ],
+      "items": [
+        {
+          "id": "A05-1-1",
+          "number": "1.1",
+          "prompt": "Where is the first speaker?",
+          "type": "choice",
+          "options": [
+            "At a science centre.",
+            "At a shoe shop.",
+            "At a swimming pool."
+          ],
+          "correct": 0,
+          "explanation": "The laboratory and safety glasses suggest a science centre."
+        },
+        {
+          "id": "A05-1-2",
+          "number": "1.2",
+          "prompt": "What does the caller want?",
+          "type": "choice",
+          "options": [
+            "A new tablet.",
+            "A different file format.",
+            "A printed book."
+          ],
+          "correct": 1,
+          "explanation": "The caller asks for a PDF."
+        },
+        {
+          "id": "A05-1-3",
+          "number": "1.3",
+          "prompt": "When do the lessons take place?",
+          "type": "choice",
+          "options": [
+            "Wednesday morning.",
+            "Friday evening.",
+            "Friday morning."
+          ],
+          "correct": 2,
+          "explanation": "Friday mornings."
+        }
+      ]
+    },
+    {
+      "id": "A05-2",
+      "num": 2,
+      "section": "listening",
+      "title": "Matching speakers",
+      "instruction": "Dopasuj wypowiedzi do zdań A–D. Jedno zdanie jest dodatkowe.",
+      "audio": [
+        "Speaker one. I spent all Saturday trying to repair my old radio. It works again, and I didn't need to buy any new parts.",
+        "Speaker two. I used an app to plan our journey. It showed a shorter route, so we arrived earlier than expected.",
+        "Speaker three. I tried an online drawing lesson. The teacher spoke too quickly for me, but I could watch the recording again at home."
+      ],
+      "items": [
+        {
+          "id": "A05-2-1",
+          "number": "2.1",
+          "prompt": "Speaker 1",
+          "type": "choice",
+          "options": [
+            "Technology helped me save time.",
+            "I repaired something myself.",
+            "I learnt to use a new camera.",
+            "I watched a lesson more than once."
+          ],
+          "correct": 1,
+          "explanation": "The radio was repaired."
+        },
+        {
+          "id": "A05-2-2",
+          "number": "2.2",
+          "prompt": "Speaker 2",
+          "type": "choice",
+          "options": [
+            "Technology helped me save time.",
+            "I repaired something myself.",
+            "I learnt to use a new camera.",
+            "I watched a lesson more than once."
+          ],
+          "correct": 0,
+          "explanation": "The app helped them arrive earlier."
+        },
+        {
+          "id": "A05-2-3",
+          "number": "2.3",
+          "prompt": "Speaker 3",
+          "type": "choice",
+          "options": [
+            "Technology helped me save time.",
+            "I repaired something myself.",
+            "I learnt to use a new camera.",
+            "I watched a lesson more than once."
+          ],
+          "correct": 3,
+          "explanation": "The recording could be watched again."
+        }
+      ]
+    },
+    {
+      "id": "A05-3",
+      "num": 3,
+      "section": "listening",
+      "title": "A conversation",
+      "instruction": "Wysłuchaj rozmowy i wybierz właściwą odpowiedź.",
+      "audio": [
+        "Interviewer: Sophie, what did your team build for the science fair? Sophie: We made a small model house with a solar panel. We wanted to show how sunlight can produce electricity. Interviewer: What was the hardest part? Sophie: Connecting the wires. Our teacher helped us with that. Interviewer: Did you win a prize? Sophie: Yes, we came second. Next month we'll show the model to younger pupils during their science lesson."
+      ],
+      "items": [
+        {
+          "id": "A05-3-1",
+          "number": "3.1",
+          "prompt": "What did the team make?",
+          "type": "choice",
+          "options": [
+            "A model car.",
+            "A model house.",
+            "A radio."
+          ],
+          "correct": 1,
+          "explanation": "They made a model house."
+        },
+        {
+          "id": "A05-3-2",
+          "number": "3.2",
+          "prompt": "What was difficult?",
+          "type": "choice",
+          "options": [
+            "Connecting wires.",
+            "Finding a room.",
+            "Drawing a poster."
+          ],
+          "correct": 0,
+          "explanation": "Connecting the wires was hardest."
+        },
+        {
+          "id": "A05-3-3",
+          "number": "3.3",
+          "prompt": "What will they do next month?",
+          "type": "choice",
+          "options": [
+            "Buy a new solar panel.",
+            "Visit another country.",
+            "Show the model to younger pupils."
+          ],
+          "correct": 2,
+          "explanation": "They will show younger pupils the model."
+        }
+      ]
+    },
+    {
+      "id": "A05-4",
+      "num": 4,
+      "section": "listening",
+      "title": "Complete the notes",
+      "instruction": "Wysłuchaj komunikatu. Uzupełnij notatkę po angielsku.",
+      "audio": [
+        "Here are the details of our school visit to the science museum. The coach leaves from the school car park at eight forty-five. Bring a packed lunch, but don't bring any drinks in glass bottles. The museum workshop costs four pounds. Please give the money to your teacher by Monday."
+      ],
+      "items": [
+        {
+          "id": "A05-4-1",
+          "number": "4.1",
+          "prompt": "Departure time (HH:MM): ___.",
+          "type": "text",
+          "answers": [
+            "08:45",
+            "8:45",
+            "08.45",
+            "8.45"
+          ],
+          "lang": "en-GB",
+          "explanation": "Eight forty-five."
+        },
+        {
+          "id": "A05-4-2",
+          "number": "4.2",
+          "prompt": "Bring a packed ___.",
+          "type": "text",
+          "answers": [
+            "lunch"
+          ],
+          "lang": "en-GB",
+          "explanation": "A packed lunch."
+        },
+        {
+          "id": "A05-4-3",
+          "number": "4.3",
+          "prompt": "Workshop cost: ___ pounds.",
+          "type": "text",
+          "answers": [
+            "4",
+            "four"
+          ],
+          "lang": "en-GB",
+          "explanation": "Four pounds."
+        }
+      ]
+    },
+    {
+      "id": "A05-5",
+      "num": 5,
+      "section": "functions",
+      "title": "Everyday reactions",
+      "instruction": "Wybierz reakcję odpowiednią do sytuacji.",
+      "items": [
+        {
+          "id": "A05-5-1",
+          "number": "5.1",
+          "prompt": "Chcesz pożyczyć od kolegi ładowarkę.",
+          "type": "choice",
+          "options": [
+            "Can I borrow your charger?",
+            "Can I sell your charger?",
+            "Where did you buy it?"
+          ],
+          "correct": 0,
+          "explanation": "Borrow asks to use something temporarily."
+        },
+        {
+          "id": "A05-5-2",
+          "number": "5.2",
+          "prompt": "Koleżanka dziękuje ci za pomoc. Zareaguj.",
+          "type": "choice",
+          "options": [
+            "That's a pity.",
+            "You're welcome.",
+            "Good luck!"
+          ],
+          "correct": 1,
+          "explanation": "You're welcome responds to thanks."
+        },
+        {
+          "id": "A05-5-3",
+          "number": "5.3",
+          "prompt": "Poproś rozmówcę, aby mówił wolniej.",
+          "type": "choice",
+          "options": [
+            "I'm speaking English.",
+            "I can speak quickly.",
+            "Could you speak more slowly, please?"
+          ],
+          "correct": 2,
+          "explanation": "The request asks for slower speech."
+        }
+      ]
+    },
+    {
+      "id": "A05-6",
+      "num": 6,
+      "section": "functions",
+      "title": "Choose the response",
+      "instruction": "Wybierz właściwą odpowiedź w dialogu.",
+      "items": [
+        {
+          "id": "A05-6-1",
+          "number": "6.1",
+          "prompt": "A: What do you think of my new website?",
+          "type": "choice",
+          "options": [
+            "It's really easy to use.",
+            "At seven o'clock.",
+            "I bought it tomorrow."
+          ],
+          "correct": 0,
+          "explanation": "The answer gives an opinion."
+        },
+        {
+          "id": "A05-6-2",
+          "number": "6.2",
+          "prompt": "A: Would you like to join our project?",
+          "type": "choice",
+          "options": [
+            "It's in the cupboard.",
+            "I'd love to.",
+            "I was there."
+          ],
+          "correct": 1,
+          "explanation": "I'd love to accepts the invitation."
+        },
+        {
+          "id": "A05-6-3",
+          "number": "6.3",
+          "prompt": "A: I'm afraid I can't come today.",
+          "type": "choice",
+          "options": [
+            "Never mind. Perhaps another time.",
+            "Well done!",
+            "Here you are."
+          ],
+          "correct": 0,
+          "explanation": "The reply accepts a refusal."
+        },
+        {
+          "id": "A05-6-4",
+          "number": "6.4",
+          "prompt": "A: How long does it take to get there?",
+          "type": "choice",
+          "options": [
+            "By bus.",
+            "Next to the school.",
+            "About twenty minutes."
+          ],
+          "correct": 2,
+          "explanation": "About twenty minutes is a duration."
+        }
+      ]
+    },
+    {
+      "id": "A05-7",
+      "num": 7,
+      "section": "functions",
+      "title": "Complete the dialogue",
+      "instruction": "Uzupełnij dialog po angielsku. Wpisz tylko brakujący fragment.",
+      "items": [
+        {
+          "id": "A05-7-1",
+          "number": "7.1",
+          "prompt": "A: Could you ___ me how to use this app? (pokazać) B: Sure.",
+          "type": "text",
+          "answers": [
+            "show"
+          ],
+          "lang": "en-GB",
+          "explanation": "Show someone how to do something."
+        },
+        {
+          "id": "A05-7-2",
+          "number": "7.2",
+          "prompt": "A: ___ don't we make a short video? B: Great idea!",
+          "type": "text",
+          "answers": [
+            "Why"
+          ],
+          "lang": "en-GB",
+          "explanation": "Why don't we suggests an activity."
+        },
+        {
+          "id": "A05-7-3",
+          "number": "7.3",
+          "prompt": "A: I'm looking ___ my headphones. Have you seen them? B: They're on your desk.",
+          "type": "text",
+          "answers": [
+            "for"
+          ],
+          "lang": "en-GB",
+          "explanation": "Look for means search for."
+        }
+      ]
+    },
+    {
+      "id": "A05-8",
+      "num": 8,
+      "section": "reading",
+      "title": "Short texts",
+      "instruction": "Przeczytaj teksty i wybierz właściwą odpowiedź.",
+      "passage": "A — COMPUTER ROOM NOTICE. The printers are not working today. Please save your documents and print them in the library.\n\nB — Hi Kate, our team meeting is now at four, not three. Can you tell everyone in the group chat?\n\nC — ROBOTICS CLUB. Build simple robots with a partner. No equipment needed. Fridays after school.\n\nD — My grandmother wanted to make video calls. I showed her how to use her new phone. Now she calls her sister every weekend.\n\nE — ONLINE SAFETY. Never share your password with other people. If you receive a strange message, tell a trusted adult.",
+      "items": [
+        {
+          "id": "A05-8-1",
+          "number": "8.1",
+          "prompt": "Text A: Where can pupils print?",
+          "type": "choice",
+          "options": [
+            "At home only.",
+            "In the library.",
+            "In the computer room."
+          ],
+          "correct": 1,
+          "explanation": "The notice directs them to the library."
+        },
+        {
+          "id": "A05-8-2",
+          "number": "8.2",
+          "prompt": "Text B: What should Kate do?",
+          "type": "choice",
+          "options": [
+            "Buy a phone.",
+            "Cancel the meeting.",
+            "Inform the group."
+          ],
+          "correct": 2,
+          "explanation": "She should tell everyone in the group chat."
+        },
+        {
+          "id": "A05-8-3",
+          "number": "8.3",
+          "prompt": "Text C: What does the club provide?",
+          "type": "choice",
+          "options": [
+            "Equipment for building robots.",
+            "A driving course.",
+            "Private music lessons."
+          ],
+          "correct": 0,
+          "explanation": "No equipment needed."
+        },
+        {
+          "id": "A05-8-4",
+          "number": "8.4",
+          "prompt": "Text D: What is the writer describing?",
+          "type": "choice",
+          "options": [
+            "Buying a new laptop.",
+            "Helping a relative use technology.",
+            "A broken television."
+          ],
+          "correct": 1,
+          "explanation": "The writer helped Grandma with her phone."
+        },
+        {
+          "id": "A05-8-5",
+          "number": "8.5",
+          "prompt": "Text E: What should you do about a strange message?",
+          "type": "choice",
+          "options": [
+            "Share your password.",
+            "Reply immediately.",
+            "Tell a trusted adult."
+          ],
+          "correct": 2,
+          "explanation": "The notice says tell a trusted adult."
+        }
+      ]
+    },
+    {
+      "id": "A05-9",
+      "num": 9,
+      "section": "reading",
+      "title": "Match the information",
+      "instruction": "Dopasuj osoby do ogłoszeń A–D. Ogłoszenia mogą być użyte więcej niż raz.",
+      "passage": "A — Make a Podcast. Record a short interview with a partner. Microphones provided. Monday afternoon.\n\nB — Digital Photography. Learn to edit photos on your phone. Wednesday afternoon.\n\nC — Build a Bridge. Work in teams with wood and paper to create a strong model. Saturday morning.\n\nD — Coding for Beginners. Learn to make a simple game. Computers provided. Friday afternoon.",
+      "items": [
+        {
+          "id": "A05-9-1",
+          "number": "9.1",
+          "prompt": "Lily wants to edit pictures using her own phone.",
+          "type": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": 1,
+          "explanation": "B teaches phone photo editing."
+        },
+        {
+          "id": "A05-9-2",
+          "number": "9.2",
+          "prompt": "Max wants to record an interview.",
+          "type": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": 0,
+          "explanation": "A is a podcast workshop."
+        },
+        {
+          "id": "A05-9-3",
+          "number": "9.3",
+          "prompt": "Mia wants to make a model with other people.",
+          "type": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": 2,
+          "explanation": "C builds a bridge in teams."
+        },
+        {
+          "id": "A05-9-4",
+          "number": "9.4",
+          "prompt": "Tom wants to learn to program a game.",
+          "type": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": 3,
+          "explanation": "D teaches coding."
+        },
+        {
+          "id": "A05-9-5",
+          "number": "9.5",
+          "prompt": "Eva doesn't own a computer and can only come on Friday.",
+          "type": "choice",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": 3,
+          "explanation": "D provides computers on Friday."
+        }
+      ]
+    },
+    {
+      "id": "A05-10",
+      "num": 10,
+      "section": "reading",
+      "title": "Read and complete",
+      "instruction": "Przeczytaj tekst i uzupełnij notatkę po polsku.",
+      "passage": "REPAIR CAFÉ. Our town's next repair café will be held on Saturday, 8 August, at the community centre. Volunteers will help you repair small household items such as toys and lamps. Please do not bring large appliances. The event opens at ten and closes at one in the afternoon. Repairs are free, but visitors can make a donation. Bring your broken item and, if possible, its instructions. To volunteer, contact Leo by Thursday.",
+      "items": [
+        {
+          "id": "A05-10-1",
+          "number": "10.1",
+          "prompt": "Wydarzenie odbędzie się w ___. (dzień tygodnia)",
+          "type": "text",
+          "answers": [
+            "sobotę",
+            "sobote"
+          ],
+          "lang": "pl",
+          "explanation": "Saturday."
+        },
+        {
+          "id": "A05-10-2",
+          "number": "10.2",
+          "prompt": "Nie wolno przynosić ___ urządzeń.",
+          "type": "text",
+          "answers": [
+            "dużych",
+            "duzych"
+          ],
+          "lang": "pl",
+          "explanation": "Large appliances are excluded."
+        },
+        {
+          "id": "A05-10-3",
+          "number": "10.3",
+          "prompt": "Zakończenie o godzinie ___ (format 24-godzinny).",
+          "type": "text",
+          "answers": [
+            "13:00",
+            "13.00",
+            "13"
+          ],
+          "lang": "pl",
+          "explanation": "One in the afternoon."
+        },
+        {
+          "id": "A05-10-4",
+          "number": "10.4",
+          "prompt": "Osoby chcące pomóc mają kontaktować się z ___. (imię)",
+          "type": "text",
+          "answers": [
+            "Leo"
+          ],
+          "lang": "pl",
+          "explanation": "Contact Leo."
+        }
+      ]
+    },
+    {
+      "id": "A05-11",
+      "num": 11,
+      "section": "use",
+      "title": "Language in context",
+      "instruction": "Wybierz właściwe uzupełnienie zdań.",
+      "items": [
+        {
+          "id": "A05-11-1",
+          "number": "11.1",
+          "prompt": "My phone ___ yesterday, so I couldn't call you.",
+          "type": "choice",
+          "options": [
+            "broke",
+            "breaks",
+            "has broken"
+          ],
+          "correct": 0,
+          "explanation": "Yesterday indicates Past Simple."
+        },
+        {
+          "id": "A05-11-2",
+          "number": "11.2",
+          "prompt": "The new library ___ next year. (strona bierna, Future Simple)",
+          "type": "choice",
+          "options": [
+            "will open itself",
+            "will be opened",
+            "was opened"
+          ],
+          "correct": 1,
+          "explanation": "Will be + participle."
+        },
+        {
+          "id": "A05-11-3",
+          "number": "11.3",
+          "prompt": "This is the boy ___ helped me with my project.",
+          "type": "choice",
+          "options": [
+            "which",
+            "where",
+            "who"
+          ],
+          "correct": 2,
+          "explanation": "Who refers to a person."
+        }
+      ]
+    },
+    {
+      "id": "A05-12",
+      "num": 12,
+      "section": "use",
+      "title": "Vocabulary in context",
+      "instruction": "Wybierz właściwy wyraz lub zwrot.",
+      "items": [
+        {
+          "id": "A05-12-1",
+          "number": "12.1",
+          "prompt": "You need to ___ your phone. The battery is almost empty.",
+          "type": "choice",
+          "options": [
+            "charge",
+            "borrow",
+            "print"
+          ],
+          "correct": 0,
+          "explanation": "Charge means recharge the battery."
+        },
+        {
+          "id": "A05-12-2",
+          "number": "12.2",
+          "prompt": "Don't forget to ___ your work before closing the program.",
+          "type": "choice",
+          "options": [
+            "throw",
+            "save",
+            "wear"
+          ],
+          "correct": 1,
+          "explanation": "Save your work."
+        },
+        {
+          "id": "A05-12-3",
+          "number": "12.3",
+          "prompt": "We can use a ___ to look at the stars.",
+          "type": "choice",
+          "options": [
+            "keyboard",
+            "microwave",
+            "telescope"
+          ],
+          "correct": 2,
+          "explanation": "A telescope is used to view distant objects."
+        }
+      ]
+    },
+    {
+      "id": "A05-13",
+      "num": 13,
+      "section": "use",
+      "title": "Open language tasks",
+      "instruction": "Uzupełnij luki. Wpisz maksymalnie cztery wyrazy.",
+      "items": [
+        {
+          "id": "A05-13-1",
+          "number": "13.1",
+          "prompt": "Uzupełnij: She ___ (write) three emails so far today. (Present Perfect)",
+          "type": "text",
+          "answers": [
+            "has written"
+          ],
+          "lang": "en-GB",
+          "explanation": "Has + past participle."
+        },
+        {
+          "id": "A05-13-2",
+          "number": "13.2",
+          "prompt": "Przetłumacz: This computer is ___ (tańszy niż) that one.",
+          "type": "text",
+          "answers": [
+            "cheaper than"
+          ],
+          "lang": "en-GB",
+          "explanation": "Comparative with than."
+        },
+        {
+          "id": "A05-13-3",
+          "number": "13.3",
+          "prompt": "Uzupełnij: You should ___ (not / share) your password.",
+          "type": "text",
+          "answers": [
+            "not share",
+            "never share"
+          ],
+          "lang": "en-GB",
+          "explanation": "Should + not + base form."
+        }
+      ]
+    },
+    {
+      "id": "A05-14",
+      "num": 14,
+      "section": "writing",
+      "title": "Writing",
+      "instruction": "Napisz wypowiedź po angielsku, rozwijając trzy podpunkty. Długość: 50–120 wyrazów.",
+      "items": [],
+      "writing": {
+        "prompt": "Razem z kolegami przygotowałeś projekt związany z nowoczesną technologią. Napisz e-mail do koleżanki z Anglii.",
+        "bullets": [
+          "Wyjaśnij, jaki projekt przygotowaliście i w jakim celu.",
+          "Opisz problem, który pojawił się podczas pracy, oraz sposób jego rozwiązania.",
+          "Napisz, jak zamierzacie wykorzystać projekt w przyszłości."
+        ],
+        "opening": "Hi Lucy,",
+        "model": "Our class has made a website about our town because we wanted to help new pupils find interesting places. We added photos, short descriptions and a map. At first the map didn't work on mobile phones. My friend checked the code and found the problem, so we fixed it together. Next month we are going to show the website to younger pupils and ask them for ideas. We would also like to add information about local sports clubs and free events.\nBest wishes,\nAlex"
+      }
+    }
+  ]
+}
