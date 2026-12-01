@@ -6,3 +6,7 @@ export function score(exam,answers){const rows=exam.groups.filter(g=>g.section!=
 
 export function writingLimits(words,content){return words===0?[0,0,0,0]:[4,...Array(3).fill(words<40||content===0?0:content===1?1:2)]}
 export function countWords(s){return String(s??"").trim().split(/\s+/).filter(w=>/[\p{L}\p{N}]/u.test(w)&&w!=="XYZ").length}
+
+export function attemptKey(id){return "anglicarium.exam."+id+".v1"}
+export function summaryOf(e,s,a){if(!s.finished)return null;const arr=s.writingScores;const w=Array.isArray(arr)&&arr.length===4&&arr.every((v,i)=>v!==""&&v!=null&&Number.isInteger(Number(v))&&Number(v)>=0&&Number(v)<=[4,2,2,2][i])?arr.reduce((x,v)=>x+Number(v),0):null;return{id:e.id+"-"+(s.attemptId||s.deadline),paper:e.id,finishedAt:s.finishedAt||s.deadline,automatic:a.points,writing:w,total:w===null?null:a.points+w}}
+export function mergeHistory(a,e){return e?[...a.filter(x=>x.id!==e.id),e].sort((a,b)=>b.finishedAt-a.finishedAt).slice(0,100):a}
