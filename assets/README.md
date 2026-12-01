@@ -7,3 +7,5 @@
 Nie ma zewnętrznych zasobów graficznych ani zewnętrznego śledzenia na stronie głównej.
 
 - assets/town-map.svg — autorska schematyczna mapa fikcyjnego miasta, użyta w zadaniach; bez zewnętrznych zasobów.
+
+- assets/illustrated/*.svg — osiem oryginalnych wektorowych plansz dydaktycznych, opracowanych jako kod SVG, bez zewnętrznych fotografii, znaków firmowych i fontów.
