@@ -1,0 +1,127 @@
+{
+  "date": "2026-12-01",
+  "status": "partial-quality-audit",
+  "source": "https://bip.cke.gov.pl/attachments/download/9818",
+  "counts": {
+    "lessons": 169,
+    "trainingQuestions": 1935,
+    "examQuestions": 230,
+    "lexiconEntries": 1558,
+    "examPapers": 5,
+    "grammarMapped": 49,
+    "grammarTotal": 49,
+    "vocabularyTopics": 13,
+    "curriculumLinked": 114,
+    "curriculumTotal": 128,
+    "htmlPages": 9,
+    "internalLinksChecked": 285,
+    "javascriptFilesParsed": 11,
+    "printableTrainingItems": 1834
+  },
+  "checks": {
+    "dataStructure": {
+      "passed": 18,
+      "total": 18
+    },
+    "actualCoreFunctions": {
+      "passed": 30,
+      "total": 30
+    },
+    "htmlInternalLinks": {
+      "passed": 285,
+      "total": 285
+    },
+    "javascriptSyntax": {
+      "passed": 11,
+      "total": 11
+    },
+    "moduleImports": {
+      "passed": 5,
+      "total": 5
+    },
+    "worksheetSelectionCombinations": {
+      "passed": 21,
+      "total": 21
+    },
+    "pictureWorksheetSets": {
+      "passed": 8,
+      "total": 8
+    }
+  },
+  "uncovered": [
+    {
+      "id": "IV.1",
+      "label": "Opis"
+    },
+    {
+      "id": "IV.2",
+      "label": "Relacjonowanie wydarzeń i doświadczeń"
+    },
+    {
+      "id": "IV.3",
+      "label": "Przedstawianie faktów"
+    },
+    {
+      "id": "IV.4",
+      "label": "Przyszłe zamierzenia i nadzieje"
+    },
+    {
+      "id": "IV.5",
+      "label": "Preferencje"
+    },
+    {
+      "id": "IV.6",
+      "label": "Opinie i argumenty"
+    },
+    {
+      "id": "IV.7",
+      "label": "Emocje"
+    },
+    {
+      "id": "IV.8",
+      "label": "Dobór rejestru"
+    },
+    {
+      "id": "IX.1",
+      "label": "Wiedza o krajach anglojęzycznych i Polsce"
+    },
+    {
+      "id": "IX.2",
+      "label": "Porównanie kultur i wrażliwość międzykulturowa"
+    },
+    {
+      "id": "X",
+      "label": "Samoocena i samodzielna nauka"
+    },
+    {
+      "id": "XI",
+      "label": "Współpraca z innymi"
+    },
+    {
+      "id": "XII",
+      "label": "Korzystanie ze źródeł anglojęzycznych"
+    },
+    {
+      "id": "XIII",
+      "label": "Strategie rozumienia i radzenia sobie z brakami językowymi"
+    }
+  ],
+  "changes": [
+    "Teacher override for nonblank short open exam responses; raw and corrected scores stored separately",
+    "SRS early practice does not advance due date",
+    "Cancel exam audio and playback timeout",
+    "Wait for images before printing worksheets; afterprint reset",
+    "19 targeted corrections of existing question or vocabulary positions; explicit answer variants",
+    "Lesson bank request timeout and cache busting",
+    "Homepage coverage loaded from compact summary rather than entire training bank"
+  ],
+  "remaining": [
+    "Full manual proofreading of all items and independent review of translations, IPA and acceptable answers",
+    "No real browser UI, device audio, accessibility or physical print tests",
+    "No native-speaker 20–30-minute exam recording",
+    "Mock exam difficulty not calibrated; similar structures and recurring answer-position patterns",
+    "14 internal curriculum entries without direct lesson links, including oral production and general learning/cultural competencies",
+    "Worksheet selection excludes repeated passages: 6 distinct reading sources; use 11 questions; functions 19, when asking for larger sets",
+    "Automatic grading cannot recognise every valid open answer; teacher review remains necessary"
+  ]
+}

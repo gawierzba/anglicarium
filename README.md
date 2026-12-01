@@ -64,3 +64,7 @@ British Editorial: granat #012169, czerwień #C8102E, papier #F9F7F2, biel. Bez 
 - [Komunikaty CKE 2026/2027](https://bip.cke.gov.pl/artykul/295/1998/2026-2027).
 
 Stan: 30.11.2026. Matryca jest punktem wyjścia, nie deklaracją kompletności gotowego serwisu. Przed kolejnymi edycjami egzaminu należy zweryfikować obowiązujące wymagania.
+
+## Quality Audit 2.0
+
+Raport z 1.12.2026: [docs/stage14-audit.md](docs/stage14-audit.md), dane kontroli: [data/audit-stage14.json](data/audit-stage14.json). Status: audyt strukturalny i funkcji, korekta wybranych treści; nadal wymagane testy w przeglądarkach i pełna recenzja językowa.
