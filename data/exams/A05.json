@@ -709,8 +709,7 @@
           "prompt": "Uzupełnij: You should ___ (not / share) your password.",
           "type": "text",
           "answers": [
-            "not share",
-            "never share"
+            "not share"
           ],
           "lang": "en-GB",
           "explanation": "Should + not + base form."

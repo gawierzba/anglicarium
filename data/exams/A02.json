@@ -21,7 +21,7 @@
           "id": "A02-1-1",
           "number": "1.1",
           "type": "choice",
-          "prompt": "Where is the first speaker? ",
+          "prompt": "Where is the first speaker?",
           "options": [
             "At a museum.",
             "At a supermarket.",
