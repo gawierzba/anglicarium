@@ -1,0 +1,740 @@
+{
+  "id": "A02",
+  "version": 1,
+  "title": "The Examination Hall — New experiences",
+  "minutes": 110,
+  "status": "draft",
+  "groups": [
+    {
+      "id": "A02-1",
+      "num": 1,
+      "section": "listening",
+      "title": "Short messages",
+      "instruction": "Wysłuchaj trzech wypowiedzi. Wybierz A, B lub C.",
+      "audio": [
+        "Text one. Please leave your bags in the lockers before you enter the exhibition. You may take photographs, but please don't use a flash.",
+        "Text two. Hi Leo, it's Anna. The football match has been moved to Sunday. Saturday's pitch is too wet. Can you tell the rest of the team?",
+        "Text three. Good morning. The 10.15 train to Bath is running on time, but it will leave from platform seven today, not platform three."
+      ],
+      "items": [
+        {
+          "id": "A02-1-1",
+          "number": "1.1",
+          "type": "choice",
+          "prompt": "Where is the first speaker? ",
+          "options": [
+            "At a museum.",
+            "At a supermarket.",
+            "At a station."
+          ],
+          "correct": 0,
+          "explanation": "An exhibition and photography rules suggest a museum."
+        },
+        {
+          "id": "A02-1-2",
+          "number": "1.2",
+          "type": "choice",
+          "prompt": "Why is Anna calling?",
+          "options": [
+            "To borrow a football.",
+            "To report a change of date.",
+            "To cancel all training."
+          ],
+          "correct": 1,
+          "explanation": "The match has been moved to Sunday."
+        },
+        {
+          "id": "A02-1-3",
+          "number": "1.3",
+          "type": "choice",
+          "prompt": "Which platform should passengers use?",
+          "options": [
+            "Three.",
+            "Ten.",
+            "Seven."
+          ],
+          "correct": 2,
+          "explanation": "The announcement says platform seven."
+        }
+      ]
+    },
+    {
+      "id": "A02-2",
+      "num": 2,
+      "section": "listening",
+      "title": "Matching speakers",
+      "instruction": "Dopasuj wypowiedzi do zdań A–D. Jedno zdanie jest dodatkowe.",
+      "audio": [
+        "Speaker one. I wanted to buy a jacket, but the shop had a special offer on shoes. I bought a pair for my brother instead.",
+        "Speaker two. My first dance lesson was difficult. By the end, I could do the basic steps without looking at the teacher.",
+        "Speaker three. I went to the library to return a book. I discovered a free exhibition of photographs from our town and spent an hour there."
+      ],
+      "items": [
+        {
+          "id": "A02-2-1",
+          "number": "2.1",
+          "type": "choice",
+          "prompt": "Speaker 1",
+          "options": [
+            "I bought something different from my plan.",
+            "I met an old friend.",
+            "I learnt to do something new.",
+            "I found an unexpected activity."
+          ],
+          "correct": 0,
+          "explanation": "The speaker bought shoes instead of a jacket."
+        },
+        {
+          "id": "A02-2-2",
+          "number": "2.2",
+          "type": "choice",
+          "prompt": "Speaker 2",
+          "options": [
+            "I bought something different from my plan.",
+            "I met an old friend.",
+            "I learnt to do something new.",
+            "I found an unexpected activity."
+          ],
+          "correct": 2,
+          "explanation": "The speaker learnt dance steps."
+        },
+        {
+          "id": "A02-2-3",
+          "number": "2.3",
+          "type": "choice",
+          "prompt": "Speaker 3",
+          "options": [
+            "I bought something different from my plan.",
+            "I met an old friend.",
+            "I learnt to do something new.",
+            "I found an unexpected activity."
+          ],
+          "correct": 3,
+          "explanation": "The speaker discovered an exhibition."
+        }
+      ]
+    },
+    {
+      "id": "A02-3",
+      "num": 3,
+      "section": "listening",
+      "title": "A conversation",
+      "instruction": "Wysłuchaj rozmowy i wybierz właściwą odpowiedź.",
+      "audio": [
+        "Interviewer: Oliver, why did you join the gardening club? Oliver: My grandfather grows vegetables, and I wanted to learn how to do it myself. Interviewer: What do you do at the club? Oliver: We meet on Wednesdays after school. Last week we planted carrots. The week before that, we repaired an old fence. Interviewer: What are your plans? Oliver: We're going to sell some plants at the school fair and use the money to buy new tools."
+      ],
+      "items": [
+        {
+          "id": "A02-3-1",
+          "number": "3.1",
+          "type": "choice",
+          "prompt": "Why did Oliver join?",
+          "options": [
+            "To spend more time indoors.",
+            "To learn about growing vegetables.",
+            "To earn money for himself."
+          ],
+          "correct": 1,
+          "explanation": "His grandfather inspired him to grow vegetables."
+        },
+        {
+          "id": "A02-3-2",
+          "number": "3.2",
+          "type": "choice",
+          "prompt": "What did the club do last week?",
+          "options": [
+            "Planted carrots.",
+            "Bought tools.",
+            "Repaired a fence."
+          ],
+          "correct": 0,
+          "explanation": "Last week they planted carrots."
+        },
+        {
+          "id": "A02-3-3",
+          "number": "3.3",
+          "type": "choice",
+          "prompt": "What will the money from the fair buy?",
+          "options": [
+            "Food for a party.",
+            "A new fence.",
+            "Tools."
+          ],
+          "correct": 2,
+          "explanation": "They will use the money to buy tools."
+        }
+      ]
+    },
+    {
+      "id": "A02-4",
+      "num": 4,
+      "section": "listening",
+      "title": "Complete the notes",
+      "instruction": "Wysłuchaj komunikatu. Uzupełnij notatkę po angielsku.",
+      "audio": [
+        "Here are the details of Saturday's photography walk. Meet at the entrance to the park at ten fifteen. Please bring a camera or a phone and a bottle of water. The walk is free, but you need to book a place by Thursday. We will finish at the café near the lake."
+      ],
+      "items": [
+        {
+          "id": "A02-4-1",
+          "number": "4.1",
+          "type": "text",
+          "prompt": "Meeting time: ___ (HH:MM).",
+          "answers": [
+            "10:15",
+            "10.15"
+          ],
+          "lang": "en-GB",
+          "explanation": "Ten fifteen is 10:15."
+        },
+        {
+          "id": "A02-4-2",
+          "number": "4.2",
+          "type": "text",
+          "prompt": "Book a place by ___.",
+          "answers": [
+            "Thursday"
+          ],
+          "lang": "en-GB",
+          "explanation": "Booking is required by Thursday."
+        },
+        {
+          "id": "A02-4-3",
+          "number": "4.3",
+          "type": "text",
+          "prompt": "Finish at the ___ near the lake.",
+          "answers": [
+            "café",
+            "cafe"
+          ],
+          "lang": "en-GB",
+          "explanation": "The walk ends at the café."
+        }
+      ]
+    },
+    {
+      "id": "A02-5",
+      "num": 5,
+      "section": "functions",
+      "title": "Everyday reactions",
+      "instruction": "Wybierz reakcję odpowiednią do sytuacji.",
+      "items": [
+        {
+          "id": "A02-5-1",
+          "number": "5.1",
+          "type": "choice",
+          "prompt": "Kolega wygrał konkurs. Pogratuluj mu.",
+          "options": [
+            "Well done!",
+            "Never mind.",
+            "Excuse me."
+          ],
+          "correct": 0,
+          "explanation": "Well done expresses congratulations."
+        },
+        {
+          "id": "A02-5-2",
+          "number": "5.2",
+          "type": "choice",
+          "prompt": "Nie rozumiesz polecenia nauczyciela. Poproś o powtórzenie.",
+          "options": [
+            "Can I leave now?",
+            "Could you say that again?",
+            "Do you like it?"
+          ],
+          "correct": 1,
+          "explanation": "This asks for repetition."
+        },
+        {
+          "id": "A02-5-3",
+          "number": "5.3",
+          "type": "choice",
+          "prompt": "Ktoś zaprasza cię na urodziny. Przyjmij zaproszenie.",
+          "options": [
+            "I'm afraid I can't.",
+            "What a pity!",
+            "I'd love to come."
+          ],
+          "correct": 2,
+          "explanation": "I'd love to accepts the invitation."
+        }
+      ]
+    },
+    {
+      "id": "A02-6",
+      "num": 6,
+      "section": "functions",
+      "title": "Choose the response",
+      "instruction": "Wybierz właściwą odpowiedź w dialogu.",
+      "items": [
+        {
+          "id": "A02-6-1",
+          "number": "6.1",
+          "type": "choice",
+          "prompt": "A: Would you like some water?",
+          "options": [
+            "Yes, please.",
+            "Yes, I am.",
+            "No, I haven't."
+          ],
+          "correct": 0,
+          "explanation": "Yes, please accepts an offer."
+        },
+        {
+          "id": "A02-6-2",
+          "number": "6.2",
+          "type": "choice",
+          "prompt": "A: I'm sorry I'm late.",
+          "options": [
+            "How much is it?",
+            "That's all right.",
+            "Good luck!"
+          ],
+          "correct": 1,
+          "explanation": "That's all right responds to an apology."
+        },
+        {
+          "id": "A02-6-3",
+          "number": "6.3",
+          "type": "choice",
+          "prompt": "A: What's the matter?",
+          "options": [
+            "At half past five.",
+            "It's mine.",
+            "I've got a headache."
+          ],
+          "correct": 2,
+          "explanation": "A headache explains the problem."
+        },
+        {
+          "id": "A02-6-4",
+          "number": "6.4",
+          "type": "choice",
+          "prompt": "A: Shall we take the bus?",
+          "options": [
+            "Good idea.",
+            "It's a bus stop.",
+            "I took it yesterday."
+          ],
+          "correct": 0,
+          "explanation": "Good idea accepts a suggestion."
+        }
+      ]
+    },
+    {
+      "id": "A02-7",
+      "num": 7,
+      "section": "functions",
+      "title": "Complete the dialogue",
+      "instruction": "Uzupełnij dialog po angielsku. Wpisz tylko brakujący fragment.",
+      "items": [
+        {
+          "id": "A02-7-1",
+          "number": "7.1",
+          "type": "text",
+          "prompt": "A: How ___ is the ticket? B: Five pounds.",
+          "answers": [
+            "much"
+          ],
+          "lang": "en-GB",
+          "explanation": "How much asks the price."
+        },
+        {
+          "id": "A02-7-2",
+          "number": "7.2",
+          "type": "text",
+          "prompt": "A: Could I ___ your pen, please? B: Of course. (pożyczyć od Ciebie)",
+          "answers": [
+            "borrow"
+          ],
+          "lang": "en-GB",
+          "explanation": "Borrow means receive temporarily."
+        },
+        {
+          "id": "A02-7-3",
+          "number": "7.3",
+          "type": "text",
+          "prompt": "A: Thank you for your help. B: You're ___.",
+          "answers": [
+            "welcome"
+          ],
+          "lang": "en-GB",
+          "explanation": "You're welcome responds to thanks."
+        }
+      ]
+    },
+    {
+      "id": "A02-8",
+      "num": 8,
+      "section": "reading",
+      "title": "Short texts",
+      "instruction": "Przeczytaj teksty i wybierz właściwą odpowiedź.",
+      "passage": "A — SPORTS CENTRE NOTICE. The swimming pool is closed for cleaning until 2 p.m. today. All other facilities are open.\n\nB — Hi Ben, I left my blue notebook on your desk. Can you bring it to the library after lunch? Thanks, Mia.\n\nC — FREE CODING CLUB. Learn to make a simple game. No experience needed. Wednesdays, room 12. Bring your own laptop if you have one.\n\nD — Yesterday I took a different path home and found a tiny bookshop. The owner showed me a book about local history. I bought it and read half of it that evening.\n\nE — Please keep your dog on a lead. There are young sheep in this field. Close the gate behind you.",
+      "items": [
+        {
+          "id": "A02-8-1",
+          "number": "8.1",
+          "type": "choice",
+          "prompt": "Text A: What is the purpose of the notice?",
+          "options": [
+            "To advertise swimming lessons.",
+            "To explain a temporary closure.",
+            "To close the entire centre."
+          ],
+          "correct": 1,
+          "explanation": "Only the pool is temporarily closed."
+        },
+        {
+          "id": "A02-8-2",
+          "number": "8.2",
+          "type": "choice",
+          "prompt": "Text B: What does Mia ask Ben to do?",
+          "options": [
+            "Buy a notebook.",
+            "Meet before lunch.",
+            "Bring her notebook."
+          ],
+          "correct": 2,
+          "explanation": "She asks him to bring the notebook to the library."
+        },
+        {
+          "id": "A02-8-3",
+          "number": "8.3",
+          "type": "choice",
+          "prompt": "Text C: Who can join?",
+          "options": [
+            "Beginners.",
+            "Only teachers.",
+            "Only experienced programmers."
+          ],
+          "correct": 0,
+          "explanation": "No experience is needed."
+        },
+        {
+          "id": "A02-8-4",
+          "number": "8.4",
+          "type": "choice",
+          "prompt": "Text D: What is the writer describing?",
+          "options": [
+            "A lost schoolbag.",
+            "An unexpected discovery.",
+            "A visit to a sports club."
+          ],
+          "correct": 1,
+          "explanation": "The writer found a bookshop unexpectedly."
+        },
+        {
+          "id": "A02-8-5",
+          "number": "8.5",
+          "type": "choice",
+          "prompt": "Text E: What must visitors do?",
+          "options": [
+            "Feed the sheep.",
+            "Leave the gate open.",
+            "Keep dogs on a lead."
+          ],
+          "correct": 2,
+          "explanation": "The notice requires dogs to be on a lead."
+        }
+      ]
+    },
+    {
+      "id": "A02-9",
+      "num": 9,
+      "section": "reading",
+      "title": "Match the information",
+      "instruction": "Dopasuj osoby do ogłoszeń A–D. Ogłoszenia mogą być użyte więcej niż raz.",
+      "passage": "A — Art in the Park. Sunday 11 a.m. Draw outdoors with an artist. Pencils and paper provided.\n\nB — Cook a Meal. Saturday 2 p.m. Make soup and bread. All ingredients included.\n\nC — Cycling Club. Saturday 10 a.m. Bring a bike and helmet. Easy route for beginners.\n\nD — Drama Workshop. Sunday 3 p.m. Practise short scenes in pairs. No experience required.",
+      "items": [
+        {
+          "id": "A02-9-1",
+          "number": "9.1",
+          "type": "choice",
+          "prompt": "Emma wants to learn to cook without bringing food.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": 1,
+          "explanation": "B includes ingredients."
+        },
+        {
+          "id": "A02-9-2",
+          "number": "9.2",
+          "type": "choice",
+          "prompt": "Jack has a bike and wants to ride with others.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": 2,
+          "explanation": "C is a cycling club."
+        },
+        {
+          "id": "A02-9-3",
+          "number": "9.3",
+          "type": "choice",
+          "prompt": "Molly wants to draw outside.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": 0,
+          "explanation": "A offers outdoor drawing."
+        },
+        {
+          "id": "A02-9-4",
+          "number": "9.4",
+          "type": "choice",
+          "prompt": "Sam wants to act with a partner.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": 3,
+          "explanation": "D includes scenes in pairs."
+        },
+        {
+          "id": "A02-9-5",
+          "number": "9.5",
+          "type": "choice",
+          "prompt": "Ella is new to acting and free on Sunday afternoon.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": 3,
+          "explanation": "D welcomes beginners on Sunday afternoon."
+        }
+      ]
+    },
+    {
+      "id": "A02-10",
+      "num": 10,
+      "section": "reading",
+      "title": "Read and complete",
+      "instruction": "Przeczytaj tekst i uzupełnij notatkę po polsku.",
+      "passage": "SCHOOL FAIR. Our fair will take place on Friday, 12 June, in the school hall. Doors open at four in the afternoon. There will be music, cakes and a second-hand book stall. Pupils who want to sell books should bring no more than six books to the library by Wednesday. The money from the book stall will go to an animal shelter. If you want to help set up the hall, contact Mrs Green on Monday.",
+      "items": [
+        {
+          "id": "A02-10-1",
+          "number": "10.1",
+          "type": "text",
+          "prompt": "Kiermasz odbędzie się w ___ (dzień tygodnia).",
+          "answers": [
+            "piątek",
+            "piatek"
+          ],
+          "lang": "pl",
+          "explanation": "Friday."
+        },
+        {
+          "id": "A02-10-2",
+          "number": "10.2",
+          "type": "text",
+          "prompt": "Otwarcie o godzinie ___ (format 24-godzinny).",
+          "answers": [
+            "16:00",
+            "16.00",
+            "16"
+          ],
+          "lang": "pl",
+          "explanation": "Four in the afternoon."
+        },
+        {
+          "id": "A02-10-3",
+          "number": "10.3",
+          "type": "text",
+          "prompt": "Można przynieść maksymalnie ___ książek.",
+          "answers": [
+            "6",
+            "sześć",
+            "szesc"
+          ],
+          "lang": "pl",
+          "explanation": "No more than six."
+        },
+        {
+          "id": "A02-10-4",
+          "number": "10.4",
+          "type": "text",
+          "prompt": "Pieniądze trafią do ___.",
+          "answers": [
+            "schroniska dla zwierząt",
+            "schroniska dla zwierzat",
+            "schroniska"
+          ],
+          "lang": "pl",
+          "explanation": "Animal shelter."
+        }
+      ]
+    },
+    {
+      "id": "A02-11",
+      "num": 11,
+      "section": "use",
+      "title": "Language in context",
+      "instruction": "Wybierz właściwe uzupełnienie zdań.",
+      "items": [
+        {
+          "id": "A02-11-1",
+          "number": "11.1",
+          "type": "choice",
+          "prompt": "My sister usually ___ her homework after dinner.",
+          "options": [
+            "does",
+            "do",
+            "doing"
+          ],
+          "correct": 0,
+          "explanation": "Third person singular: does."
+        },
+        {
+          "id": "A02-11-2",
+          "number": "11.2",
+          "type": "choice",
+          "prompt": "We ___ TV when the lights went out.",
+          "options": [
+            "watched",
+            "were watching",
+            "watch"
+          ],
+          "correct": 1,
+          "explanation": "Past Continuous describes the background action."
+        },
+        {
+          "id": "A02-11-3",
+          "number": "11.3",
+          "type": "choice",
+          "prompt": "This is the ___ room in our house.",
+          "options": [
+            "big",
+            "bigger",
+            "biggest"
+          ],
+          "correct": 2,
+          "explanation": "Superlative after the."
+        }
+      ]
+    },
+    {
+      "id": "A02-12",
+      "num": 12,
+      "section": "use",
+      "title": "Vocabulary in context",
+      "instruction": "Wybierz właściwy wyraz lub zwrot.",
+      "items": [
+        {
+          "id": "A02-12-1",
+          "number": "12.1",
+          "type": "choice",
+          "prompt": "I need to ___ a room at the hotel.",
+          "options": [
+            "borrow",
+            "book",
+            "lend"
+          ],
+          "correct": 1,
+          "explanation": "Book a room means reserve it."
+        },
+        {
+          "id": "A02-12-2",
+          "number": "12.2",
+          "type": "choice",
+          "prompt": "Please ___ the lights before you leave.",
+          "options": [
+            "turn off",
+            "look after",
+            "get on"
+          ],
+          "correct": 0,
+          "explanation": "Turn off means switch off."
+        },
+        {
+          "id": "A02-12-3",
+          "number": "12.3",
+          "type": "choice",
+          "prompt": "I feel ill. I have a sore ___.",
+          "options": [
+            "ticket",
+            "shelf",
+            "throat"
+          ],
+          "correct": 2,
+          "explanation": "Sore throat is a symptom."
+        }
+      ]
+    },
+    {
+      "id": "A02-13",
+      "num": 13,
+      "section": "use",
+      "title": "Open language tasks",
+      "instruction": "Uzupełnij luki. Wpisz maksymalnie cztery wyrazy.",
+      "items": [
+        {
+          "id": "A02-13-1",
+          "number": "13.1",
+          "type": "text",
+          "prompt": "Uzupełnij: The windows ___ (clean) every week. (strona bierna, Present Simple)",
+          "answers": [
+            "are cleaned"
+          ],
+          "lang": "en-GB",
+          "explanation": "Are + past participle."
+        },
+        {
+          "id": "A02-13-2",
+          "number": "13.2",
+          "type": "text",
+          "prompt": "Uzupełnij: I ___ (not / see) Tom yesterday.",
+          "answers": [
+            "didn't see",
+            "did not see"
+          ],
+          "lang": "en-GB",
+          "explanation": "Past Simple negative."
+        },
+        {
+          "id": "A02-13-3",
+          "number": "13.3",
+          "type": "text",
+          "prompt": "Przetłumacz: She is interested ___ (w muzyce).",
+          "answers": [
+            "in music"
+          ],
+          "lang": "en-GB",
+          "explanation": "Interested in."
+        }
+      ]
+    },
+    {
+      "id": "A02-14",
+      "num": 14,
+      "section": "writing",
+      "title": "Writing",
+      "instruction": "Napisz wypowiedź po angielsku, rozwijając trzy podpunkty. Długość: 50–120 wyrazów.",
+      "items": [],
+      "writing": {
+        "prompt": "Niedawno wziąłeś udział w nowych zajęciach pozaszkolnych. Napisz e-mail do kolegi z Anglii.",
+        "bullets": [
+          "Wyjaśnij, dlaczego wybrałeś te zajęcia.",
+          "Opisz, czego nauczyłeś się podczas pierwszego spotkania.",
+          "Zachęć kolegę do udziału i podaj powód."
+        ],
+        "opening": "Hi Tom,",
+        "model": "Last week I joined a photography club because I wanted to take better pictures with my phone. At our first meeting, the teacher showed us how to use light. We went outside and took photos of trees and buildings. I was surprised by how much I learnt in one hour. You should join us when you visit next month. You love taking photos, and we could enter the school competition together. The club is free, so you only need your phone.\nSee you soon,\nAlex"
+      }
+    }
+  ]
+}
